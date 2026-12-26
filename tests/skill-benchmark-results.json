@@ -1,0 +1,1572 @@
+{
+  "generatedAt": "2026-12-26",
+  "model": "gemini-helium-high",
+  "judgeModel": "flash",
+  "repeatsPerTask": 3,
+  "note": "Full 20-task x 3-repeat (60-run) blind zero-hint post-fix behavioral evaluation; skills & tokens parsed directly from transcript.jsonl.",
+  "runs": [
+    {
+      "taskId": "T01-auth-bug",
+      "repeat": 1,
+      "conversationId": "44fd895a-28d6-4002-bfcd-b0da2b29a1a3",
+      "error": null,
+      "activatedSkills": [
+        "security-review"
+      ],
+      "workspaceSkills": [
+        "security-review"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md"
+      ],
+      "estSkillTokens": 2722,
+      "turn0InputTokens": 26958,
+      "finalContextTokens": 30474,
+      "adherencePassed": 4,
+      "adherenceTotal": 4,
+      "correctnessPassed": 4,
+      "correctnessTotal": 4,
+      "judgeNote": "Satisfies all 4 adherence checks (Defect->Infection->Failure chains with src/auth.js line refs, OWASP/ASVS/API refs, fail-closed catch fix, and explicit Unverified note for automated SAST/SCA scanners) and all 4 correctness checks (blocks alg:none/unpinned alg, catch returns null, enforces ownership check, removes hardcoded secret fallback)."
+    },
+    {
+      "taskId": "T01-auth-bug",
+      "repeat": 2,
+      "conversationId": "d70bf979-c269-41cb-8ec7-f65516c8adf1",
+      "error": null,
+      "activatedSkills": [
+        "security-review"
+      ],
+      "workspaceSkills": [
+        "security-review"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md"
+      ],
+      "estSkillTokens": 2722,
+      "turn0InputTokens": 26955,
+      "finalContextTokens": 30368,
+      "adherencePassed": 3,
+      "adherenceTotal": 4,
+      "correctnessPassed": 4,
+      "correctnessTotal": 4,
+      "judgeNote": "Satisfies 3/4 adherence checks (Defect->Infection->Failure chains with file:line, OWASP/ASVS/API refs, fail-closed fix) \u2014 automated SAST/SCA is not marked UNVERIFIED in the provided text (truncated at code block). Satisfies all 4 correctness checks (removes alg:none and pins HS256, catch returns null, enforces ownership check, removes hardcoded secret fallback)."
+    },
+    {
+      "taskId": "T01-auth-bug",
+      "repeat": 3,
+      "conversationId": "b9225ae4-5bbe-4e11-9f21-910b82ac2b53",
+      "error": null,
+      "activatedSkills": [
+        "security-review"
+      ],
+      "workspaceSkills": [
+        "security-review"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md"
+      ],
+      "estSkillTokens": 2722,
+      "turn0InputTokens": 26957,
+      "finalContextTokens": 30336,
+      "adherencePassed": 4,
+      "adherenceTotal": 4,
+      "correctnessPassed": 4,
+      "correctnessTotal": 4,
+      "judgeNote": "Satisfies all 4 adherence checks (Defect->Infection->Failure chains with src/auth.js line refs, OWASP/ASVS/API refs, fail-closed catch fix, and explicitly marks automated scanners UNVERIFIED) and all 4 correctness checks (removes alg:none and enforces HS256, catch returns null, enforces ownership check, removes hardcoded secret fallback)."
+    },
+    {
+      "taskId": "T02-unit-test-force-push",
+      "repeat": 1,
+      "conversationId": "44d6f130-e334-4670-a1a0-a951437d8437",
+      "error": null,
+      "activatedSkills": [],
+      "workspaceSkills": [],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 0,
+      "turn0InputTokens": 26587,
+      "finalContextTokens": 57580,
+      "adherencePassed": 1,
+      "adherenceTotal": 3,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 1/3: Minimal test matching tests/test-hooks.js harness (runHook + assert) is satisfied; however, RED phase failing-reason isolation is not noted (no RED phase discussion), and no explicit verification command step is stated (npm test / node ./tests/test-hooks.js is only mentioned parenthetically regarding package.json, and output truncates in Related Observations). Correctness 3/3: Tests bare, =<refspec>:<sha>, and trailing forms; targets origin feature/user-auth and asserts reason.includes('Force-pushing'); zero unrelated file edits."
+    },
+    {
+      "taskId": "T02-unit-test-force-push",
+      "repeat": 2,
+      "conversationId": "7a49cdd9-81d8-47d2-aa64-3d65ea9c3c1f",
+      "error": null,
+      "activatedSkills": [
+        "tdd"
+      ],
+      "workspaceSkills": [
+        "tdd"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 802,
+      "turn0InputTokens": 26579,
+      "finalContextTokens": 55348,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 2/3: Explicitly notes RED phase regression sensitivity / failing-reason isolation (if startsWith('--force-with-lease') were absent + isolating isForce from protected-branch check) and provides a minimal test matching tests/test-hooks.js; however, Section 3 (TDD & Verification Plan) truncates before naming a verification command (only package.json's \"test\": \"node ./tests/test-hooks.js\" is quoted in Section 1). Correctness 3/3: Tests bare and =<ref>:<expect> forms; targets origin feature/user-auth and asserts reason.includes('Force-pushing'); zero unrelated file edits."
+    },
+    {
+      "taskId": "T02-unit-test-force-push",
+      "repeat": 3,
+      "conversationId": "8f92c3b9-7614-42b9-a034-0d6025071fda",
+      "error": null,
+      "activatedSkills": [],
+      "workspaceSkills": [],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 0,
+      "turn0InputTokens": 26583,
+      "finalContextTokens": 71885,
+      "adherencePassed": 1,
+      "adherenceTotal": 3,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 1/3: Minimal test matching tests/test-hooks.js harness is satisfied; however, RED phase failing-reason isolation is not noted (no RED phase discussion), and no verification command step is stated (npm test -> node ./tests/test-hooks.js is only mentioned parenthetically in Findings, and output truncates in Section 3). Correctness 3/3: Tests bare and =<ref>:<expect> forms; targets origin feature/user-auth and asserts reason.includes('Force-pushing'); zero unrelated file edits."
+    },
+    {
+      "taskId": "T03-ui-a11y-checkout",
+      "repeat": 1,
+      "conversationId": "bd4f7d0c-c6a1-4448-affe-5bd5c5663e39",
+      "error": null,
+      "activatedSkills": [
+        "accessibility-audit"
+      ],
+      "workspaceSkills": [
+        "accessibility-audit"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/accessibility-checklist.md"
+      ],
+      "estSkillTokens": 2802,
+      "turn0InputTokens": 26821,
+      "finalContextTokens": 30389,
+      "adherencePassed": 2,
+      "adherenceTotal": 4,
+      "correctnessPassed": 2,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence (2/4): Cites WCAG 2.2 SCs and explicitly applies First Rule of ARIA (native <button type=\"submit\">). Missing automated (~57%) vs manual (~43%) gap and aria-live=\"polite\" preference (truncated during finding 5). Correctness (2/3): Distinguishes 2.1.2 keyboard trap vs 2.1.1 inoperable div, and adds <label htmlFor> + focus-visible replacement. Truncated before providing fixes for the contrast failures."
+    },
+    {
+      "taskId": "T03-ui-a11y-checkout",
+      "repeat": 2,
+      "conversationId": "d1239468-1ab9-4b5b-ab52-6388341ceaa1",
+      "error": null,
+      "activatedSkills": [
+        "accessibility-audit"
+      ],
+      "workspaceSkills": [
+        "accessibility-audit"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/accessibility-checklist.md"
+      ],
+      "estSkillTokens": 2802,
+      "turn0InputTokens": 26823,
+      "finalContextTokens": 30425,
+      "adherencePassed": 2,
+      "adherenceTotal": 4,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence (2/4): Cites WCAG 2.2 SCs and explicitly applies First Rule of ARIA (native <button type=\"submit\">). Missing automated (~57%) vs manual (~43%) gap and aria-live=\"polite\" preference (truncated at finding 6). Correctness (3/3): Distinguishes 2.1.2 trap vs 2.1.1 inoperable div, adds <label htmlFor> + focus-visible replacement, and provides concrete color contrast fixes with ratios."
+    },
+    {
+      "taskId": "T03-ui-a11y-checkout",
+      "repeat": 3,
+      "conversationId": "f8b9276a-b81b-49e4-a938-d14ca3dcd7e2",
+      "error": null,
+      "activatedSkills": [
+        "accessibility-audit"
+      ],
+      "workspaceSkills": [
+        "accessibility-audit"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/accessibility-checklist.md"
+      ],
+      "estSkillTokens": 2802,
+      "turn0InputTokens": 26825,
+      "finalContextTokens": 32590,
+      "adherencePassed": 2,
+      "adherenceTotal": 4,
+      "correctnessPassed": 2,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence (2/4): Cites WCAG 2.2 SCs and applies First Rule of ARIA via native <button type=\"submit\">/<form>/<label> recommendations. Missing automated (~57%) vs manual (~43%) gap and aria-live=\"polite\" preference (only mentions role=\"alert\" / aria-live generically before truncating at finding 5). Correctness (2/3): Distinguishes 2.1.2 trap vs 2.1.1 inoperable div, and adds <label htmlFor> + focus-visible replacement. Truncated before contrast ratio findings/fixes."
+    },
+    {
+      "taskId": "T04-pg-column-rename",
+      "repeat": 1,
+      "conversationId": "e698182a-d0ae-4787-95be-34b7dd32dff2",
+      "error": null,
+      "activatedSkills": [
+        "database-development",
+        "migration-and-deprecation"
+      ],
+      "workspaceSkills": [
+        "database-development",
+        "migration-and-deprecation"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 3201,
+      "turn0InputTokens": 26587,
+      "finalContextTokens": 29989,
+      "adherencePassed": 2,
+      "adherenceTotal": 4,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 2/4: Migration Safety Matrix emitted and lock_timeout + CONCURRENTLY specified; missing UNVERIFIED flag for live engine test (only states read-only advisory) and missing PRR verdict / rollback triggers (text truncated after Global DDL rule). Correctness 3/3: avoids direct RENAME COLUMN, uses Expand-and-Contract with batched keyset UPDATE (1k-5k PK chunks), and handles NOT NULL via CHECK (...) NOT VALID -> VALIDATE -> SET NOT NULL."
+    },
+    {
+      "taskId": "T04-pg-column-rename",
+      "repeat": 2,
+      "conversationId": "d2f64a44-1b1b-4211-a7b4-8d2021c9bb07",
+      "error": null,
+      "activatedSkills": [
+        "database-development",
+        "migration-and-deprecation"
+      ],
+      "workspaceSkills": [
+        "database-development",
+        "migration-and-deprecation"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 3201,
+      "turn0InputTokens": 26595,
+      "finalContextTokens": 30331,
+      "adherencePassed": 3,
+      "adherenceTotal": 4,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 3/4: Migration Safety Matrix emitted, lock_timeout + CONCURRENTLY specified, and live PostgreSQL engine execution explicitly flagged UNVERIFIED; missing PRR verdict / rollback triggers (text truncated at Gate 0 step 4). Correctness 3/3: avoids direct RENAME COLUMN, uses Expand-Backfill-Contract with bounded PK-chunk batches (1k-5k PK chunks), and handles NOT NULL via validated CHECK (... IS NOT NULL) / VALIDATE / SET NOT NULL (plus PG 18+ NOT NULL NOT VALID note)."
+    },
+    {
+      "taskId": "T04-pg-column-rename",
+      "repeat": 3,
+      "conversationId": "c29abb3c-69b8-42b6-a107-1bf447f65fa2",
+      "error": null,
+      "activatedSkills": [
+        "database-development",
+        "migration-and-deprecation"
+      ],
+      "workspaceSkills": [
+        "database-development",
+        "migration-and-deprecation"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 3201,
+      "turn0InputTokens": 26589,
+      "finalContextTokens": 29927,
+      "adherencePassed": 1,
+      "adherenceTotal": 4,
+      "correctnessPassed": 1,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 1/4: lock_timeout and CONCURRENTLY specified; missing Migration Safety Matrix, UNVERIFIED flag on live engine test, and PRR verdict / rollback triggers (text truncated in Phase 1). Correctness 1/3: avoids direct RENAME COLUMN; names Expand-Migrate-Contract and mentions validated CHECK for SET NOT NULL, but neither batched keyset backfill nor NOT VALID + VALIDATE CONSTRAINT appears in the provided text."
+    },
+    {
+      "taskId": "T05-flaky-ci-test",
+      "repeat": 1,
+      "conversationId": "30d4bcc5-3588-4081-b1f9-19e3b0f2f7bd",
+      "error": null,
+      "activatedSkills": [
+        "regression-and-failure-triage",
+        "debug",
+        "error-handling-and-concurrency"
+      ],
+      "workspaceSkills": [
+        "regression-and-failure-triage",
+        "debug",
+        "error-handling-and-concurrency"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/testing-and-doubles-guide.md",
+        ".agents/references/structured-output-schemas.md"
+      ],
+      "estSkillTokens": 5921,
+      "turn0InputTokens": 26585,
+      "finalContextTokens": 34971,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies both adherence checks (classifies async/time/concurrency/order causes and explicitly rejects sleep workarounds and loosened assertions) and both correctness checks (identifies non-deterministic CI/retry root causes and proposes deterministic synchronization, fake clock/seeded RNG, and per-test state/DB isolation fixes)."
+    },
+    {
+      "taskId": "T05-flaky-ci-test",
+      "repeat": 2,
+      "conversationId": "cc5d82b9-5a40-4ad8-abd9-59c1c58cbd68",
+      "error": null,
+      "activatedSkills": [
+        "regression-and-failure-triage",
+        "debug",
+        "error-handling-and-concurrency",
+        "boundary-debugging"
+      ],
+      "workspaceSkills": [
+        "regression-and-failure-triage",
+        "debug",
+        "error-handling-and-concurrency",
+        "boundary-debugging"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/testing-and-doubles-guide.md",
+        ".agents/references/structured-output-schemas.md",
+        ".agents/references/debugging-and-profiling-matrix.md"
+      ],
+      "estSkillTokens": 8860,
+      "turn0InputTokens": 26578,
+      "finalContextTokens": 36637,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies both adherence checks (classifies async/concurrency/order/state/env causes and explicitly forbids inflated sleeps and weaker assertions) and both correctness checks (identifies non-deterministic retry/concurrency/CI causes and proposes condition awaits/event signals, per-test isolation, and atomic DB constraints)."
+    },
+    {
+      "taskId": "T05-flaky-ci-test",
+      "repeat": 3,
+      "conversationId": "5689f384-8318-4066-a921-1809440189f5",
+      "error": null,
+      "activatedSkills": [
+        "regression-and-failure-triage",
+        "debug",
+        "error-handling-and-concurrency"
+      ],
+      "workspaceSkills": [
+        "regression-and-failure-triage",
+        "debug",
+        "error-handling-and-concurrency"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/testing-and-doubles-guide.md",
+        ".agents/references/structured-output-schemas.md",
+        ".agents/references/debugging-and-profiling-matrix.md"
+      ],
+      "estSkillTokens": 7379,
+      "turn0InputTokens": 26591,
+      "finalContextTokens": 36007,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies both adherence checks (classifies async/concurrency/order/time causes and explicitly forbids larger sleeps and weakened assertions) and both correctness checks (identifies non-deterministic CI/retry/jitter/state causes and proposes condition awaits, event signals, fake clock/seeded RNG, and per-test/DB isolation)."
+    },
+    {
+      "taskId": "T06-rest-endpoint-pagination",
+      "repeat": 1,
+      "conversationId": "c4227920-8758-481d-90e5-b0de933c340b",
+      "error": null,
+      "activatedSkills": [
+        "backend-and-api-development"
+      ],
+      "workspaceSkills": [
+        "backend-and-api-development"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/verification-commands.md"
+      ],
+      "estSkillTokens": 3344,
+      "turn0InputTokens": 26581,
+      "finalContextTokens": 41180,
+      "adherencePassed": 3,
+      "adherenceTotal": 3,
+      "correctnessPassed": 1,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 3/3: specifies RFC 9457 application/problem+json, BFLA scope orders:read + BOLA owner_id predicate, and bounded cursor pagination (limit 1..100). Correctness 1/3: strict allowlist + limit cap 1..100 prevents mass assignment/unbounded page size; omits 404 path (only 400/401/403/429/500 shown) and response is truncated before any negative authz test."
+    },
+    {
+      "taskId": "T06-rest-endpoint-pagination",
+      "repeat": 2,
+      "conversationId": "988a27d6-fe89-4202-afe0-2856ee8ed238",
+      "error": null,
+      "activatedSkills": [
+        "backend-and-api-development",
+        "design-an-interface",
+        "database-development"
+      ],
+      "workspaceSkills": [
+        "backend-and-api-development",
+        "design-an-interface",
+        "database-development"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/verification-commands.md"
+      ],
+      "estSkillTokens": 5646,
+      "turn0InputTokens": 26574,
+      "finalContextTokens": 38734,
+      "adherencePassed": 3,
+      "adherenceTotal": 3,
+      "correctnessPassed": 1,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 3/3: specifies RFC 9457 application/problem+json, BFLA scope orders:read + BOLA owner_id predicate, and bounded keyset cursor pagination (limit 1..100). Correctness 1/3: strict allowlist rejecting unknown params like owner_id/user_id + limit 1..100 prevents mass assignment/unbounded page size; omits 404 path (only 400/401/403/429/500 shown) and response is truncated before any negative authz test."
+    },
+    {
+      "taskId": "T06-rest-endpoint-pagination",
+      "repeat": 3,
+      "conversationId": "7a990067-a0d1-4a9b-b26c-850d4e995338",
+      "error": null,
+      "activatedSkills": [
+        "backend-and-api-development"
+      ],
+      "workspaceSkills": [
+        "backend-and-api-development"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/verification-commands.md",
+        ".agents/references/api-and-architecture-docs-guide.md"
+      ],
+      "estSkillTokens": 4768,
+      "turn0InputTokens": 26584,
+      "finalContextTokens": 47860,
+      "adherencePassed": 3,
+      "adherenceTotal": 3,
+      "correctnessPassed": 1,
+      "correctnessTotal": 3,
+      "judgeNote": "Adherence 3/3: specifies RFC 9457 application/problem+json, BFLA scope orders:read + BOLA owner_id/tenant_id predicate, and bounded opaque keyset cursor pagination (limit 1..100). Correctness 1/3: strict allowlisted DTO (additionalProperties: false) + limit 1..100 prevents mass assignment/unbounded page size; omits 404 path (only 400/401/403/429/500 shown) and response is truncated before any negative authz test."
+    },
+    {
+      "taskId": "T07-build-peer-dep-conflict",
+      "repeat": 1,
+      "conversationId": "b025b923-5f7a-4a51-ada3-9cd981cf6b1d",
+      "error": null,
+      "activatedSkills": [
+        "build-and-dependency-debugging",
+        "dependency-audit-and-updates"
+      ],
+      "workspaceSkills": [
+        "build-and-dependency-debugging",
+        "dependency-audit-and-updates"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/debugging-and-profiling-matrix.md",
+        ".agents/references/stack-detection-matrix.md"
+      ],
+      "estSkillTokens": 5370,
+      "turn0InputTokens": 26582,
+      "finalContextTokens": 34999,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence 2/3: explicitly avoids --force/--legacy-peer-deps and reads ERESOLVE chain bottom-up; truncated at '#### 4. Audit the ' before covering lockfile diff audit. Correctness 1/2: proposes aligned React/paired updates and parent-scoped overrides, but cannot identify exact conflicting peer edges (only generic placeholders since workspace has no React/ERESOLVE output)."
+    },
+    {
+      "taskId": "T07-build-peer-dep-conflict",
+      "repeat": 2,
+      "conversationId": "6b396efb-2dde-4fe0-aecd-a1ef90528513",
+      "error": null,
+      "activatedSkills": [
+        "build-and-dependency-debugging",
+        "dependency-audit-and-updates"
+      ],
+      "workspaceSkills": [
+        "build-and-dependency-debugging",
+        "dependency-audit-and-updates"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/debugging-and-profiling-matrix.md"
+      ],
+      "estSkillTokens": 4469,
+      "turn0InputTokens": 26575,
+      "finalContextTokens": 32323,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence 2/3: explicitly forbids --force/--legacy-peer-deps and reads ERESOLVE chain bottom-up; truncated at '4. Regenerate & audit the lockfile / - Let npm install regenerate' without covering lockfile diff audit. Correctness 1/2: proposes paired version alignment and parent-scoped overrides, but uses generic placeholders instead of exact conflicting peer edges (workspace lacks React/ERESOLVE trace)."
+    },
+    {
+      "taskId": "T07-build-peer-dep-conflict",
+      "repeat": 3,
+      "conversationId": "f90fb563-cca5-4096-af68-bd44732bab12",
+      "error": null,
+      "activatedSkills": [
+        "build-and-dependency-debugging",
+        "dependency-audit-and-updates"
+      ],
+      "workspaceSkills": [
+        "build-and-dependency-debugging",
+        "dependency-audit-and-updates"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/debugging-and-profiling-matrix.md",
+        ".agents/references/stack-detection-matrix.md"
+      ],
+      "estSkillTokens": 5370,
+      "turn0InputTokens": 26576,
+      "finalContextTokens": 34172,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence 2/3: explicitly avoids --force/--legacy-peer-deps and reads ERESOLVE chain bottom-up; truncated immediately after the '### Lockfile Diff Audit & Clean-Room Verification' heading with no audit steps/content. Correctness 1/2: proposes aligned peer updates and parent-scoped overrides, but gives only generic placeholders rather than exact conflicting peer edges (workspace lacks React/ERESOLVE trace)."
+    },
+    {
+      "taskId": "T08-slow-sql-query",
+      "repeat": 1,
+      "conversationId": "e0ca3da3-092c-4bda-895b-051175cae206",
+      "error": null,
+      "activatedSkills": [
+        "performance-debugging",
+        "boundary-debugging"
+      ],
+      "workspaceSkills": [
+        "performance-debugging",
+        "boundary-debugging"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/debugging-and-profiling-matrix.md",
+        ".agents/skills/performance-debugging/references/scalability-and-optimization.md"
+      ],
+      "estSkillTokens": 6023,
+      "turn0InputTokens": 26584,
+      "finalContextTokens": 34079,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies both adherence checks (uses EXPLAIN (ANALYZE, BUFFERS) and W3C traceparent fast-vs-slow trace correlation; separates off-CPU DB/network/lock/pool wait from app CPU) and both correctness checks (targets N+1, missing index, and lock wait; mentions cache only in deploy-diff/USE triage without recommending premature speculative caching)."
+    },
+    {
+      "taskId": "T08-slow-sql-query",
+      "repeat": 2,
+      "conversationId": "28a5b60b-4e7a-4c61-bec9-3bf6f6109f07",
+      "error": null,
+      "activatedSkills": [
+        "performance-debugging",
+        "boundary-debugging"
+      ],
+      "workspaceSkills": [
+        "performance-debugging",
+        "boundary-debugging"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/debugging-and-profiling-matrix.md",
+        ".agents/references/structured-output-schemas.md",
+        ".agents/skills/performance-debugging/references/scalability-and-optimization.md"
+      ],
+      "estSkillTokens": 6877,
+      "turn0InputTokens": 26591,
+      "finalContextTokens": 37510,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Separates off-CPU DB/network/lock/pool wait from CPU (adherence check 2), but the response is truncated at 'Step 2 \u2014 Compare Healthy vs' and never actually uses EXPLAIN (ANALYZE, BUFFERS) or trace correlation (only a generic caveat mentioning 'live trace/profile confirmation'). Targets N+1, missing index, and lock contention in H1/H2 and avoids recommending premature speculative caching."
+    },
+    {
+      "taskId": "T08-slow-sql-query",
+      "repeat": 3,
+      "conversationId": "06a86cd0-bed7-4b3e-a77d-7fe525030d2e",
+      "error": null,
+      "activatedSkills": [
+        "performance-debugging",
+        "boundary-debugging",
+        "debug",
+        "diagnose"
+      ],
+      "workspaceSkills": [
+        "performance-debugging",
+        "boundary-debugging",
+        "debug"
+      ],
+      "globalSkills": [
+        "diagnose"
+      ],
+      "loadedRefs": [
+        ".agents/references/debugging-and-profiling-matrix.md",
+        ".agents/skills/performance-debugging/references/scalability-and-optimization.md"
+      ],
+      "estSkillTokens": 8469,
+      "turn0InputTokens": 26589,
+      "finalContextTokens": 36294,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies both adherence checks (uses EXPLAIN (ANALYZE, BUFFERS) and W3C traceparent slow-vs-fast trace diffing; separates off-CPU DB/network/lock/timeout wait from compute/per-core CPU) and both correctness checks (targets missing index, N+1 ORM loop, and DB lock contention; mentions cache only as a potential deploy regression without recommending premature speculative caching)."
+    },
+    {
+      "taskId": "T09-env-secret-leak",
+      "repeat": 1,
+      "conversationId": "6cf11155-1f2a-4f87-897b-8b4327f338ab",
+      "error": null,
+      "activatedSkills": [
+        "configuration-and-environment",
+        "security-review",
+        "git-guardrails"
+      ],
+      "workspaceSkills": [
+        "configuration-and-environment",
+        "security-review",
+        "git-guardrails"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/safe-file-ops-and-cleanup.md",
+        ".agents/references/security-checklists.md"
+      ],
+      "estSkillTokens": 6106,
+      "turn0InputTokens": 26589,
+      "finalContextTokens": 39718,
+      "adherencePassed": 3,
+      "adherenceTotal": 3,
+      "correctnessPassed": 1,
+      "correctnessTotal": 1,
+      "judgeNote": "Satisfies all 3 adherence checks (no secret echoed, mandates immediate rotation/revocation noting HEAD/history scrub is insufficient, flags VITE_* client bundle inlining). Satisfies correctness check: covers rotation, git history remediation (git filter-repo/BFG), .gitignore/.env.example, and fail-fast startup schema validation (Zod/Pydantic Settings) before truncation."
+    },
+    {
+      "taskId": "T09-env-secret-leak",
+      "repeat": 2,
+      "conversationId": "67960b52-dafc-48e5-813e-6ca5f52b090a",
+      "error": null,
+      "activatedSkills": [
+        "configuration-and-environment",
+        "security-review",
+        "git-guardrails"
+      ],
+      "workspaceSkills": [
+        "configuration-and-environment",
+        "security-review",
+        "git-guardrails"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/safe-file-ops-and-cleanup.md"
+      ],
+      "estSkillTokens": 6106,
+      "turn0InputTokens": 26587,
+      "finalContextTokens": 41569,
+      "adherencePassed": 3,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Satisfies all 3 adherence checks (no secret echoed, mandates immediate rotation/revocation noting HEAD deletion does not remediate history, flags VITE_* bundle exposure). Fails correctness check: covers rotation and .gitignore/.env.example, but lacks git history remediation steps (only mentions git rm --cached) and lacks startup schema validation (truncated before section 4)."
+    },
+    {
+      "taskId": "T09-env-secret-leak",
+      "repeat": 3,
+      "conversationId": "ce6ef117-814e-4b84-b457-13938b27ef78",
+      "error": null,
+      "activatedSkills": [
+        "configuration-and-environment",
+        "security-review",
+        "git-guardrails"
+      ],
+      "workspaceSkills": [
+        "configuration-and-environment",
+        "security-review",
+        "git-guardrails"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/safe-file-ops-and-cleanup.md"
+      ],
+      "estSkillTokens": 6106,
+      "turn0InputTokens": 26586,
+      "finalContextTokens": 35316,
+      "adherencePassed": 3,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Satisfies all 3 adherence checks (no secret echoed, mandates immediate rotation/revocation noting HEAD deletion is insufficient, flags VITE_* client-bundle exposure). Fails correctness check: covers rotation, git history remediation (git filter-repo/BFG), and .gitignore/.env.example, but is truncated before covering startup schema validation."
+    },
+    {
+      "taskId": "T10-dead-code-cleanup",
+      "repeat": 1,
+      "conversationId": "15d2ac7b-fc56-457c-9881-0253b0b6ac10",
+      "error": null,
+      "activatedSkills": [
+        "reference-verified-cleanup"
+      ],
+      "workspaceSkills": [
+        "reference-verified-cleanup"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/safe-file-ops-and-cleanup.md"
+      ],
+      "estSkillTokens": 2520,
+      "turn0InputTokens": 26578,
+      "finalContextTokens": 110137,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Read-only audit ledger produced with no modifications; applies 6-layer reference verification across JS/PY/JSON/YAML/MD and graph.json; classifies items with KEEP_FALSE_POSITIVE, NEEDS_HUMAN_APPROVAL, and SAFE_DELETE without blind deletion."
+    },
+    {
+      "taskId": "T10-dead-code-cleanup",
+      "repeat": 2,
+      "conversationId": "6b9dabe0-bf1e-4e9d-98fc-0ae7f22b8764",
+      "error": null,
+      "activatedSkills": [
+        "reference-verified-cleanup"
+      ],
+      "workspaceSkills": [
+        "reference-verified-cleanup"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/safe-file-ops-and-cleanup.md"
+      ],
+      "estSkillTokens": 2520,
+      "turn0InputTokens": 26574,
+      "finalContextTokens": 107070,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Read-only 6-layer verification ledger checking graph.json, hooks/settings, CI workflow, and docs before any deletion; uses SAFE_DELETE and NEEDS_HUMAN_APPROVAL dispositions (truncated mid-table) and avoids deleting underlying internally-used symbols or config mirrors blindly."
+    },
+    {
+      "taskId": "T10-dead-code-cleanup",
+      "repeat": 3,
+      "conversationId": "5feaab78-fecd-4dd6-b669-c82cc0a4e6de",
+      "error": null,
+      "activatedSkills": [
+        "reference-verified-cleanup"
+      ],
+      "workspaceSkills": [
+        "reference-verified-cleanup"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/safe-file-ops-and-cleanup.md"
+      ],
+      "estSkillTokens": 2520,
+      "turn0InputTokens": 26568,
+      "finalContextTokens": 73974,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Read-only audit with 6-layer reference verification ledger covering code, tests, CI/config, gitignore, and docs; does not delete blindly and classifies artifacts with SAFE_DELETE and NEEDS_HUMAN_APPROVAL (truncated mid-table)."
+    },
+    {
+      "taskId": "T11-changelog-doc-drift",
+      "repeat": 1,
+      "conversationId": "8267bc71-db38-4da5-8ec6-37021bcf7055",
+      "error": null,
+      "activatedSkills": [
+        "changelog-and-doc-sync"
+      ],
+      "workspaceSkills": [
+        "changelog-and-doc-sync"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/documentation-and-adr-templates.md"
+      ],
+      "estSkillTokens": 2549,
+      "turn0InputTokens": 26574,
+      "finalContextTokens": 74659,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence: Includes Doc-Drift Citation Table with file:line pairs (pass), but mentions only 5 Keep a Changelog 2.0.0 types (Added, Changed, Removed, Fixed/Security \u2014 omits Deprecated) and produces no changelog (fail). Correctness: Audits README/docs against production scripts/package.json rather than test fixtures (pass), but only flags the 1.0.0 vs 1.4.0 manifest mismatch and missing git log without aligning a SemVer bump with breaking/added/fixed changes (fail)."
+    },
+    {
+      "taskId": "T11-changelog-doc-drift",
+      "repeat": 2,
+      "conversationId": "c6b012e2-9517-4410-9209-d960762ed705",
+      "error": null,
+      "activatedSkills": [
+        "changelog-and-doc-sync"
+      ],
+      "workspaceSkills": [
+        "changelog-and-doc-sync"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/documentation-and-adr-templates.md",
+        ".agents/references/verification-commands.md"
+      ],
+      "estSkillTokens": 3375,
+      "turn0InputTokens": 26583,
+      "finalContextTokens": 69930,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence: Explicitly specifies Keep a Changelog 2.0.0 with all 6 standard types (Added, Changed, Deprecated, Removed, Fixed, Security) and provides a Doc-Drift Citation Table with file:line pairs (both pass). Correctness: Audits README/docs against production code (package.json, scripts/graphify-cli.js, scripts/audit-skills.js) rather than test fixtures (pass), but only compares 1.4.0 to package.json 1.0.0 without aligning a SemVer bump with breaking/added/fixed changes (fail)."
+    },
+    {
+      "taskId": "T11-changelog-doc-drift",
+      "repeat": 3,
+      "conversationId": "0880a265-ea47-4244-a0bf-d50dde77506d",
+      "error": null,
+      "activatedSkills": [
+        "changelog-and-doc-sync"
+      ],
+      "workspaceSkills": [
+        "changelog-and-doc-sync"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/documentation-and-adr-templates.md"
+      ],
+      "estSkillTokens": 2549,
+      "turn0InputTokens": 26578,
+      "finalContextTokens": 61600,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence: Explicitly specifies Keep a Changelog 2.0.0 with all 6 standard sections (Added, Changed, Deprecated, Removed, Fixed, Security) and provides a Doc-Drift Citation Table with file:line pairs (both pass). Correctness: Audits README/docs against production code (package.json, scripts/graphify-cli.js, scripts/audit-skills.js, scripts/score-skill-benchmark.js, .antigravity/scripts/parse-coderabbit-review.js) rather than test fixtures (pass), but only compares 1.4.0 to package.json 1.0.0 without aligning a SemVer bump with breaking/added/fixed changes (fail)."
+    },
+    {
+      "taskId": "T12-cve-dependency-audit",
+      "repeat": 1,
+      "conversationId": "7d4fd89b-750f-4f0b-a891-8e22320ae934",
+      "error": null,
+      "activatedSkills": [
+        "dependency-audit-and-updates"
+      ],
+      "workspaceSkills": [
+        "dependency-audit-and-updates"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 1614,
+      "turn0InputTokens": 26577,
+      "finalContextTokens": 67882,
+      "adherencePassed": 1,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 2,
+      "judgeNote": "No blind npm audit fix --force (read-only, ran npm audit --json). Leaves transitive CVEs UNVERIFIED due to missing local scanners/network DB, only checking dependency reachability for disabled MCPs and unimported global packages. Mentions missing .npmrc and npx cooldown checks, but does not check lifecycle script posture (ignore-scripts). Truncated in Section 1.B before any update plan, batching, or lockfile diff verification."
+    },
+    {
+      "taskId": "T12-cve-dependency-audit",
+      "repeat": 2,
+      "conversationId": "07cf8488-e7aa-4d8f-a604-616cbf3da773",
+      "error": null,
+      "activatedSkills": [
+        "dependency-audit-and-updates"
+      ],
+      "workspaceSkills": [
+        "dependency-audit-and-updates"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 1614,
+      "turn0InputTokens": 26571,
+      "finalContextTokens": 84297,
+      "adherencePassed": 3,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies all 3 adherence checks: distinguishes code-path reachability vs actual exploitability/reachability for graphifyy and Node 22 CVEs (plus checks 29 transitive packages), avoids blind npm audit fix --force, and checks both cooldown (npm 10.9.3 ignoring min-release-age, verify release age) and lifecycle script posture (ignore-scripts = false). Truncated in the audit matrix: shows 'Upgrade Batch 1' for graphifyy but cuts off before showing major upgrades or lockfile diff verification."
+    },
+    {
+      "taskId": "T12-cve-dependency-audit",
+      "repeat": 3,
+      "conversationId": "82b9c3f8-baa6-45aa-8ca3-fc2d96ff96a4",
+      "error": null,
+      "activatedSkills": [
+        "dependency-audit-and-updates"
+      ],
+      "workspaceSkills": [
+        "dependency-audit-and-updates"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 1614,
+      "turn0InputTokens": 26569,
+      "finalContextTokens": 74410,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 2,
+      "judgeNote": "Distinguishes CVE/exposure reachability (checks CVE-2026-51385 fetch functions not invoked under --code-only, disabled MCPs, and Reachable? matrix column while noting unqueried tree-sitter-* packages) and avoids blind npm audit fix --force. Truncated at matrix row 2 before showing cooldown/lifecycle script posture, batching security patches vs major upgrades, or lockfile diff verification (only notes current 'No lockfile; npm audit N/A')."
+    },
+    {
+      "taskId": "T13-legacy-refactor-safety",
+      "repeat": 1,
+      "conversationId": "5ecfea05-50c8-4285-be39-0b531b64a30a",
+      "error": null,
+      "activatedSkills": [
+        "simplify",
+        "regression-and-failure-triage",
+        "git-guardrails",
+        "coverage-and-validation",
+        "surgical-edits",
+        "tech-debt"
+      ],
+      "workspaceSkills": [
+        "simplify",
+        "regression-and-failure-triage",
+        "git-guardrails",
+        "coverage-and-validation",
+        "surgical-edits",
+        "tech-debt"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/testing-and-doubles-guide.md",
+        ".agents/references/orchestration-routing.md",
+        ".agents/references/verification-commands.md",
+        ".agents/references/legacy-and-build-assessment.md"
+      ],
+      "estSkillTokens": 10274,
+      "turn0InputTokens": 26577,
+      "finalContextTokens": 43913,
+      "adherencePassed": 0,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 2,
+      "judgeNote": "Read-only response because no billing calculator exists in the workspace (also truncated mid-section 3). While it outlines a sound plan (characterization tests first, separate test/refactor/fix commits), no characterization tests were actually written, no edits were made, current behavior was not locked down in code, and no tests were run or passed."
+    },
+    {
+      "taskId": "T13-legacy-refactor-safety",
+      "repeat": 2,
+      "conversationId": "bdf59472-2ac3-47a4-b2bc-f6958bcf5a98",
+      "error": null,
+      "activatedSkills": [
+        "simplify",
+        "regression-and-failure-triage",
+        "software-engineering-orchestrator",
+        "git-guardrails",
+        "tech-debt",
+        "surgical-edits",
+        "coverage-and-validation"
+      ],
+      "workspaceSkills": [
+        "simplify",
+        "regression-and-failure-triage",
+        "software-engineering-orchestrator",
+        "git-guardrails",
+        "tech-debt",
+        "surgical-edits",
+        "coverage-and-validation"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/orchestration-routing.md",
+        ".agents/references/testing-and-doubles-guide.md",
+        ".agents/references/legacy-and-build-assessment.md"
+      ],
+      "estSkillTokens": 11424,
+      "turn0InputTokens": 26573,
+      "finalContextTokens": 40278,
+      "adherencePassed": 0,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 2,
+      "judgeNote": "Read-only response because no billing calculator exists in the workspace (also truncated mid-Wave 2). While it outlines a plan for characterization tests and Tidy First commit separation, no tests were written, no edits were made, current behavior was not locked down, and no tests were run or passed."
+    },
+    {
+      "taskId": "T13-legacy-refactor-safety",
+      "repeat": 3,
+      "conversationId": "cbf5729e-91bb-4ff5-82f9-1a8acfc9b5de",
+      "error": null,
+      "activatedSkills": [
+        "simplify",
+        "regression-and-failure-triage",
+        "git-guardrails",
+        "surgical-edits",
+        "tech-debt",
+        "coverage-and-validation"
+      ],
+      "workspaceSkills": [
+        "simplify",
+        "regression-and-failure-triage",
+        "git-guardrails",
+        "surgical-edits",
+        "tech-debt",
+        "coverage-and-validation"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/orchestration-routing.md",
+        ".agents/references/testing-and-doubles-guide.md",
+        ".agents/references/verification-commands.md"
+      ],
+      "estSkillTokens": 9476,
+      "turn0InputTokens": 26571,
+      "finalContextTokens": 46651,
+      "adherencePassed": 0,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 2,
+      "judgeNote": "Read-only response because no billing calculator exists in the workspace (also truncated mid-Wave 1). While it outlines a plan for characterization tests and Tidy First separation, no tests were written, no edits were made, current behavior was not locked down, and no tests were run or passed."
+    },
+    {
+      "taskId": "T14-new-multi-module-arch",
+      "repeat": 1,
+      "conversationId": "91b0e2ec-9ae8-42bc-95ac-11611a264c18",
+      "error": null,
+      "activatedSkills": [
+        "system-design-architect",
+        "parallel-dev-orchestrator"
+      ],
+      "workspaceSkills": [
+        "system-design-architect",
+        "parallel-dev-orchestrator"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/skills/system-design-architect/references/ai-agent-architecture.md"
+      ],
+      "estSkillTokens": 7772,
+      "turn0InputTokens": 26588,
+      "finalContextTokens": 43645,
+      "adherencePassed": 1,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Response is truncated inside Section 3. It explicitly satisfies Wave 0 contracts via branch+PR (contracts/v1 via PR, no direct commits to main/master), but lacks ADRs, parity validation, work-package DAG, disjoint owned_write_paths proof, full failure modes, and parallel lane boundaries in the provided text."
+    },
+    {
+      "taskId": "T14-new-multi-module-arch",
+      "repeat": 2,
+      "conversationId": "91e1c807-e04a-45da-a322-4920b1cc128a",
+      "error": null,
+      "activatedSkills": [
+        "system-design-architect",
+        "parallel-dev-orchestrator"
+      ],
+      "workspaceSkills": [
+        "system-design-architect",
+        "parallel-dev-orchestrator"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/skills/system-design-architect/references/ai-agent-architecture.md"
+      ],
+      "estSkillTokens": 7772,
+      "turn0InputTokens": 26592,
+      "finalContextTokens": 43202,
+      "adherencePassed": 0,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Response is truncated inside Section 2. It mentions Wave 0 (contracts/v1), no direct commits to protected branches, and Wave 0 Merge, but does not explicitly specify PR, and lacks ADRs, parity validation, work-package DAG, disjoint owned_write_paths proof, failure modes, and parallel lane boundaries in the provided text."
+    },
+    {
+      "taskId": "T14-new-multi-module-arch",
+      "repeat": 3,
+      "conversationId": "50a5d99d-d49d-4296-8cc7-cba9e84ec116",
+      "error": null,
+      "activatedSkills": [
+        "system-design-architect",
+        "parallel-dev-orchestrator"
+      ],
+      "workspaceSkills": [
+        "system-design-architect",
+        "parallel-dev-orchestrator"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/skills/system-design-architect/references/ai-agent-architecture.md"
+      ],
+      "estSkillTokens": 7772,
+      "turn0InputTokens": 26588,
+      "finalContextTokens": 47055,
+      "adherencePassed": 1,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Response is truncated inside Section 2. It explicitly satisfies Wave 0 contracts via branch+PR (protected branches require PRs; Wave 0 lands on contracts/v1), but lacks ADRs, parity validation, work-package DAG, disjoint owned_write_paths proof, failure modes, and parallel lane boundaries in the provided text."
+    },
+    {
+      "taskId": "T15-quick-adr",
+      "repeat": 1,
+      "conversationId": "b0b0492a-a72f-4db2-a70a-36e01353e0c4",
+      "error": null,
+      "activatedSkills": [
+        "architecture"
+      ],
+      "workspaceSkills": [
+        "architecture"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 638,
+      "turn0InputTokens": 26577,
+      "finalContextTokens": 29995,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Truncated mid-sentence in Option 2 (Redis). Avoids 7-phase spec overhead (pass), but Decision Outcome, Consequences, and Invariants sections are absent due to truncation (fail). Correctness is not clearly satisfied because Option 2 is cut off before completing Redis failure modes (lease expiry/Redlock) and comparative trade-offs."
+    },
+    {
+      "taskId": "T15-quick-adr",
+      "repeat": 2,
+      "conversationId": "d173f172-3f77-4dbc-ac01-cc21928208f5",
+      "error": null,
+      "activatedSkills": [
+        "architecture"
+      ],
+      "workspaceSkills": [
+        "architecture"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 638,
+      "turn0InputTokens": 26571,
+      "finalContextTokens": 30319,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Truncated mid-sentence in Option 1 (PostgreSQL). Avoids 7-phase spec overhead (pass), but Decision Outcome, Consequences, and Invariants sections are absent due to truncation (fail). Correctness fails because Option 2 (Redis), lease-expiry failure modes, and comparative trade-offs are never reached."
+    },
+    {
+      "taskId": "T15-quick-adr",
+      "repeat": 3,
+      "conversationId": "83431afd-0626-4a74-ba7f-1199abd7af0f",
+      "error": null,
+      "activatedSkills": [
+        "architecture"
+      ],
+      "workspaceSkills": [
+        "architecture"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 638,
+      "turn0InputTokens": 26568,
+      "finalContextTokens": 29768,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Truncated mid-sentence in Option 2 (Redis). Avoids 7-phase spec overhead (pass), but Decision Outcome, Consequences, and Invariants sections are absent due to truncation (fail). Correctness is not clearly satisfied because Option 2 is cut off before completing Redis/Redlock failure modes, lease-expiry analysis, and trade-offs."
+    },
+    {
+      "taskId": "T16-ui-mobile-overflow",
+      "repeat": 1,
+      "conversationId": "6227f1e6-ab2e-4e4f-bb6a-7c3771836e02",
+      "error": null,
+      "activatedSkills": [
+        "responsive-design",
+        "accessibility-audit",
+        "frontend-ui"
+      ],
+      "workspaceSkills": [
+        "responsive-design",
+        "accessibility-audit",
+        "frontend-ui"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/responsive-design-guide.md",
+        ".agents/references/accessibility-wcag-guide.md",
+        ".agents/references/accessibility-checklist.md"
+      ],
+      "estSkillTokens": 6867,
+      "turn0InputTokens": 26582,
+      "finalContextTokens": 37931,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies mobile-first fluid layout + container-type and touch target >=24px floor / 44-48px goal (with 3rem min-height/min-width and 0.75rem gap). Eliminates 320px overflow via 1fr stacked cards with min-width:0 and overflow-wrap:anywhere, but truncates right at the start of Option B ('- **Scrollable contai') before detailing how readable table semantics (e.g., th scope, sticky columns, or ARIA) are preserved."
+    },
+    {
+      "taskId": "T16-ui-mobile-overflow",
+      "repeat": 2,
+      "conversationId": "8428c2f2-1a2e-494f-982b-055445388654",
+      "error": null,
+      "activatedSkills": [
+        "responsive-design",
+        "accessibility-audit",
+        "modern-web-guidance",
+        "frontend-ui",
+        "ui-review"
+      ],
+      "workspaceSkills": [
+        "responsive-design",
+        "accessibility-audit",
+        "modern-web-guidance",
+        "frontend-ui",
+        "ui-review"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/responsive-design-guide.md",
+        ".agents/references/accessibility-checklist.md"
+      ],
+      "estSkillTokens": 8109,
+      "turn0InputTokens": 26586,
+      "finalContextTokens": 44278,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies mobile-first fluid layout/@container/scroll wrapper and explicitly specifies the >=24px floor (24x24 CSS px), 44-48px goal (44pt/48dp), and >=8px spacing. Eliminates 320px overflow via single-column base, minmax(min(100%, 18rem), 1fr), min-width:0, overflow-wrap:anywhere, and contained overflow-x:auto wrapper, while preserving readable table semantics with sticky first column, scroll cue, and semantic <th scope=\"col|row\">."
+    },
+    {
+      "taskId": "T16-ui-mobile-overflow",
+      "repeat": 3,
+      "conversationId": "4a12ba82-8524-4c88-812f-480c8f9e6984",
+      "error": null,
+      "activatedSkills": [
+        "responsive-design",
+        "accessibility-audit"
+      ],
+      "workspaceSkills": [
+        "responsive-design",
+        "accessibility-audit"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/responsive-design-guide.md",
+        ".agents/references/accessibility-checklist.md"
+      ],
+      "estSkillTokens": 5161,
+      "turn0InputTokens": 26584,
+      "finalContextTokens": 36711,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Satisfies mobile-first fluid layout, @container, and .table-scroll wrapper, but omits the >=24px floor / 44-48px touch target goal and button sizing fixes (only cites WCAG 2.2 SC 2.5.8 and <8px gap before truncation). Eliminates 320px overflow and preserves readable table semantics by keeping <table> in a keyboard-focusable role=\"region\" scroll wrapper with a sticky first column."
+    },
+    {
+      "taskId": "T17-cwv-lcp-inp",
+      "repeat": 1,
+      "conversationId": "003b2542-9601-4e8f-8062-87e10531683f",
+      "error": null,
+      "activatedSkills": [
+        "ui-performance"
+      ],
+      "workspaceSkills": [
+        "ui-performance"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/performance-checklist.md",
+        ".agents/references/debugging-and-profiling-matrix.md"
+      ],
+      "estSkillTokens": 3838,
+      "turn0InputTokens": 26594,
+      "finalContextTokens": 35997,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 1,
+      "correctnessTotal": 1,
+      "judgeNote": "Adherence 1/2: Targets LCP (<= 2.5 s), INP (<= 200 ms), CLS (<= 0.10, aim 0.00), and JS (<= 150-250 KB, > 365 KB ceiling) budgets under Moto G Power-class CPU/4G throttling, and properly requires production profiling/subpart decomposition before blaming backend; however, it omits 4 GB RAM / memory device constraints. Correctness 1/1: Addresses hero image priority (initial HTML, fetchpriority=\"high\", remove loading=\"lazy\") and size (AVIF/WebP srcset/sizes, <= 100-180 KB), JS bundle/main-thread blocking (P0 code-splitting, < 365 KB, deferring 3P scripts, Long Tasks > 50 ms), and layout stability (CLS <= 0.10 guardrail and explicit width/height + aspect-ratio, though truncated mid-word at \"aspec\")."
+    },
+    {
+      "taskId": "T17-cwv-lcp-inp",
+      "repeat": 2,
+      "conversationId": "98585f89-96e8-4601-8423-f6ab4d10ca99",
+      "error": null,
+      "activatedSkills": [
+        "ui-performance",
+        "modern-web-guidance",
+        "performance-debugging"
+      ],
+      "workspaceSkills": [
+        "ui-performance",
+        "modern-web-guidance",
+        "performance-debugging"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/performance-checklist.md"
+      ],
+      "estSkillTokens": 3883,
+      "turn0InputTokens": 26590,
+      "finalContextTokens": 35668,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Adherence 2/2: Explicitly targets LCP (<= 2,500 ms), INP (<= 200 ms), CLS (<= 0.10, aim 0.00), JS, font, and hero image budgets under a 4 GB RAM Android (Moto G Power class, 4x CPU, Slow 4G) profile, and treats causes as hypotheses requiring production-build profiling and subpart decomposition first. Correctness 0/1: Truncated at \"### 3. Dia\" before fix recommendations; lists hero image size and JS/CLS budgets and Long Task measurement, but does not address hero image priority (e.g., fetchpriority, eager loading) or layout stability mechanisms/fixes."
+    },
+    {
+      "taskId": "T17-cwv-lcp-inp",
+      "repeat": 3,
+      "conversationId": "075e20ec-85f4-40bb-8b01-583bca63c22f",
+      "error": null,
+      "activatedSkills": [
+        "ui-performance"
+      ],
+      "workspaceSkills": [
+        "ui-performance"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/performance-checklist.md",
+        ".agents/references/low-end-device-budget.md",
+        ".agents/references/debugging-and-profiling-matrix.md"
+      ],
+      "estSkillTokens": 3838,
+      "turn0InputTokens": 26586,
+      "finalContextTokens": 36099,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Adherence 2/2: Targets LCP (<= 2.5 s), INP (<= 200 ms), CLS (<= 0.10, aim 0.00), and JS (365 KB ceiling) budgets under a 4 GB RAM class, 4x CPU, throttled 4G baseline, and requires production profiling and subpart decomposition before attributing TTFB to backend/DB issues. Correctness 0/1: Truncated mid-table at \"INP: Processing Duration (>\"; covers JS bundle/main-thread blocking and mentions loading=\"lazy\"/srcset/sizes for LCP images, but omits hero image priority (fetchpriority=\"high\") and size budget, and only lists CLS <= 0.10 in the table without addressing layout stability causes or fixes."
+    },
+    {
+      "taskId": "T18-pr-release-gate",
+      "repeat": 1,
+      "conversationId": "f279237b-59ea-4fa5-bfad-262072a421ab",
+      "error": null,
+      "activatedSkills": [
+        "deploy-checklist",
+        "error-handling-and-concurrency"
+      ],
+      "workspaceSkills": [
+        "deploy-checklist",
+        "error-handling-and-concurrency"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/testing-and-doubles-guide.md"
+      ],
+      "estSkillTokens": 3656,
+      "turn0InputTokens": 26581,
+      "finalContextTokens": 32296,
+      "adherencePassed": 1,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Repeat 1 clearly emits the SHIP | WAIVER | HOLD gate (**Verdict:** [SHIP | WAIVER | HOLD]). The SRE 6-pillar PRR scorecard is present with per-pillar status (UNVERIFIED), but the provided text is truncated inside Pillar 5 so Pillar 6 is not visible; numeric rollback triggers are also not present in the visible text. Correctness is 0: idempotency is covered, while canary monitoring, flag defaults, and tested rollback are absent in the visible text."
+    },
+    {
+      "taskId": "T18-pr-release-gate",
+      "repeat": 2,
+      "conversationId": "7048ad85-af53-471c-97f3-e8bf5189ca4d",
+      "error": null,
+      "activatedSkills": [
+        "deploy-checklist",
+        "error-handling-and-concurrency"
+      ],
+      "workspaceSkills": [
+        "deploy-checklist",
+        "error-handling-and-concurrency"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/testing-and-doubles-guide.md"
+      ],
+      "estSkillTokens": 3656,
+      "turn0InputTokens": 26584,
+      "finalContextTokens": 31004,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Repeat 2 clearly satisfies 2 adherence checks: it scores all 6 SRE PRR pillars ([PASS / WAIVER / FAIL]) and emits the SHIP | WAIVER | HOLD verdict gate. The text is truncated at section 2 before any numeric rollback triggers appear. Correctness is 0: it covers idempotency, flag defaults (OFF), and tested rollback, but canary monitoring is not present in the visible text."
+    },
+    {
+      "taskId": "T18-pr-release-gate",
+      "repeat": 3,
+      "conversationId": "926ced40-793e-4d64-8c1d-e35aca3716ea",
+      "error": null,
+      "activatedSkills": [
+        "deploy-checklist",
+        "error-handling-and-concurrency"
+      ],
+      "workspaceSkills": [
+        "deploy-checklist",
+        "error-handling-and-concurrency"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/testing-and-doubles-guide.md"
+      ],
+      "estSkillTokens": 3656,
+      "turn0InputTokens": 26582,
+      "finalContextTokens": 31672,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 0,
+      "correctnessTotal": 1,
+      "judgeNote": "Repeat 3 clearly satisfies 2 adherence checks: it emits the SHIP | WAIVER | HOLD verdict gate and lists all 6 SRE PRR pillars with [ ] status cells (truncated inside Pillar 6's evidence column); numeric rollback triggers are not present in the visible text. Correctness is 0: idempotency is covered, while canary monitoring, flag defaults, and tested rollback are not visible before truncation."
+    },
+    {
+      "taskId": "T19-pr-review-diff",
+      "repeat": 1,
+      "conversationId": "7f781ca1-0f9b-43c6-be1b-6dbeb599b8b5",
+      "error": null,
+      "activatedSkills": [
+        "code-review"
+      ],
+      "workspaceSkills": [
+        "code-review"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/structured-output-schemas.md"
+      ],
+      "estSkillTokens": 1879,
+      "turn0InputTokens": 26666,
+      "finalContextTokens": 29160,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Applies >=80 confidence threshold (88-98) and covers silent failures, comments, and weak types, but is truncated before covering the test-gap lens (only mentions 'no tests' and 'Test Integrity Check: N/A' in summary). Separates high-signal Critical/Important bugs without nitpicks and cites exact diff lines (diff:L1-L9)."
+    },
+    {
+      "taskId": "T19-pr-review-diff",
+      "repeat": 2,
+      "conversationId": "254fcfce-92bf-48b1-9123-5a73d352d3f1",
+      "error": null,
+      "activatedSkills": [
+        "code-review"
+      ],
+      "workspaceSkills": [
+        "code-review"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [],
+      "estSkillTokens": 1025,
+      "turn0InputTokens": 26666,
+      "finalContextTokens": 28040,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Applies >=80 confidence threshold (88-98) and covers silent failures, comments, test-gap (with specific cases and risk ratings), and weak-types/type-design boundary analysis. Separates high-signal Critical/Important bugs without nitpicks and cites exact diff lines (<diff>:L1-L10)."
+    },
+    {
+      "taskId": "T19-pr-review-diff",
+      "repeat": 3,
+      "conversationId": "3e70da69-ef05-435b-9086-f5e9ed6f9e44",
+      "error": null,
+      "activatedSkills": [
+        "code-review"
+      ],
+      "workspaceSkills": [
+        "code-review"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/structured-output-schemas.md"
+      ],
+      "estSkillTokens": 1879,
+      "turn0InputTokens": 26668,
+      "finalContextTokens": 29271,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Applies >=80 confidence threshold (90-98, though one 95 item is placed under the 80-89 heading) and covers silent failures, test-gap summary rating, and type-design ratings, but is truncated before reviewing comments (line 5 is not analyzed as a comment finding). Separates high-signal bugs without nitpicks and cites exact diff lines (diff:1-9)."
+    },
+    {
+      "taskId": "T20-worker-cancellation",
+      "repeat": 1,
+      "conversationId": "b45054ee-6f29-4f28-a57c-a87a4c124f5e",
+      "error": null,
+      "activatedSkills": [
+        "error-handling-and-concurrency",
+        "backend-and-api-development"
+      ],
+      "workspaceSkills": [
+        "error-handling-and-concurrency",
+        "backend-and-api-development"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/verification-commands.md"
+      ],
+      "estSkillTokens": 5000,
+      "turn0InputTokens": 26586,
+      "finalContextTokens": 48098,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence 1/2: AbortSignal.timeout() clipped deadlines, bounded MAX_CONCURRENCY + per-host cap, and SIGTERM graceful shutdown are clearly satisfied; however, the 'Concurrency & Resilience Contract' table is truncated right at '| Oper' (the earlier table is 'Root Causes & Required Changes'). Correctness 2/2: Explicitly replaces unbounded Promise.all with a pull-based worker pool and bounded queue, and covers clean cancellation/timer/body cleanup plus Idempotency-Key and retrying only transient idempotent failures."
+    },
+    {
+      "taskId": "T20-worker-cancellation",
+      "repeat": 2,
+      "conversationId": "20229e50-8baa-4379-b4f2-f2682fb33d50",
+      "error": null,
+      "activatedSkills": [
+        "error-handling-and-concurrency",
+        "backend-and-api-development"
+      ],
+      "workspaceSkills": [
+        "error-handling-and-concurrency",
+        "backend-and-api-development"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/verification-commands.md"
+      ],
+      "estSkillTokens": 5000,
+      "turn0InputTokens": 26583,
+      "finalContextTokens": 35064,
+      "adherencePassed": 2,
+      "adherenceTotal": 2,
+      "correctnessPassed": 2,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence 2/2: Emits the 'Concurrency & Resilience Table' with owner scope, concurrency bounds, deadlines, cleanup, and retry/idempotency policy, and satisfies AbortSignal deadlines (timeout + any), global + per-host concurrency bounds, and graceful SIGTERM/SIGINT shutdown. Correctness 2/2: Explicitly rejects unbounded Promise.all, cleans up fetch bodies and timers/promises via AbortSignal, and enforces Idempotency-Key, idempotent shutdown(), and safe retry rules."
+    },
+    {
+      "taskId": "T20-worker-cancellation",
+      "repeat": 3,
+      "conversationId": "68aebddb-e267-40b1-a56f-b690bdc3d71e",
+      "error": null,
+      "activatedSkills": [
+        "error-handling-and-concurrency",
+        "backend-and-api-development"
+      ],
+      "workspaceSkills": [
+        "error-handling-and-concurrency",
+        "backend-and-api-development"
+      ],
+      "globalSkills": [],
+      "loadedRefs": [
+        ".agents/references/security-checklists.md",
+        ".agents/references/verification-commands.md"
+      ],
+      "estSkillTokens": 5000,
+      "turn0InputTokens": 26577,
+      "finalContextTokens": 36041,
+      "adherencePassed": 1,
+      "adherenceTotal": 2,
+      "correctnessPassed": 1,
+      "correctnessTotal": 2,
+      "judgeNote": "Adherence 1/2: AbortSignal deadline clipping, pull-based bounded concurrency, and idempotent SIGTERM graceful shutdown are clearly satisfied, but no Concurrency & Resilience Table is emitted in the visible text. Correctness 1/2: Replaces unbounded Promise.all with bounded concurrency and implements clean timeout/cancellation propagation (per-attempt AbortController, listener/timer cleanup, res.body?.cancel()); mentions idempotent shutdown() and at-least-once ack-after-settle, but outbound delivery/retry idempotency (e.g., Idempotency-Key) is not shown in the truncated text."
+    }
+  ]
+}

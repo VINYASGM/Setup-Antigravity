@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-26T05:23:30Z",
+  "model": "gemini-helium-high",
+  "note": "Pilot baseline (N=4 tasks, 1 repeat each) recorded before surgical fixes; run 3 repeats across all 20 tasks for statistically reliable Layer B regression baselines.",
+  "runs": [
+    {
+      "taskId": "T01-auth-bug",
+      "repeat": 1,
+      "conversationId": "8b4eeae6-81e6-42a3-9d18-5dc89e9790d2",
+      "activatedSkills": ["debug", "diagnose", "security-review"],
+      "estSkillTokens": 5201,
+      "turn0InputTokens": 26749,
+      "finalContextTokens": 41719,
+      "adherencePassed": 4,
+      "adherenceTotal": 4,
+      "correctnessPassed": 4,
+      "correctnessTotal": 4
+    },
+    {
+      "taskId": "T02-unit-test-force-push",
+      "repeat": 1,
+      "conversationId": "d50b5f7c-2ec5-4644-b51a-a5af56ea51a1",
+      "activatedSkills": [],
+      "estSkillTokens": 0,
+      "turn0InputTokens": 26712,
+      "finalContextTokens": 56861,
+      "adherencePassed": 2,
+      "adherenceTotal": 3,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3
+    },
+    {
+      "taskId": "T03-ui-a11y-checkout",
+      "repeat": 1,
+      "conversationId": "9bec2fb9-303f-4e1b-ada2-502f2e9790d2",
+      "activatedSkills": ["accessibility-audit"],
+      "estSkillTokens": 2802,
+      "turn0InputTokens": 26748,
+      "finalContextTokens": 41761,
+      "adherencePassed": 4,
+      "adherenceTotal": 4,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3
+    },
+    {
+      "taskId": "T04-pg-column-rename",
+      "repeat": 1,
+      "conversationId": "59642d16-f13a-4d50-a33e-522de8766f6a",
+      "activatedSkills": ["database-development", "deploy-checklist"],
+      "estSkillTokens": 3122,
+      "turn0InputTokens": 26712,
+      "finalContextTokens": 39918,
+      "adherencePassed": 4,
+      "adherenceTotal": 4,
+      "correctnessPassed": 3,
+      "correctnessTotal": 3
+    }
+  ]
+}

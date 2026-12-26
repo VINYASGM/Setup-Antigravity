@@ -1,0 +1,3453 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Community 0",
+      "x": 0,
+      "y": 0,
+      "width": 1320,
+      "height": 620,
+      "color": "1"
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_action_checkers",
+      "type": "file",
+      "file": "ACTION_CHECKERS.md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_git_global_value_flags",
+      "type": "file",
+      "file": "GIT_GLOBAL_VALUE_FLAGS.md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_protected_branches",
+      "type": "file",
+      "file": "PROTECTED_BRANCHES.md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_safe_env_templates",
+      "type": "file",
+      "file": "SAFE_ENV_TEMPLATES.md",
+      "x": 620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_sensitive_path_patterns",
+      "type": "file",
+      "file": "SENSITIVE_PATH_PATTERNS.md",
+      "x": 820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard",
+      "type": "file",
+      "file": "branch-guard.js.md",
+      "x": 1020,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_checkgitadd",
+      "type": "file",
+      "file": "checkGitAdd().md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_checkgitbranch",
+      "type": "file",
+      "file": "checkGitBranch().md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_checkgitcommit",
+      "type": "file",
+      "file": "checkGitCommit().md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "type": "file",
+      "file": "checkGitPush().md",
+      "x": 620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_checkgitreset",
+      "type": "file",
+      "file": "checkGitReset().md",
+      "x": 820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_checkpushdelete",
+      "type": "file",
+      "file": "checkPushDelete().md",
+      "x": 1020,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_checkpushrefspec",
+      "type": "file",
+      "file": "checkPushRefspec().md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_extractgitinvocation",
+      "type": "file",
+      "file": "extractGitInvocation().md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_findsensitivefiles",
+      "type": "file",
+      "file": "findSensitiveFiles().md",
+      "x": 420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "type": "file",
+      "file": "findTrackedSensitiveFiles().md",
+      "x": 620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_getcurrentgitbranch",
+      "type": "file",
+      "file": "getCurrentGitBranch().md",
+      "x": 820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_getdelimiterlength",
+      "type": "file",
+      "file": "getDelimiterLength().md",
+      "x": 1020,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_getgitfilelist",
+      "type": "file",
+      "file": "getGitFileList().md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_hasanycommits",
+      "type": "file",
+      "file": "hasAnyCommits().md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_inspectcommand",
+      "type": "file",
+      "file": "inspectCommand().md",
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_isforcepushflag",
+      "type": "file",
+      "file": "isForcePushFlag().md",
+      "x": 620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "type": "file",
+      "file": "isProtectedBranch().md",
+      "x": 820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_issensitivefile",
+      "type": "file",
+      "file": "isSensitiveFile().md",
+      "x": 1020,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_main",
+      "type": "file",
+      "file": "main()_5.md",
+      "x": 20,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_path",
+      "type": "file",
+      "file": "path_5.md",
+      "x": 220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_splitshellcommands",
+      "type": "file",
+      "file": "splitShellCommands().md",
+      "x": 420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_tokenizeargs",
+      "type": "file",
+      "file": "tokenizeArgs().md",
+      "x": 620,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_branch_guard_execsync_execfilesync",
+      "type": "file",
+      "file": "{ execSync, execFileSync }.md",
+      "x": 820,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "Community 1",
+      "x": 1400,
+      "y": 0,
+      "width": 1100,
+      "height": 620,
+      "color": "2"
+    },
+    {
+      "id": "n_agents_settings_schema",
+      "type": "file",
+      "file": "$schema.md",
+      "x": 1420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings",
+      "type": "file",
+      "file": ".agentssettings.json.md",
+      "x": 1620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_reviewgate_autoremediation",
+      "type": "file",
+      "file": "autoRemediation.md",
+      "x": 1820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_reviewgate_automatedreviewengine",
+      "type": "file",
+      "file": "automatedReviewEngine.md",
+      "x": 2020,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_goalpolicy_automatedreviewer",
+      "type": "file",
+      "file": "automatedReviewer.md",
+      "x": 2220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_goalpolicy_basebranch",
+      "type": "file",
+      "file": "baseBranch.md",
+      "x": 1420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_reviewgate_configpath",
+      "type": "file",
+      "file": "configPath.md",
+      "x": 1620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_planningpolicy_disallowhallucinateddependencies",
+      "type": "file",
+      "file": "disallowHallucinatedDependencies.md",
+      "x": 1820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_autoremediation_enabled",
+      "type": "file",
+      "file": "enabled.md",
+      "x": 2020,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_autoremediation_enforcesurgicaledits",
+      "type": "file",
+      "file": "enforceSurgicalEdits.md",
+      "x": 2220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_autoremediation_enforcetdd",
+      "type": "file",
+      "file": "enforceTdd.md",
+      "x": 1420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_goalpolicy",
+      "type": "file",
+      "file": "goalPolicy.md",
+      "x": 1620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_goalpolicy_instructions",
+      "type": "file",
+      "file": "instructions_1.md",
+      "x": 1820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_planningpolicy_instructions",
+      "type": "file",
+      "file": "instructions.md",
+      "x": 2020,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_knowledgesources",
+      "type": "file",
+      "file": "knowledgeSources.md",
+      "x": 2220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_name",
+      "type": "file",
+      "file": "name.md",
+      "x": 1420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_goalpolicy_openpronexhaustion",
+      "type": "file",
+      "file": "openPrOnExhaustion.md",
+      "x": 1620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_autoremediation_parserscript",
+      "type": "file",
+      "file": "parserScript.md",
+      "x": 1820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_planningpolicy",
+      "type": "file",
+      "file": "planningPolicy.md",
+      "x": 2020,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_planningpolicy_primarycontextsource",
+      "type": "file",
+      "file": "primaryContextSource.md",
+      "x": 2220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_planningpolicy_requiregraphtopologyquery",
+      "type": "file",
+      "file": "requireGraphTopologyQuery.md",
+      "x": 1420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_reviewgate",
+      "type": "file",
+      "file": "reviewGate.md",
+      "x": 1620,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_planningpolicy_secondarycontextsource",
+      "type": "file",
+      "file": "secondaryContextSource.md",
+      "x": 1820,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_autoremediation_taskprefix",
+      "type": "file",
+      "file": "taskPrefix.md",
+      "x": 2020,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_settings_version",
+      "type": "file",
+      "file": "version.md",
+      "x": 2220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "Community 2",
+      "x": 2580,
+      "y": 0,
+      "width": 1100,
+      "height": 620,
+      "color": "3"
+    },
+    {
+      "id": "n_antigravity_settings_schema",
+      "type": "file",
+      "file": "$schema_1.md",
+      "x": 2600,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings",
+      "type": "file",
+      "file": ".antigravitysettings.json.md",
+      "x": 2800,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_reviewgate_autoremediation",
+      "type": "file",
+      "file": "autoRemediation_1.md",
+      "x": 3000,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_reviewgate_automatedreviewengine",
+      "type": "file",
+      "file": "automatedReviewEngine_1.md",
+      "x": 3200,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_goalpolicy_automatedreviewer",
+      "type": "file",
+      "file": "automatedReviewer_1.md",
+      "x": 3400,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_goalpolicy_basebranch",
+      "type": "file",
+      "file": "baseBranch_1.md",
+      "x": 2600,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_reviewgate_configpath",
+      "type": "file",
+      "file": "configPath_1.md",
+      "x": 2800,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_disallowhallucinateddependencies",
+      "type": "file",
+      "file": "disallowHallucinatedDependencies_1.md",
+      "x": 3000,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_autoremediation_enabled",
+      "type": "file",
+      "file": "enabled_1.md",
+      "x": 3200,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_autoremediation_enforcesurgicaledits",
+      "type": "file",
+      "file": "enforceSurgicalEdits_1.md",
+      "x": 3400,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_autoremediation_enforcetdd",
+      "type": "file",
+      "file": "enforceTdd_1.md",
+      "x": 2600,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_goalpolicy",
+      "type": "file",
+      "file": "goalPolicy_1.md",
+      "x": 2800,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_goalpolicy_instructions",
+      "type": "file",
+      "file": "instructions_3.md",
+      "x": 3000,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_instructions",
+      "type": "file",
+      "file": "instructions_2.md",
+      "x": 3200,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_knowledgesources",
+      "type": "file",
+      "file": "knowledgeSources_1.md",
+      "x": 3400,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_name",
+      "type": "file",
+      "file": "name_1.md",
+      "x": 2600,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_goalpolicy_openpronexhaustion",
+      "type": "file",
+      "file": "openPrOnExhaustion_1.md",
+      "x": 2800,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_autoremediation_parserscript",
+      "type": "file",
+      "file": "parserScript_1.md",
+      "x": 3000,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy",
+      "type": "file",
+      "file": "planningPolicy_1.md",
+      "x": 3200,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_primarycontextsource",
+      "type": "file",
+      "file": "primaryContextSource_1.md",
+      "x": 3400,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_requiregraphtopologyquery",
+      "type": "file",
+      "file": "requireGraphTopologyQuery_1.md",
+      "x": 2600,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_reviewgate",
+      "type": "file",
+      "file": "reviewGate_1.md",
+      "x": 2800,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_planningpolicy_secondarycontextsource",
+      "type": "file",
+      "file": "secondaryContextSource_1.md",
+      "x": 3000,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_autoremediation_taskprefix",
+      "type": "file",
+      "file": "taskPrefix_1.md",
+      "x": 3200,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_settings_version",
+      "type": "file",
+      "file": "version_1.md",
+      "x": 3400,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "Community 3",
+      "x": 3760,
+      "y": 0,
+      "width": 1100,
+      "height": 620,
+      "color": "4"
+    },
+    {
+      "id": "n_docref_adr_0005",
+      "type": "file",
+      "file": "ADR-0005.md",
+      "x": 3780,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docref_adr_0006",
+      "type": "file",
+      "file": "ADR-0006.md",
+      "x": 3980,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docref_adr_0007",
+      "type": "file",
+      "file": "ADR-0007.md",
+      "x": 4180,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docref_adr_0008",
+      "type": "file",
+      "file": "ADR-0008.md",
+      "x": 4380,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_scripts_dir",
+      "type": "file",
+      "file": "SCRIPTS_DIR.md",
+      "x": 4580,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_stale_patterns",
+      "type": "file",
+      "file": "STALE_PATTERNS.md",
+      "x": 3780,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_workspace_dir",
+      "type": "file",
+      "file": "WORKSPACE_DIR.md",
+      "x": 3980,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_assert",
+      "type": "file",
+      "file": "assert().md",
+      "x": 4180,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills",
+      "type": "file",
+      "file": "audit-skills.js.md",
+      "x": 4380,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_esttokens",
+      "type": "file",
+      "file": "estTokens().md",
+      "x": 4580,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_extractdescription",
+      "type": "file",
+      "file": "extractDescription().md",
+      "x": 3780,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_extractfrontmatter",
+      "type": "file",
+      "file": "extractFrontmatter().md",
+      "x": 3980,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_fs",
+      "type": "file",
+      "file": "fs_5.md",
+      "x": 4180,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_fs",
+      "type": "file",
+      "file": "fs_7.md",
+      "x": 4380,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_main",
+      "type": "file",
+      "file": "main()_9.md",
+      "x": 4580,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_path",
+      "type": "file",
+      "file": "path_9.md",
+      "x": 3780,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_path",
+      "type": "file",
+      "file": "path_11.md",
+      "x": 3980,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_resolveref",
+      "type": "file",
+      "file": "resolveRef().md",
+      "x": 4180,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_runhook",
+      "type": "file",
+      "file": "runHook().md",
+      "x": 4380,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_runstaticaudit",
+      "type": "file",
+      "file": "runStaticAudit().md",
+      "x": 4580,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks",
+      "type": "file",
+      "file": "test-hooks.js.md",
+      "x": 3780,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_testtempdir",
+      "type": "file",
+      "file": "testTempDir.md",
+      "x": 3980,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_audit_skills_validateroutingmatrix",
+      "type": "file",
+      "file": "validateRoutingMatrix().md",
+      "x": 4180,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tests_test_hooks_spawnsync",
+      "type": "file",
+      "file": "{ spawnSync }_1.md",
+      "x": 4380,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "Community 4",
+      "x": 0,
+      "y": 700,
+      "width": 1100,
+      "height": 520,
+      "color": "5"
+    },
+    {
+      "id": "n_any",
+      "type": "file",
+      "file": "Any.md",
+      "x": 20,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_argumentparser",
+      "type": "file",
+      "file": "ArgumentParser.md",
+      "x": 220,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_rationale_213",
+      "type": "file",
+      "file": "Load work packages from a JSON manifest or a directory of Markdown files..md",
+      "x": 420,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_rationale_58",
+      "type": "file",
+      "file": "Minimal YAML frontmatter parser (flat scalar keys, stdlib-only)..md",
+      "x": 620,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_namespace",
+      "type": "file",
+      "file": "Namespace.md",
+      "x": 820,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_path",
+      "type": "file",
+      "file": "Path_4.md",
+      "x": 20,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_rationale_102",
+      "type": "file",
+      "file": "Return True if two filedirectory paths or prefixes overlap..md",
+      "x": 220,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "type": "file",
+      "file": "build_parser().md",
+      "x": 420,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "type": "file",
+      "file": "cmd_adrs().md",
+      "x": 620,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "type": "file",
+      "file": "cmd_parity().md",
+      "x": 820,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "type": "file",
+      "file": "cmd_skill_bundle().md",
+      "x": 20,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "type": "file",
+      "file": "cmd_work_packages().md",
+      "x": 220,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "type": "file",
+      "file": "load_work_packages().md",
+      "x": 420,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_main",
+      "type": "file",
+      "file": "main()_4.md",
+      "x": 620,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_normalize_path",
+      "type": "file",
+      "file": "normalize_path().md",
+      "x": 820,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter",
+      "type": "file",
+      "file": "parse_frontmatter().md",
+      "x": 20,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap",
+      "type": "file",
+      "file": "paths_overlap().md",
+      "x": 220,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "type": "file",
+      "file": "validate_architecture.py.md",
+      "x": 420,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "Community 5",
+      "x": 1400,
+      "y": 700,
+      "width": 1100,
+      "height": 520,
+      "color": "6"
+    },
+    {
+      "id": "n_ref_antigravity",
+      "type": "file",
+      "file": "antigravity.md",
+      "x": 1420,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_audit_skills",
+      "type": "file",
+      "file": "auditskills.md",
+      "x": 1620,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_author",
+      "type": "file",
+      "file": "author.md",
+      "x": 1820,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_bin",
+      "type": "file",
+      "file": "bin.md",
+      "x": 2020,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_description",
+      "type": "file",
+      "file": "description.md",
+      "x": 2220,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_eval_skills",
+      "type": "file",
+      "file": "evalskills.md",
+      "x": 1420,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_bin_graphify",
+      "type": "file",
+      "file": "graphify.md",
+      "x": 1620,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_graphify",
+      "type": "file",
+      "file": "graphify_1.md",
+      "x": 1820,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_graphify",
+      "type": "file",
+      "file": "graphify_2.md",
+      "x": 2020,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_guardrails",
+      "type": "file",
+      "file": "guardrails.md",
+      "x": 2220,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_keywords",
+      "type": "file",
+      "file": "keywords.md",
+      "x": 1420,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_license",
+      "type": "file",
+      "file": "license.md",
+      "x": 1620,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_name",
+      "type": "file",
+      "file": "name_2.md",
+      "x": 1820,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_obsidian",
+      "type": "file",
+      "file": "obsidian.md",
+      "x": 2020,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package",
+      "type": "file",
+      "file": "package.json.md",
+      "x": 2220,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts",
+      "type": "file",
+      "file": "scripts.md",
+      "x": 1420,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_test",
+      "type": "file",
+      "file": "test.md",
+      "x": 1620,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_version",
+      "type": "file",
+      "file": "version_2.md",
+      "x": 1820,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g6",
+      "type": "group",
+      "label": "Community 6",
+      "x": 2580,
+      "y": 700,
+      "width": 1100,
+      "height": 520,
+      "color": "1"
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_cache_dir",
+      "type": "file",
+      "file": "CACHE_DIR.md",
+      "x": 2600,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_cache_file",
+      "type": "file",
+      "file": "CACHE_FILE.md",
+      "x": 2800,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_ensurecachedir",
+      "type": "file",
+      "file": "ensureCacheDir().md",
+      "x": 3000,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_fs",
+      "type": "file",
+      "file": "fs_4.md",
+      "x": 3200,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_handleposttool",
+      "type": "file",
+      "file": "handlePostTool().md",
+      "x": 3400,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_handlepretool",
+      "type": "file",
+      "file": "handlePreTool().md",
+      "x": 2600,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_handlestop",
+      "type": "file",
+      "file": "handleStop().md",
+      "x": 2800,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer",
+      "type": "file",
+      "file": "lint-enforcer.js.md",
+      "x": 3000,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_loadcache",
+      "type": "file",
+      "file": "loadCache().md",
+      "x": 3200,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_main",
+      "type": "file",
+      "file": "main()_7.md",
+      "x": 3400,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_path",
+      "type": "file",
+      "file": "path_7.md",
+      "x": 2600,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_runprojectlinter",
+      "type": "file",
+      "file": "runProjectLinter().md",
+      "x": 2800,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_savecache",
+      "type": "file",
+      "file": "saveCache().md",
+      "x": 3000,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_validatefilesyntax",
+      "type": "file",
+      "file": "validateFileSyntax().md",
+      "x": 3200,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_validatetrackedfiles",
+      "type": "file",
+      "file": "validateTrackedFiles().md",
+      "x": 3400,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_execsync_execfilesync",
+      "type": "file",
+      "file": "{ execSync, execFileSync }_1.md",
+      "x": 2600,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_lint_enforcer_splitshellcommands_extractgitinvocation",
+      "type": "file",
+      "file": "{ splitShellCommands, extractGitInvocation }.md",
+      "x": 2800,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g7",
+      "type": "group",
+      "label": "Community 7",
+      "x": 3760,
+      "y": 700,
+      "width": 880,
+      "height": 520,
+      "color": "2"
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_default_benchmark",
+      "type": "file",
+      "file": "DEFAULT_BENCHMARK.md",
+      "x": 3780,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_default_results",
+      "type": "file",
+      "file": "DEFAULT_RESULTS.md",
+      "x": 3980,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_root",
+      "type": "file",
+      "file": "ROOT.md",
+      "x": 4180,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_fs",
+      "type": "file",
+      "file": "fs_6.md",
+      "x": 4380,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_main",
+      "type": "file",
+      "file": "main()_10.md",
+      "x": 3780,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_mean",
+      "type": "file",
+      "file": "mean().md",
+      "x": 3980,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_path",
+      "type": "file",
+      "file": "path_10.md",
+      "x": 4180,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_pct",
+      "type": "file",
+      "file": "pct().md",
+      "x": 4380,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_round1",
+      "type": "file",
+      "file": "round1().md",
+      "x": 3780,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_runselftest",
+      "type": "file",
+      "file": "runSelfTest().md",
+      "x": 3980,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark",
+      "type": "file",
+      "file": "score-skill-benchmark.js.md",
+      "x": 4180,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_scoreresults",
+      "type": "file",
+      "file": "scoreResults().md",
+      "x": 4380,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_scoresinglerun",
+      "type": "file",
+      "file": "scoreSingleRun().md",
+      "x": 3780,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_stddev",
+      "type": "file",
+      "file": "stddev().md",
+      "x": 3980,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_score_skill_benchmark_validatebenchmark",
+      "type": "file",
+      "file": "validateBenchmark().md",
+      "x": 4180,
+      "y": 1020,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g8",
+      "type": "group",
+      "label": "Community 8",
+      "x": 0,
+      "y": 1300,
+      "width": 880,
+      "height": 520,
+      "color": "3"
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_extractcategory",
+      "type": "file",
+      "file": "extractCategory().md",
+      "x": 20,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_extractseverity",
+      "type": "file",
+      "file": "extractSeverity().md",
+      "x": 220,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments",
+      "type": "file",
+      "file": "fetchGithubPrComments().md",
+      "x": 420,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_fs",
+      "type": "file",
+      "file": "fs.md",
+      "x": 620,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_getnextremediationindex",
+      "type": "file",
+      "file": "getNextRemediationIndex().md",
+      "x": 20,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_main",
+      "type": "file",
+      "file": "main().md",
+      "x": 220,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review",
+      "type": "file",
+      "file": "parse-coderabbit-review.js.md",
+      "x": 420,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "type": "file",
+      "file": "parseJsonComments().md",
+      "x": 620,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "type": "file",
+      "file": "parseMarkdownComments().md",
+      "x": 20,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "type": "file",
+      "file": "parseReviewComments().md",
+      "x": 220,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_path",
+      "type": "file",
+      "file": "path.md",
+      "x": 420,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
+      "type": "file",
+      "file": "updatePrdWithRemediations().md",
+      "x": 620,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_parse_coderabbit_review_execfilesync",
+      "type": "file",
+      "file": "{ execFileSync }.md",
+      "x": 20,
+      "y": 1620,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g9",
+      "type": "group",
+      "label": "Community 9",
+      "x": 1400,
+      "y": 1300,
+      "width": 880,
+      "height": 420,
+      "color": "4"
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_checkghcli",
+      "type": "file",
+      "file": "checkGhCli().md",
+      "x": 1420,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_detectbasebranch",
+      "type": "file",
+      "file": "detectBaseBranch().md",
+      "x": 1620,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_dispatchpr",
+      "type": "file",
+      "file": "dispatchPr().md",
+      "x": 1820,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_getgitbranch",
+      "type": "file",
+      "file": "getGitBranch().md",
+      "x": 2020,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_getlatestcommitmessage",
+      "type": "file",
+      "file": "getLatestCommitMessage().md",
+      "x": 1420,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_hasunpushedcommits",
+      "type": "file",
+      "file": "hasUnpushedCommits().md",
+      "x": 1620,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_main",
+      "type": "file",
+      "file": "main()_8.md",
+      "x": 1820,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal",
+      "type": "file",
+      "file": "open-pr-on-goal.js.md",
+      "x": 2020,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_path",
+      "type": "file",
+      "file": "path_8.md",
+      "x": 1420,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_execfilesync",
+      "type": "file",
+      "file": "{ execFileSync }_1.md",
+      "x": 1620,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_open_pr_on_goal_isprotectedbranch_findtrackedsensitivefiles",
+      "type": "file",
+      "file": "{ isProtectedBranch, findTrackedSensitiveFiles }.md",
+      "x": 1820,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g10",
+      "type": "group",
+      "label": "Community 10",
+      "x": 2580,
+      "y": 1300,
+      "width": 880,
+      "height": 420,
+      "color": "5"
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_ask_confirmation_patterns",
+      "type": "file",
+      "file": "ASK_CONFIRMATION_PATTERNS.md",
+      "x": 2600,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_blocked_command_patterns",
+      "type": "file",
+      "file": "BLOCKED_COMMAND_PATTERNS.md",
+      "x": 2800,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "type": "file",
+      "file": "evaluateCommand().md",
+      "x": 3000,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "type": "file",
+      "file": "isAuthorizedScratchDir().md",
+      "x": 3200,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "type": "file",
+      "file": "isPathWithinWorkspace().md",
+      "x": 2600,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_issubpath",
+      "type": "file",
+      "file": "isSubPath().md",
+      "x": 2800,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_iswindowspath",
+      "type": "file",
+      "file": "isWindowsPath().md",
+      "x": 3000,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_main",
+      "type": "file",
+      "file": "main()_1.md",
+      "x": 3200,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_os",
+      "type": "file",
+      "file": "os.md",
+      "x": 2600,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox_path",
+      "type": "file",
+      "file": "path_1.md",
+      "x": 2800,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_shell_sandbox",
+      "type": "file",
+      "file": "shell-sandbox.js.md",
+      "x": 3000,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g11",
+      "type": "group",
+      "label": "Community 11",
+      "x": 3760,
+      "y": 1300,
+      "width": 660,
+      "height": 420,
+      "color": "6"
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_checks",
+      "type": "file",
+      "file": "CHECKS.md",
+      "x": 3780,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_ui_extensions",
+      "type": "file",
+      "file": "UI_EXTENSIONS.md",
+      "x": 3980,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_fs",
+      "type": "file",
+      "file": "fs_2.md",
+      "x": 4180,
+      "y": 1380,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_main",
+      "type": "file",
+      "file": "main()_3.md",
+      "x": 3780,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_path",
+      "type": "file",
+      "file": "path_3.md",
+      "x": 3980,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_readhooktargetpath",
+      "type": "file",
+      "file": "readHookTargetPath().md",
+      "x": 4180,
+      "y": 1460,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_scancontent",
+      "type": "file",
+      "file": "scanContent().md",
+      "x": 3780,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook_scanfile",
+      "type": "file",
+      "file": "scanFile().md",
+      "x": 3980,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_ui_lint_hook",
+      "type": "file",
+      "file": "ui-lint-hook.js.md",
+      "x": 4180,
+      "y": 1540,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g12",
+      "type": "group",
+      "label": "Community 12",
+      "x": 0,
+      "y": 1900,
+      "width": 660,
+      "height": 420,
+      "color": "1"
+    },
+    {
+      "id": "n_docs_adr_obsidian_app",
+      "type": "file",
+      "file": "app.json.md",
+      "x": 20,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_adr_obsidian_app_attachmentfolderpath",
+      "type": "file",
+      "file": "attachmentFolderPath.md",
+      "x": 220,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_adr_obsidian_app_livepreview",
+      "type": "file",
+      "file": "livePreview.md",
+      "x": 420,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_adr_obsidian_app_newfilelocation",
+      "type": "file",
+      "file": "newFileLocation.md",
+      "x": 20,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_adr_obsidian_app_promptdelete",
+      "type": "file",
+      "file": "promptDelete.md",
+      "x": 220,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_adr_obsidian_app_showlinenumber",
+      "type": "file",
+      "file": "showLineNumber.md",
+      "x": 420,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_docs_adr_obsidian_app_usemarkdownlinks",
+      "type": "file",
+      "file": "useMarkdownLinks.md",
+      "x": 20,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g13",
+      "type": "group",
+      "label": "Community 13",
+      "x": 1400,
+      "y": 1900,
+      "width": 660,
+      "height": 420,
+      "color": "2"
+    },
+    {
+      "id": "n_scripts_graphify_cli_fs",
+      "type": "file",
+      "file": "fs_1.md",
+      "x": 1420,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_graphify_cli",
+      "type": "file",
+      "file": "graphify-cli.js.md",
+      "x": 1620,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_graphify_cli_main",
+      "type": "file",
+      "file": "main()_2.md",
+      "x": 1820,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_graphify_cli_parseargs",
+      "type": "file",
+      "file": "parseArgs().md",
+      "x": 1420,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_graphify_cli_path",
+      "type": "file",
+      "file": "path_2.md",
+      "x": 1620,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_graphify_cli_runpython",
+      "type": "file",
+      "file": "runPython().md",
+      "x": 1820,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_scripts_graphify_cli_spawnsync",
+      "type": "file",
+      "file": "{ spawnSync }.md",
+      "x": 1420,
+      "y": 2140,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "label": "Community 14",
+      "x": 2580,
+      "y": 1900,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_antigravity_scripts_knowledge_injector_fs",
+      "type": "file",
+      "file": "fs_3.md",
+      "x": 2600,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_knowledge_injector",
+      "type": "file",
+      "file": "knowledge-injector.js.md",
+      "x": 2800,
+      "y": 1980,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_knowledge_injector_main",
+      "type": "file",
+      "file": "main()_6.md",
+      "x": 2600,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_antigravity_scripts_knowledge_injector_path",
+      "type": "file",
+      "file": "path_6.md",
+      "x": 2800,
+      "y": 2060,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_execfilesync",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_execfilesync",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_extractcategory",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_extractcategory",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_extractseverity",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_extractseverity",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_fs",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_fs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_getnextremediationindex",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_getnextremediationindex",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_main",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_path",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_path",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_extractseverity_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_extractseverity",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_extractseverity_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_extractseverity",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_extractcategory_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_extractcategory",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_extractcategory_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_extractcategory",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_parsejsoncomments_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_parsejsoncomments",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_parsemarkdowncomments",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_parsereviewcomments_antigravity_scripts_parse_coderabbit_review_main",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_parsereviewcomments",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_getnextremediationindex_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_getnextremediationindex",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations_antigravity_scripts_parse_coderabbit_review_main",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_updateprdwithremediations",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments_antigravity_scripts_parse_coderabbit_review_main",
+      "fromNode": "n_antigravity_scripts_parse_coderabbit_review_fetchgithubprcomments",
+      "toNode": "n_antigravity_scripts_parse_coderabbit_review_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_ask_confirmation_patterns",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_ask_confirmation_patterns",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_blocked_command_patterns",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_blocked_command_patterns",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_issubpath",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_issubpath",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_iswindowspath",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_iswindowspath",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_main",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_os",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_os",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_antigravity_scripts_shell_sandbox_path",
+      "fromNode": "n_antigravity_scripts_shell_sandbox",
+      "toNode": "n_antigravity_scripts_shell_sandbox_path",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_iswindowspath_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "fromNode": "n_antigravity_scripts_shell_sandbox_iswindowspath",
+      "toNode": "n_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_iswindowspath_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "fromNode": "n_antigravity_scripts_shell_sandbox_iswindowspath",
+      "toNode": "n_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_issubpath_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "fromNode": "n_antigravity_scripts_shell_sandbox_issubpath",
+      "toNode": "n_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_issubpath_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "fromNode": "n_antigravity_scripts_shell_sandbox_issubpath",
+      "toNode": "n_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_ispathwithinworkspace_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "fromNode": "n_antigravity_scripts_shell_sandbox_ispathwithinworkspace",
+      "toNode": "n_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_isauthorizedscratchdir_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "fromNode": "n_antigravity_scripts_shell_sandbox_isauthorizedscratchdir",
+      "toNode": "n_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_shell_sandbox_evaluatecommand_antigravity_scripts_shell_sandbox_main",
+      "fromNode": "n_antigravity_scripts_shell_sandbox_evaluatecommand",
+      "toNode": "n_antigravity_scripts_shell_sandbox_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_docs_adr_obsidian_app_docs_adr_obsidian_app_attachmentfolderpath",
+      "fromNode": "n_docs_adr_obsidian_app",
+      "toNode": "n_docs_adr_obsidian_app_attachmentfolderpath",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_docs_adr_obsidian_app_docs_adr_obsidian_app_livepreview",
+      "fromNode": "n_docs_adr_obsidian_app",
+      "toNode": "n_docs_adr_obsidian_app_livepreview",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_docs_adr_obsidian_app_docs_adr_obsidian_app_newfilelocation",
+      "fromNode": "n_docs_adr_obsidian_app",
+      "toNode": "n_docs_adr_obsidian_app_newfilelocation",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_docs_adr_obsidian_app_docs_adr_obsidian_app_promptdelete",
+      "fromNode": "n_docs_adr_obsidian_app",
+      "toNode": "n_docs_adr_obsidian_app_promptdelete",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_docs_adr_obsidian_app_docs_adr_obsidian_app_showlinenumber",
+      "fromNode": "n_docs_adr_obsidian_app",
+      "toNode": "n_docs_adr_obsidian_app_showlinenumber",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_docs_adr_obsidian_app_docs_adr_obsidian_app_usemarkdownlinks",
+      "fromNode": "n_docs_adr_obsidian_app",
+      "toNode": "n_docs_adr_obsidian_app_usemarkdownlinks",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_scripts_graphify_cli_fs",
+      "fromNode": "n_scripts_graphify_cli",
+      "toNode": "n_scripts_graphify_cli_fs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_scripts_graphify_cli_main",
+      "fromNode": "n_scripts_graphify_cli",
+      "toNode": "n_scripts_graphify_cli_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_scripts_graphify_cli_parseargs",
+      "fromNode": "n_scripts_graphify_cli",
+      "toNode": "n_scripts_graphify_cli_parseargs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_scripts_graphify_cli_path",
+      "fromNode": "n_scripts_graphify_cli",
+      "toNode": "n_scripts_graphify_cli_path",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_scripts_graphify_cli_runpython",
+      "fromNode": "n_scripts_graphify_cli",
+      "toNode": "n_scripts_graphify_cli_runpython",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_scripts_graphify_cli_spawnsync",
+      "fromNode": "n_scripts_graphify_cli",
+      "toNode": "n_scripts_graphify_cli_spawnsync",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_parseargs_scripts_graphify_cli_main",
+      "fromNode": "n_scripts_graphify_cli_parseargs",
+      "toNode": "n_scripts_graphify_cli_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_graphify_cli_runpython_scripts_graphify_cli_main",
+      "fromNode": "n_scripts_graphify_cli_runpython",
+      "toNode": "n_scripts_graphify_cli_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_checks",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_checks",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_fs",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_fs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_main",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_path",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_path",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_readhooktargetpath",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_readhooktargetpath",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_scancontent",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_scancontent",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_scanfile",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_scanfile",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scripts_ui_lint_hook_ui_extensions",
+      "fromNode": "n_scripts_ui_lint_hook",
+      "toNode": "n_scripts_ui_lint_hook_ui_extensions",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_ui_extensions_scripts_ui_lint_hook_scanfile",
+      "fromNode": "n_scripts_ui_lint_hook_ui_extensions",
+      "toNode": "n_scripts_ui_lint_hook_scanfile",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scancontent_scripts_ui_lint_hook_scanfile",
+      "fromNode": "n_scripts_ui_lint_hook_scancontent",
+      "toNode": "n_scripts_ui_lint_hook_scanfile",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_scanfile_scripts_ui_lint_hook_main",
+      "fromNode": "n_scripts_ui_lint_hook_scanfile",
+      "toNode": "n_scripts_ui_lint_hook_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_scripts_ui_lint_hook_readhooktargetpath_scripts_ui_lint_hook_main",
+      "fromNode": "n_scripts_ui_lint_hook_readhooktargetpath",
+      "toNode": "n_scripts_ui_lint_hook_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_main",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_normalize_path",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_normalize_path",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter_agents_skills_system_design_architect_scripts_validate_architecture_rationale_58",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_parse_frontmatter",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_rationale_58",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_normalize_path_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_normalize_path",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap_agents_skills_system_design_architect_scripts_validate_architecture_rationale_102",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_paths_overlap",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_rationale_102",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle_any",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "toNode": "n_any",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle_namespace",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "toNode": "n_namespace",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle_path",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_skill_bundle",
+      "toNode": "n_path",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_namespace_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "fromNode": "n_namespace",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_namespace_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "fromNode": "n_namespace",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_namespace_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "fromNode": "n_namespace",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_any_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "fromNode": "n_any",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_any_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "fromNode": "n_any",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_any_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "fromNode": "n_any",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_any_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "fromNode": "n_any",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages_path",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "toNode": "n_path",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages_agents_skills_system_design_architect_scripts_validate_architecture_rationale_213",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_load_work_packages",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_rationale_213",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_path_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "fromNode": "n_path",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_path_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "fromNode": "n_path",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_path_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "fromNode": "n_path",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_work_packages",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_adrs",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_cmd_parity",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_build_parser_argumentparser",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "toNode": "n_argumentparser",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_skills_system_design_architect_scripts_validate_architecture_build_parser_agents_skills_system_design_architect_scripts_validate_architecture_main",
+      "fromNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_build_parser",
+      "toNode": "n_agents_skills_system_design_architect_scripts_validate_architecture_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_agents_settings_goalpolicy",
+      "fromNode": "n_agents_settings",
+      "toNode": "n_agents_settings_goalpolicy",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_agents_settings_knowledgesources",
+      "fromNode": "n_agents_settings",
+      "toNode": "n_agents_settings_knowledgesources",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_agents_settings_name",
+      "fromNode": "n_agents_settings",
+      "toNode": "n_agents_settings_name",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_agents_settings_planningpolicy",
+      "fromNode": "n_agents_settings",
+      "toNode": "n_agents_settings_planningpolicy",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_agents_settings_reviewgate",
+      "fromNode": "n_agents_settings",
+      "toNode": "n_agents_settings_reviewgate",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_agents_settings_schema",
+      "fromNode": "n_agents_settings",
+      "toNode": "n_agents_settings_schema",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_agents_settings_version",
+      "fromNode": "n_agents_settings",
+      "toNode": "n_agents_settings_version",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_planningpolicy_agents_settings_planningpolicy_disallowhallucinateddependencies",
+      "fromNode": "n_agents_settings_planningpolicy",
+      "toNode": "n_agents_settings_planningpolicy_disallowhallucinateddependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_planningpolicy_agents_settings_planningpolicy_instructions",
+      "fromNode": "n_agents_settings_planningpolicy",
+      "toNode": "n_agents_settings_planningpolicy_instructions",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_planningpolicy_agents_settings_planningpolicy_primarycontextsource",
+      "fromNode": "n_agents_settings_planningpolicy",
+      "toNode": "n_agents_settings_planningpolicy_primarycontextsource",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_planningpolicy_agents_settings_planningpolicy_requiregraphtopologyquery",
+      "fromNode": "n_agents_settings_planningpolicy",
+      "toNode": "n_agents_settings_planningpolicy_requiregraphtopologyquery",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_planningpolicy_agents_settings_planningpolicy_secondarycontextsource",
+      "fromNode": "n_agents_settings_planningpolicy",
+      "toNode": "n_agents_settings_planningpolicy_secondarycontextsource",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_goalpolicy_agents_settings_goalpolicy_automatedreviewer",
+      "fromNode": "n_agents_settings_goalpolicy",
+      "toNode": "n_agents_settings_goalpolicy_automatedreviewer",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_goalpolicy_agents_settings_goalpolicy_basebranch",
+      "fromNode": "n_agents_settings_goalpolicy",
+      "toNode": "n_agents_settings_goalpolicy_basebranch",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_goalpolicy_agents_settings_goalpolicy_instructions",
+      "fromNode": "n_agents_settings_goalpolicy",
+      "toNode": "n_agents_settings_goalpolicy_instructions",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_goalpolicy_agents_settings_goalpolicy_openpronexhaustion",
+      "fromNode": "n_agents_settings_goalpolicy",
+      "toNode": "n_agents_settings_goalpolicy_openpronexhaustion",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_agents_settings_reviewgate_automatedreviewengine",
+      "fromNode": "n_agents_settings_reviewgate",
+      "toNode": "n_agents_settings_reviewgate_automatedreviewengine",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_agents_settings_reviewgate_autoremediation",
+      "fromNode": "n_agents_settings_reviewgate",
+      "toNode": "n_agents_settings_reviewgate_autoremediation",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_agents_settings_reviewgate_configpath",
+      "fromNode": "n_agents_settings_reviewgate",
+      "toNode": "n_agents_settings_reviewgate_configpath",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_autoremediation_agents_settings_autoremediation_enabled",
+      "fromNode": "n_agents_settings_reviewgate_autoremediation",
+      "toNode": "n_agents_settings_autoremediation_enabled",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_autoremediation_agents_settings_autoremediation_enforcesurgicaledits",
+      "fromNode": "n_agents_settings_reviewgate_autoremediation",
+      "toNode": "n_agents_settings_autoremediation_enforcesurgicaledits",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_autoremediation_agents_settings_autoremediation_enforcetdd",
+      "fromNode": "n_agents_settings_reviewgate_autoremediation",
+      "toNode": "n_agents_settings_autoremediation_enforcetdd",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_autoremediation_agents_settings_autoremediation_parserscript",
+      "fromNode": "n_agents_settings_reviewgate_autoremediation",
+      "toNode": "n_agents_settings_autoremediation_parserscript",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_agents_settings_reviewgate_autoremediation_agents_settings_autoremediation_taskprefix",
+      "fromNode": "n_agents_settings_reviewgate_autoremediation",
+      "toNode": "n_agents_settings_autoremediation_taskprefix",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_action_checkers",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_action_checkers",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_checkgitadd",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitadd",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_checkgitbranch",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitbranch",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_checkgitcommit",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitcommit",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_checkgitpush",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_checkgitreset",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitreset",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_checkpushdelete",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_checkpushdelete",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_checkpushrefspec",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_checkpushrefspec",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_execsync_execfilesync",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_execsync_execfilesync",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_extractgitinvocation",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_extractgitinvocation",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_findsensitivefiles",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_findsensitivefiles",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_getcurrentgitbranch",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_getcurrentgitbranch",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_getdelimiterlength",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_getdelimiterlength",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_getgitfilelist",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_getgitfilelist",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_git_global_value_flags",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_git_global_value_flags",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_hasanycommits",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_hasanycommits",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_inspectcommand",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_inspectcommand",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_isforcepushflag",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_isforcepushflag",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_isprotectedbranch",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_issensitivefile",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_issensitivefile",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_main",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_path",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_path",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_protected_branches",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_protected_branches",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_safe_env_templates",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_safe_env_templates",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_sensitive_path_patterns",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_sensitive_path_patterns",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_splitshellcommands",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_splitshellcommands",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_branch_guard_tokenizeargs",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_branch_guard_tokenizeargs",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_lint_enforcer",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_lint_enforcer",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_antigravity_scripts_open_pr_on_goal",
+      "fromNode": "n_antigravity_scripts_branch_guard",
+      "toNode": "n_antigravity_scripts_open_pr_on_goal",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_protected_branches_antigravity_scripts_branch_guard_isprotectedbranch",
+      "fromNode": "n_antigravity_scripts_branch_guard_protected_branches",
+      "toNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_git_global_value_flags_antigravity_scripts_branch_guard_extractgitinvocation",
+      "fromNode": "n_antigravity_scripts_branch_guard_git_global_value_flags",
+      "toNode": "n_antigravity_scripts_branch_guard_extractgitinvocation",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_safe_env_templates_antigravity_scripts_branch_guard_issensitivefile",
+      "fromNode": "n_antigravity_scripts_branch_guard_safe_env_templates",
+      "toNode": "n_antigravity_scripts_branch_guard_issensitivefile",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_sensitive_path_patterns_antigravity_scripts_branch_guard_issensitivefile",
+      "fromNode": "n_antigravity_scripts_branch_guard_sensitive_path_patterns",
+      "toNode": "n_antigravity_scripts_branch_guard_issensitivefile",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_branch_guard_checkgitbranch",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitbranch",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_branch_guard_checkgitcommit",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitcommit",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_branch_guard_checkgitpush",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_branch_guard_checkgitreset",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitreset",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_branch_guard_checkpushdelete",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkpushdelete",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_branch_guard_checkpushrefspec",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkpushrefspec",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_open_pr_on_goal",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_open_pr_on_goal",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isprotectedbranch_antigravity_scripts_open_pr_on_goal_main",
+      "fromNode": "n_antigravity_scripts_branch_guard_isprotectedbranch",
+      "toNode": "n_antigravity_scripts_open_pr_on_goal_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_issensitivefile_antigravity_scripts_branch_guard_checkgitadd",
+      "fromNode": "n_antigravity_scripts_branch_guard_issensitivefile",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitadd",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_issensitivefile_antigravity_scripts_branch_guard_findsensitivefiles",
+      "fromNode": "n_antigravity_scripts_branch_guard_issensitivefile",
+      "toNode": "n_antigravity_scripts_branch_guard_findsensitivefiles",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_findsensitivefiles_antigravity_scripts_branch_guard_checkgitcommit",
+      "fromNode": "n_antigravity_scripts_branch_guard_findsensitivefiles",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitcommit",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_findsensitivefiles_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "fromNode": "n_antigravity_scripts_branch_guard_findsensitivefiles",
+      "toNode": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_getgitfilelist_antigravity_scripts_branch_guard_checkgitcommit",
+      "fromNode": "n_antigravity_scripts_branch_guard_getgitfilelist",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitcommit",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_getgitfilelist_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "fromNode": "n_antigravity_scripts_branch_guard_getgitfilelist",
+      "toNode": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_findtrackedsensitivefiles_antigravity_scripts_branch_guard_checkgitpush",
+      "fromNode": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_findtrackedsensitivefiles_antigravity_scripts_open_pr_on_goal",
+      "fromNode": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "toNode": "n_antigravity_scripts_open_pr_on_goal",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_findtrackedsensitivefiles_antigravity_scripts_open_pr_on_goal_main",
+      "fromNode": "n_antigravity_scripts_branch_guard_findtrackedsensitivefiles",
+      "toNode": "n_antigravity_scripts_open_pr_on_goal_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_getcurrentgitbranch_antigravity_scripts_branch_guard_checkgitcommit",
+      "fromNode": "n_antigravity_scripts_branch_guard_getcurrentgitbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitcommit",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_getcurrentgitbranch_antigravity_scripts_branch_guard_checkgitpush",
+      "fromNode": "n_antigravity_scripts_branch_guard_getcurrentgitbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_getcurrentgitbranch_antigravity_scripts_branch_guard_checkgitreset",
+      "fromNode": "n_antigravity_scripts_branch_guard_getcurrentgitbranch",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitreset",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_hasanycommits_antigravity_scripts_branch_guard_checkgitcommit",
+      "fromNode": "n_antigravity_scripts_branch_guard_hasanycommits",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitcommit",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_getdelimiterlength_antigravity_scripts_branch_guard_splitshellcommands",
+      "fromNode": "n_antigravity_scripts_branch_guard_getdelimiterlength",
+      "toNode": "n_antigravity_scripts_branch_guard_splitshellcommands",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_splitshellcommands_antigravity_scripts_branch_guard_inspectcommand",
+      "fromNode": "n_antigravity_scripts_branch_guard_splitshellcommands",
+      "toNode": "n_antigravity_scripts_branch_guard_inspectcommand",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_splitshellcommands_antigravity_scripts_lint_enforcer",
+      "fromNode": "n_antigravity_scripts_branch_guard_splitshellcommands",
+      "toNode": "n_antigravity_scripts_lint_enforcer",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_splitshellcommands_antigravity_scripts_lint_enforcer_handlepretool",
+      "fromNode": "n_antigravity_scripts_branch_guard_splitshellcommands",
+      "toNode": "n_antigravity_scripts_lint_enforcer_handlepretool",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_tokenizeargs_antigravity_scripts_branch_guard_extractgitinvocation",
+      "fromNode": "n_antigravity_scripts_branch_guard_tokenizeargs",
+      "toNode": "n_antigravity_scripts_branch_guard_extractgitinvocation",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_extractgitinvocation_antigravity_scripts_branch_guard_inspectcommand",
+      "fromNode": "n_antigravity_scripts_branch_guard_extractgitinvocation",
+      "toNode": "n_antigravity_scripts_branch_guard_inspectcommand",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_extractgitinvocation_antigravity_scripts_lint_enforcer",
+      "fromNode": "n_antigravity_scripts_branch_guard_extractgitinvocation",
+      "toNode": "n_antigravity_scripts_lint_enforcer",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_extractgitinvocation_antigravity_scripts_lint_enforcer_handlepretool",
+      "fromNode": "n_antigravity_scripts_branch_guard_extractgitinvocation",
+      "toNode": "n_antigravity_scripts_lint_enforcer_handlepretool",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_checkpushrefspec_antigravity_scripts_branch_guard_checkgitpush",
+      "fromNode": "n_antigravity_scripts_branch_guard_checkpushrefspec",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_isforcepushflag_antigravity_scripts_branch_guard_checkgitpush",
+      "fromNode": "n_antigravity_scripts_branch_guard_isforcepushflag",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_checkpushdelete_antigravity_scripts_branch_guard_checkgitpush",
+      "fromNode": "n_antigravity_scripts_branch_guard_checkpushdelete",
+      "toNode": "n_antigravity_scripts_branch_guard_checkgitpush",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_branch_guard_inspectcommand_antigravity_scripts_branch_guard_main",
+      "fromNode": "n_antigravity_scripts_branch_guard_inspectcommand",
+      "toNode": "n_antigravity_scripts_branch_guard_main",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_knowledge_injector_antigravity_scripts_knowledge_injector_fs",
+      "fromNode": "n_antigravity_scripts_knowledge_injector",
+      "toNode": "n_antigravity_scripts_knowledge_injector_fs",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_knowledge_injector_antigravity_scripts_knowledge_injector_main",
+      "fromNode": "n_antigravity_scripts_knowledge_injector",
+      "toNode": "n_antigravity_scripts_knowledge_injector_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_knowledge_injector_antigravity_scripts_knowledge_injector_path",
+      "fromNode": "n_antigravity_scripts_knowledge_injector",
+      "toNode": "n_antigravity_scripts_knowledge_injector_path",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_lint_enforcer_antigravity_scripts_lint_enforcer_cache_dir",
+      "fromNode": "n_antigravity_scripts_lint_enforcer",
+      "toNode": "n_antigravity_scripts_lint_enforcer_cache_dir",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_lint_enforcer_antigravity_scripts_lint_enforcer_cache_file",
+      "fromNode": "n_antigravity_scripts_lint_enforcer",
+      "toNode": "n_antigravity_scripts_lint_enforcer_cache_file",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_antigravity_scripts_lint_enforcer_antigravity_scripts_lint_enforcer_ensurecachedir",
+      "fromNode": "n_antigravity_scripts_lint_enforcer",
+      "toNode": "n_antigravity_scripts_lint_enforcer_ensurecachedir",
+      "label": "contains [EXTRACTED]"
+    }
+  ]
+}

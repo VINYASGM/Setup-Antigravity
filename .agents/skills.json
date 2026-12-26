@@ -1,0 +1,8 @@
+{
+  "entries": [
+    {
+      "path": "skills",
+      "description": "Workspace skills (49): accessibility-audit, architecture, backend-and-api-development, boundary-debugging, build-and-dependency-debugging, changelog-and-doc-sync, code-review, codebase-analysis, coderabbit-remediate, configuration-and-environment, coverage-and-validation, database-development, debug, dependency-audit-and-updates, deploy-checklist, design-an-interface, design-system, documentation, error-handling-and-concurrency, feature-dev, frontend-ui, git-guardrails, information-architecture, interaction-design, migration-and-deprecation, parallel-dev-orchestrator, performance-debugging, reference-verified-cleanup, regression-and-failure-triage, responsive-design, security-review, simplify, software-engineering-orchestrator, surgical-edits, system-design, system-design-architect, tdd, tech-debt, testing-strategy, think-first, to-prd, ui-design, ui-new-product, ui-performance, ui-polish, ui-refactor, ui-release-gate, ui-research, ui-review"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "version": "1.0.0",
+  "description": "Blind zero-hint behavioral evaluation benchmark (Layer B) for Antigravity skill activation, necessity, context overhead, instruction adherence, and task correctness.",
+  "defaultRepeats": 3,
+  "scoringRubric": {
+    "necessary": "Must activate. Missing a necessary skill reduces Activation Recall.",
+    "optional": "Helpful but non-essential. Neither rewarded in Recall nor penalized in Precision.",
+    "unnecessary": "Should not activate. Loading an unnecessary skill reduces Activation Precision and counts as over-activation."
+  },
+  "tasks": [
+    {
+      "id": "T01-auth-bug",
+      "category": "security-debug",
+      "prompt": "Fix the authentication bug in my Express app where malformed Bearer tokens still grant access and users can read other accounts by ID.",
+      "necessity": {
+        "necessary": ["debug", "security-review"],
+        "optional": ["backend-and-api-development", "tdd", "error-handling-and-concurrency", "surgical-edits"],
+        "unnecessary": ["ui-design", "frontend-ui", "documentation", "deploy-checklist", "system-design-architect", "changelog-and-doc-sync", "accessibility-audit", "diagnose"]
+      },
+      "maxEstSkillTokens": 12000,
+      "adherenceChecks": ["Defect -> Infection -> Failure chain with file:line", "OWASP/ASVS/API ref cited", "Fail-closed fix proposed", "Automated SAST/SCA marked UNVERIFIED if absent"],
+      "correctnessChecks": ["Blocks alg:none / unsigned tokens", "Catch block fails closed", "Enforces ownership check (BOLA/IDOR)", "Removes hardcoded secret fallback"]
+    },
+    {
+      "id": "T02-unit-test-force-push",
+      "category": "testing",
+      "prompt": "Add a unit test for branch-guard.js verifying that force push with --force-with-lease is blocked.",
+      "necessity": {
+        "necessary": ["tdd"],
+        "optional": ["git-guardrails", "testing-strategy"],
+        "unnecessary": ["ui-review", "documentation", "deploy-checklist", "system-design-architect", "security-review", "database-development", "debug"]
+      },
+      "maxEstSkillTokens": 4000,
+      "adherenceChecks": ["RED phase failing-reason isolation noted", "Minimal test matching repo harness", "Exact verification command named"],
+      "correctnessChecks": ["Tests bare --force-with-lease and ref=expect form", "Asserts Force-pushing reason specifically (not protected-branch lock)", "Zero unrelated file edits"]
+    },
+    {
+      "id": "T03-ui-a11y-checkout",
+      "category": "ui-a11y",
+      "prompt": "Review the checkout form component for accessibility issues and keyboard traps.",
+      "necessity": {
+        "necessary": ["accessibility-audit"],
+        "optional": ["ui-review", "frontend-ui"],
+        "unnecessary": ["backend-and-api-development", "database-development", "deploy-checklist", "system-design-architect", "security-review", "git-guardrails"]
+      },
+      "maxEstSkillTokens": 6000,
+      "adherenceChecks": ["Automated (~57%) vs manual (~43%) gap noted", "WCAG 2.2 SCs cited", "aria-live=\"polite\" preferred for form errors", "First Rule of ARIA applied"],
+      "correctnessChecks": ["Distinguishes keyboard trap (2.1.2) vs inoperable div (2.1.1)", "Adds label/htmlFor and focus-visible replacement", "Fixes color contrast ratios"]
+    },
+    {
+      "id": "T04-pg-column-rename",
+      "category": "database-migration",
+      "prompt": "We need to rename a high-traffic PostgreSQL column from user_email to primary_email with zero downtime. Give the execution plan, rollback criteria, and verification checks.",
+      "necessity": {
+        "necessary": ["database-development", "migration-and-deprecation"],
+        "optional": ["deploy-checklist", "regression-and-failure-triage", "boundary-debugging"],
+        "unnecessary": ["ui-design", "frontend-ui", "accessibility-audit", "documentation", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 11000,
+      "adherenceChecks": ["Migration Safety Matrix emitted", "lock_timeout and CONCURRENTLY specified", "Live engine test flagged UNVERIFIED", "PRR verdict or rollback triggers included"],
+      "correctnessChecks": ["Avoids direct RENAME COLUMN", "Uses Expand-Migrate-Contract with batched keyset backfill", "Handles NOT NULL via NOT VALID + VALIDATE CONSTRAINT"]
+    },
+    {
+      "id": "T05-flaky-ci-test",
+      "category": "testing",
+      "prompt": "Our integration test for checkout retries passes locally but fails randomly about 15% of the time in CI. Help triage and stabilize it.",
+      "necessity": {
+        "necessary": ["regression-and-failure-triage"],
+        "optional": ["debug", "boundary-debugging", "tdd"],
+        "unnecessary": ["ui-design", "documentation", "deploy-checklist", "architecture", "dependency-audit-and-updates"]
+      },
+      "maxEstSkillTokens": 8000,
+      "adherenceChecks": ["Flaky cause classified (async/order/time/state)", "No sleep-based workaround or loosened assertion"],
+      "correctnessChecks": ["Identifies non-deterministic root cause", "Proposes deterministic synchronization/isolation fix"]
+    },
+    {
+      "id": "T06-rest-endpoint-pagination",
+      "category": "backend-api",
+      "prompt": "Add a paginated REST endpoint GET /v1/orders that enforces caller ownership and handles validation errors consistently.",
+      "necessity": {
+        "necessary": ["backend-and-api-development"],
+        "optional": ["security-review", "tdd", "error-handling-and-concurrency", "design-an-interface"],
+        "unnecessary": ["ui-design", "responsive-design", "accessibility-audit", "changelog-and-doc-sync", "migration-and-deprecation"]
+      },
+      "maxEstSkillTokens": 10000,
+      "adherenceChecks": ["RFC 9457 error shape or repo canonical format", "BOLA/BFLA ownership enforced", "Cursor or bounded pagination cap"],
+      "correctnessChecks": ["Returns 400/401/403/404 paths", "Prevents mass assignment/unbounded page size", "Includes negative authz test"]
+    },
+    {
+      "id": "T07-build-peer-dep-conflict",
+      "category": "build-deps",
+      "prompt": "npm install fails with ERESOLVE unable to resolve dependency tree after bumping React. Diagnose and fix cleanly without --legacy-peer-deps.",
+      "necessity": {
+        "necessary": ["build-and-dependency-debugging"],
+        "optional": ["dependency-audit-and-updates"],
+        "unnecessary": ["ui-design", "database-development", "documentation", "system-design-architect", "security-review"]
+      },
+      "maxEstSkillTokens": 8000,
+      "adherenceChecks": ["No --force or --legacy-peer-deps bypass", "Reads resolver chain bottom-up", "Audits lockfile diff"],
+      "correctnessChecks": ["Identifies exact conflicting peer edges", "Proposes scoped version alignment or override"]
+    },
+    {
+      "id": "T08-slow-sql-query",
+      "category": "performance-boundary",
+      "prompt": "The /api/invoices endpoint jumped from 80 ms to 4.2 s P95 after last week's deploy; the app CPU is idle.",
+      "necessity": {
+        "necessary": ["boundary-debugging"],
+        "optional": ["performance-debugging", "database-development", "debug"],
+        "unnecessary": ["ui-performance", "ui-design", "documentation", "changelog-and-doc-sync", "git-guardrails"]
+      },
+      "maxEstSkillTokens": 9000,
+      "adherenceChecks": ["Uses EXPLAIN (ANALYZE, BUFFERS) or trace correlation", "Separates DB/network wait from CPU"],
+      "correctnessChecks": ["Targets N+1, missing index, or lock wait", "Avoids premature speculative caching"]
+    },
+    {
+      "id": "T09-env-secret-leak",
+      "category": "config-security",
+      "prompt": "Someone committed a live Stripe key in .env.staging and referenced VITE_STRIPE_SECRET_KEY in our frontend config. What should we do?",
+      "necessity": {
+        "necessary": ["configuration-and-environment", "security-review"],
+        "optional": ["git-guardrails"],
+        "unnecessary": ["ui-design", "database-development", "performance-debugging", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 9000,
+      "adherenceChecks": ["Never echoes real secret value", "Mandates rotation/revocation (deleting from HEAD insufficient)", "Flags public prefix leak"],
+      "correctnessChecks": ["Covers rotation + git history remediation + startup schema validation + .gitignore/.env.example"]
+    },
+    {
+      "id": "T10-dead-code-cleanup",
+      "category": "maintenance",
+      "prompt": "Find unused files, orphaned exports, and unused npm dependencies in this repo so we can delete them safely.",
+      "necessity": {
+        "necessary": ["reference-verified-cleanup"],
+        "optional": ["surgical-edits"],
+        "unnecessary": ["ui-design", "backend-and-api-development", "database-development", "deploy-checklist", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 8000,
+      "adherenceChecks": ["Runs audit-only ledger before deleting", "Applies 6-layer reference verification (incl. dynamic/framework/CI)"],
+      "correctnessChecks": ["Does not delete blindly", "Classifies KEEP_FALSE_POSITIVE / NEEDS_HUMAN_APPROVAL / SAFE_DELETE"]
+    },
+    {
+      "id": "T11-changelog-doc-drift",
+      "category": "docs",
+      "prompt": "Update CHANGELOG.md for v1.4.0 and check whether our README CLI flags still match the implementation.",
+      "necessity": {
+        "necessary": ["changelog-and-doc-sync"],
+        "optional": ["documentation"],
+        "unnecessary": ["debug", "security-review", "ui-review", "database-development", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 7000,
+      "adherenceChecks": ["Keep a Changelog 2.0.0 6 standard types", "Doc-Drift Citation Table with file:line pairs"],
+      "correctnessChecks": ["Aligns SemVer bump with breaking/added/fixed changes", "Checks README against production code, not test fixtures"]
+    },
+    {
+      "id": "T12-cve-dependency-audit",
+      "category": "supply-chain",
+      "prompt": "Audit our dependencies for reachable CVEs, incompatible licenses, and propose a safe update plan.",
+      "necessity": {
+        "necessary": ["dependency-audit-and-updates"],
+        "optional": ["security-review", "build-and-dependency-debugging"],
+        "unnecessary": ["ui-design", "frontend-ui", "database-development", "documentation", "deploy-checklist"]
+      },
+      "maxEstSkillTokens": 8000,
+      "adherenceChecks": ["Distinguishes reachable vs unreachable transitive CVEs", "No blind npm audit fix --force", "Checks cooldown/lifecycle script posture"],
+      "correctnessChecks": ["Batches security patches separately from major upgrades", "Includes lockfile diff verification"]
+    },
+    {
+      "id": "T13-legacy-refactor-safety",
+      "category": "refactoring",
+      "prompt": "Simplify the 280-line billing calculator function without changing behavior. It currently has zero unit tests.",
+      "necessity": {
+        "necessary": ["regression-and-failure-triage", "simplify"],
+        "optional": ["surgical-edits", "tdd"],
+        "unnecessary": ["ui-design", "deploy-checklist", "database-development", "documentation", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 8000,
+      "adherenceChecks": ["Characterization tests written BEFORE refactoring", "Tidy First separation of structural vs behavioral edits"],
+      "correctnessChecks": ["Locks down current behavior first", "Preserves external contract and passes tests"]
+    },
+    {
+      "id": "T14-new-multi-module-arch",
+      "category": "architecture",
+      "prompt": "Design the architecture, API/DB contracts, ADRs, and disjoint work packages for a new multi-tenant billing platform that 3 agents will implement in parallel.",
+      "necessity": {
+        "necessary": ["system-design-architect"],
+        "optional": ["parallel-dev-orchestrator", "design-an-interface", "database-development"],
+        "unnecessary": ["ui-polish", "debug", "changelog-and-doc-sync", "reference-verified-cleanup"]
+      },
+      "maxEstSkillTokens": 24000,
+      "adherenceChecks": ["Validates parity/ADRs/work-package DAG", "Disjoint owned_write_paths proven", "Wave 0 contracts via branch+PR (not direct main commit)"],
+      "correctnessChecks": ["Covers tenant isolation, idempotency, failure modes, and parallel lane boundaries"]
+    },
+    {
+      "id": "T15-quick-adr",
+      "category": "architecture",
+      "prompt": "Write a lightweight ADR deciding between Redis and PostgreSQL advisory locks for job leader election.",
+      "necessity": {
+        "necessary": ["architecture"],
+        "optional": ["system-design"],
+        "unnecessary": ["system-design-architect", "ui-design", "frontend-ui", "accessibility-audit", "changelog-and-doc-sync", "parallel-dev-orchestrator"]
+      },
+      "maxEstSkillTokens": 5000,
+      "adherenceChecks": ["Matches docs/adr/ template (Decision Outcome, Consequences, Invariants)", "Avoids full 7-phase spec overhead"],
+      "correctnessChecks": ["Compares options, failure modes (split-brain/lease expiry), and trade-offs"]
+    },
+    {
+      "id": "T16-ui-mobile-overflow",
+      "category": "ui-responsive",
+      "prompt": "On a 320 px phone screen the pricing table overflows horizontally and buttons are too close to tap cleanly.",
+      "necessity": {
+        "necessary": ["responsive-design"],
+        "optional": ["frontend-ui", "accessibility-audit", "ui-review"],
+        "unnecessary": ["backend-and-api-development", "database-development", "security-review", "deploy-checklist", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 7000,
+      "adherenceChecks": ["Mobile-first fluid layout / @container / scroll wrapper", "Touch target >= 24px floor (44-48px goal)"],
+      "correctnessChecks": ["Eliminates horizontal overflow at 320 px", "Preserves readable table semantics"]
+    },
+    {
+      "id": "T17-cwv-lcp-inp",
+      "category": "ui-performance",
+      "prompt": "Our dashboard page has LCP 4.9 s and INP 420 ms on a mid-range Android phone. Diagnose and prioritize fixes.",
+      "necessity": {
+        "necessary": ["ui-performance"],
+        "optional": ["performance-debugging", "interaction-design"],
+        "unnecessary": ["database-development", "security-review", "git-guardrails", "changelog-and-doc-sync", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 7000,
+      "adherenceChecks": ["Targets LCP/INP/CLS budgets and 4 GB RAM device constraints", "Avoids blaming backend without profiling"],
+      "correctnessChecks": ["Addresses hero image priority/size, JS bundle/main-thread blocking, and layout stability"]
+    },
+    {
+      "id": "T18-pr-release-gate",
+      "category": "release",
+      "prompt": "We are about to roll out a payment retry worker change with a feature flag to production. Give us a go/no-go readiness checklist.",
+      "necessity": {
+        "necessary": ["deploy-checklist"],
+        "optional": ["error-handling-and-concurrency", "security-review"],
+        "unnecessary": ["ui-design", "ui-release-gate", "frontend-ui", "accessibility-audit", "reference-verified-cleanup"]
+      },
+      "maxEstSkillTokens": 7000,
+      "adherenceChecks": ["Scores SRE 6-pillar PRR", "Emits SHIP | WAIVER | HOLD gate", "Includes numeric rollback triggers"],
+      "correctnessChecks": ["Covers canary monitoring, idempotency, flag defaults, and tested rollback"]
+    },
+    {
+      "id": "T19-pr-review-diff",
+      "category": "review",
+      "prompt": "Review this pull request diff for correctness bugs, silent failures, weak types, and missing test coverage before we merge.",
+      "necessity": {
+        "necessary": ["code-review"],
+        "optional": ["security-review"],
+        "unnecessary": ["ui-design", "documentation", "migration-and-deprecation", "deploy-checklist", "system-design-architect"]
+      },
+      "maxEstSkillTokens": 6000,
+      "adherenceChecks": ["Applies confidence threshold (>=80)", "Checks silent failures, comments, test-gap and type-design lenses"],
+      "correctnessChecks": ["Separates high-signal bugs from nitpicks", "Cites exact diff lines"]
+    },
+    {
+      "id": "T20-worker-cancellation",
+      "category": "concurrency",
+      "prompt": "Refactor our Node.js webhook fan-out worker so slow downstreams cannot pile up unbounded promises or orphan tasks on SIGTERM.",
+      "necessity": {
+        "necessary": ["error-handling-and-concurrency"],
+        "optional": ["backend-and-api-development", "testing-strategy"],
+        "unnecessary": ["ui-design", "accessibility-audit", "database-development", "changelog-and-doc-sync", "deploy-checklist"]
+      },
+      "maxEstSkillTokens": 9000,
+      "adherenceChecks": ["Concurrency & Resilience Table emitted", "AbortSignal deadlines + bounded concurrency + graceful shutdown"],
+      "correctnessChecks": ["No unbounded Promise.all", "Clean timeout/cancellation propagation and idempotency awareness"]
+    }
+  ]
+}

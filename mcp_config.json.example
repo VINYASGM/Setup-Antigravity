@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--isolated",
+        "--caps=vision,network"
+      ],
+      "disabled": true,
+      "timeoutSeconds": 180
+    },
+    "chrome-devtools-custom": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--no-usage-statistics"
+      ],
+      "disabled": true,
+      "timeoutSeconds": 180
+    },
+    "figma-desktop": {
+      "serverUrl": "http://127.0.0.1:3845/mcp",
+      "disabled": true,
+      "timeoutSeconds": 120
+    }
+  }
+}

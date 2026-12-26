@@ -1,0 +1,22 @@
+{
+  "name": "setup-antigravity",
+  "version": "1.0.0",
+  "description": "Antigravity Workspace with Memory Substrate, Safety Guardrails, and Multi-Domain Skills Ecosystem",
+  "bin": {
+    "graphify": "./scripts/graphify-cli.js"
+  },
+  "scripts": {
+    "graphify": "node ./scripts/graphify-cli.js",
+    "test": "node ./tests/test-hooks.js",
+    "audit:skills": "node ./scripts/audit-skills.js",
+    "eval:skills": "node ./scripts/score-skill-benchmark.js"
+  },
+  "keywords": [
+    "antigravity",
+    "graphify",
+    "obsidian",
+    "guardrails"
+  ],
+  "author": "",
+  "license": "ISC"
+}
