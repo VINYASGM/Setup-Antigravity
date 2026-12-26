@@ -37,3 +37,6 @@ Structure the planned execution into clear, checkable steps:
 1. `[Step 1]` → verify: `[check]`
 2. `[Step 2]` → verify: `[check]`
 3. `[Step 3]` → verify: `[check]`
+
+## Non-Use Conditions
+- **Do NOT Use When:** Authoring full multi-module architectures (`system-design-architect`) or running full feature workflows (`feature-dev`).

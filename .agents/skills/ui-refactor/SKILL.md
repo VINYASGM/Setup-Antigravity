@@ -54,3 +54,6 @@ Upgrade the usability, consistency, accessibility, and maintainability of an exi
 - Before and after visual evidence captured on desktop and mobile.
 - Existing automated tests pass without weakened assertions.
 - Zero duplicate legacy styles or orphaned "v2" components left behind.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Building a greenfield UI from scratch (`ui-new-product`) or doing final pre-release micro-polish (`ui-polish`).

@@ -1,6 +1,7 @@
 ---
 name: to-prd
-description: Translates natural language prompts, feature requests, or user requirements into an atomic, machine-readable prd.json task list. Activate this skill whenever the user asks to plan a feature, break down requirements, formalize a PRD, or create a task list.
+description: >-
+  Translates natural language prompts or feature requests into an atomic, machine-readable prd.json task list. Use when breaking down requirements or creating a task list; not for architecture specs (system-design-architect).
 ---
 
 # /to-prd: Requirements Formalization

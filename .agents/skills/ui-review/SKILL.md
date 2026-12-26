@@ -54,3 +54,6 @@ A concise UI QA Review Report containing:
 - Live browser executed on both mobile (360–390 px) and desktop (1280 px+) viewports.
 - Console errors, failed asset requests, and horizontal overflow explicitly checked and reported.
 - Interactive flow (form/modal/navigation/keyboard) tested end-to-end, not merely passive page load.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Running a deep WCAG 2.2 compliance audit (`accessibility-audit`) or CWV profiling (`ui-performance`).

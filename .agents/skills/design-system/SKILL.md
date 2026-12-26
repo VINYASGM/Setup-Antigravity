@@ -61,3 +61,6 @@ Read `.agents/references/design-tokens-dtcg-guide.md` before creating tokens or 
 - Zero UI components directly reference Tier 1 primitive tokens.
 - Every documented interactive component specifies all required states including `:focus-visible` and non-color disabled cues.
 - Consistency audits cite exact `file:line` paths and concrete replacement tokens before any edits begin.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Setting art direction or typography hierarchy (`ui-design`) or building one-off pages (`frontend-ui`).

@@ -1,7 +1,7 @@
 ---
 name: software-engineering-orchestrator
 description: >-
-  Plans, routes, and sequences multi-step engineering tasks across the minimal subset of workspace skills, delegating Git ops to git-guardrails and parallel worktrees to parallel-dev-orchestrator. Use for cross-domain or unfamiliar tasks.
+  Plans, routes, and sequences multi-step engineering tasks across workspace skills, delegating Git ops to git-guardrails and worktrees to parallel-dev-orchestrator. Use for cross-domain tasks; skip for single-skill tasks.
 ---
 
 # Software Engineering Orchestrator

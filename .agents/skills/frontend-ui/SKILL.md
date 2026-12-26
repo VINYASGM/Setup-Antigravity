@@ -63,3 +63,6 @@ Read `.agents/references/ui-principles.md` (especially Form UX and Mandatory Fou
 - Loading, empty, error, and populated states are all implemented and verified.
 - Zero hardcoded hex colors or uncalibrated spacing literals introduced outside token definitions.
 - Live browser check confirms clean render and zero console/hydration errors at desktop and mobile widths.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Defining brand direction (`ui-design`), auditing live UI regressions (`ui-review`), or designing motion specs (`interaction-design`).

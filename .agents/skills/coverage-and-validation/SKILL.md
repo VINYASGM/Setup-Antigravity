@@ -1,7 +1,7 @@
 ---
 name: coverage-and-validation
 description: >-
-  Evaluates behavioral test adequacy beyond line % using branch/risk coverage, mutation testing, API schema fuzzing, and CI validation gates. Use to harden test suites or quality gates.
+  Evaluates behavioral test adequacy beyond line % using branch/risk coverage, mutation testing, API schema fuzzing, and CI validation gates. Use to harden test suites or quality gates; not for flaky test triage or characterization tests (regression-and-failure-triage).
 ---
 
 # Behavioral Coverage Analysis, Mutation Testing & Automated Validation

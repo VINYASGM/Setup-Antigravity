@@ -47,5 +47,5 @@ Identify real, exploitable security vulnerabilities and systemic architectural w
 Markdown report with **Security Verification Matrix** (`ID | Severity | Standard Ref | Location | Exploit Scenario | Recommended Fix & Trade-Off | Test Method`). Emit the JSON envelope from `../../references/structured-output-schemas.md` only for orchestrated multi-wave handoffs.
 
 ## 9. Related Skills & Non-Use Conditions
-- **Related Skills:** Follows `codebase-analysis` (`../codebase-analysis/references/architecture-and-flow-discovery.md`) when layout is unknown; pairs with `backend-and-api-development`, `error-handling-and-concurrency`, `configuration-and-environment`, `dependency-audit-and-updates`, and `deploy-checklist`.
+- **Related Skills:** Follows `codebase-analysis` (`../codebase-analysis/references/architecture-and-flow-discovery.md`) when layout is unknown; **pair with `debug`** when fixing an active auth/security bug (trace Defect → Infection → Failure before patching); also pairs with `backend-and-api-development`, `error-handling-and-concurrency`, `configuration-and-environment`, `dependency-audit-and-updates`, and `deploy-checklist`.
 - **Do NOT Use When:** Performing general code style/maintainability review (`code-review`) or dependency version planning alone (`dependency-audit-and-updates`).

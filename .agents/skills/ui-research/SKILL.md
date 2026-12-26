@@ -55,3 +55,6 @@ A concise, structured UX Research Brief (saved as a Markdown artifact or `docs/u
 - Zero fabricated statistics, quotes, or testimonials appear anywhere in the brief.
 - At least one primary user journey covers error and edge-case recovery, not just the happy path.
 - Clear handoff inputs are ready for `/information-architecture` or `/ui-design`.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Designing sitemaps (`information-architecture`) or setting visual styling (`ui-design`).

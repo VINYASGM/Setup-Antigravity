@@ -12,7 +12,7 @@
  * - Task correctness (fraction of task checks passed)
  *
  * Usage:
- *   node ./scripts/score-skill-benchmark.js                                    # score baseline
+ *   node ./scripts/score-skill-benchmark.js                                    # score latest 60-run results
  *   node ./scripts/score-skill-benchmark.js --results <path.json>              # score custom run file
  *   node ./scripts/score-skill-benchmark.js --validate                         # validate benchmark schema only
  *   node ./scripts/score-skill-benchmark.js --json                             # emit JSON summary
@@ -24,7 +24,7 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const DEFAULT_BENCHMARK = path.join(ROOT, 'tests', 'skill-benchmark.json');
-const DEFAULT_RESULTS = path.join(ROOT, 'tests', 'skill-benchmark-baseline.json');
+const DEFAULT_RESULTS = path.join(ROOT, 'tests', 'skill-benchmark-results.json');
 
 const mean = (arr) => arr.length ? arr.reduce((s, x) => s + x, 0) / arr.length : null;
 const stddev = (arr) => {
@@ -183,6 +183,33 @@ function scoreResults(benchmark, results) {
   };
 }
 
+/**
+ * Extract full, untruncated final assistant response and skill telemetry from a transcript.jsonl.
+ * Ensures rubric judges never miss final sections, verification commands, or test outputs.
+ */
+function extractTranscriptForJudge(transcriptPath) {
+  const lines = fs.readFileSync(transcriptPath, 'utf8').split(/\r?\n/).filter(Boolean);
+  const assistantTexts = [];
+  for (const line of lines) {
+    let entry;
+    try { entry = JSON.parse(line); } catch { continue; }
+    const role = entry.role || (entry.message && entry.message.role);
+    if (role !== 'assistant' && role !== 'model') continue;
+    const content = entry.content ?? (entry.message && entry.message.content);
+    if (typeof content === 'string' && content.trim()) {
+      assistantTexts.push(content);
+    } else if (Array.isArray(content)) {
+      const parts = content.filter(p => p && p.type === 'text' && typeof p.text === 'string').map(p => p.text);
+      if (parts.length) assistantTexts.push(parts.join('\n'));
+    }
+  }
+  return {
+    fullFinalResponse: assistantTexts.length ? assistantTexts[assistantTexts.length - 1] : '',
+    allAssistantResponses: assistantTexts.join('\n\n---\n\n'),
+    turnCount: assistantTexts.length
+  };
+}
+
 function runSelfTest() {
   const sampleTask = {
     id: 'SELF-1',
@@ -210,13 +237,28 @@ function runSelfTest() {
   assertEq(r2.precision, 0.5, 'unnecessary skill penalizes precision');
   assertEq(r2.withinBudget, false, 'over budget');
   assertEq(r2.overActivationRate, 0.5, 'over-activation rate');
-  console.log('[PASS] score-skill-benchmark.js self-test passed (6/6 assertions)');
+  const tmpTranscript = path.join(ROOT, 'tests', 'temp-transcript-test.jsonl');
+  try {
+    const longTail = 'FINAL_VERIFICATION_PASS_' + 'X'.repeat(25000) + '_END';
+    fs.writeFileSync(tmpTranscript, JSON.stringify({ role: 'assistant', content: longTail }) + '\n', 'utf8');
+    const extracted = extractTranscriptForJudge(tmpTranscript);
+    assertEq(extracted.fullFinalResponse.endsWith('_END'), true, 'transcript extractor must not truncate long responses');
+  } finally {
+    try { fs.unlinkSync(tmpTranscript); } catch {}
+  }
+  console.log('[PASS] score-skill-benchmark.js self-test passed (7/7 assertions)');
 }
 
 function main() {
   const args = process.argv.slice(2);
   if (args.includes('--self-test')) {
     runSelfTest();
+    return;
+  }
+
+  const trIdx = args.indexOf('--extract-transcript');
+  if (trIdx >= 0 && args[trIdx + 1]) {
+    console.log(JSON.stringify(extractTranscriptForJudge(path.resolve(args[trIdx + 1])), null, 2));
     return;
   }
 
@@ -271,4 +313,4 @@ if (require.main === module) {
   main();
 }
 
-module.exports = { validateBenchmark, scoreSingleRun, scoreResults };
+module.exports = { validateBenchmark, scoreSingleRun, scoreResults, extractTranscriptForJudge };

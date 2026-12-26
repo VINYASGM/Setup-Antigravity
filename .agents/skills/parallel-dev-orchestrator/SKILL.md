@@ -1,7 +1,7 @@
 ---
 name: parallel-dev-orchestrator
 description: >-
-  Divides projects across multiple independent contributors (humans or AI agents) using disjoint write scopes, frozen contracts, isolated worktrees, wave integration, and 4-level validation. Use for multi-branch parallel development or integration conflicts.
+  Divides projects across independent contributors using disjoint write scopes, frozen contracts, isolated worktrees, wave integration, and 4-level validation. Use for multi-branch parallel work; not for single-branch Git ops (git-guardrails).
 license: MIT
 compatibility: "Requires git (merge-tree --write-tree and zdiff3 recommended). Optional: gh/glab CLI, Docker/Compose, test runners, subagent/worktree tooling. Aligns with git-guardrails and branch-guard.js."
 metadata:

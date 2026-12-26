@@ -23,6 +23,7 @@ Autonomous agents consume significant context windows when reading raw codebases
 | [[0007-ui-ux-engineering-toolkit\|ADR-0007]] | UI/UX Engineering Toolkit Integration | Accepted | 2026-12-26 |
 | [[0008-system-design-architect-skill-bundle\|ADR-0008]] | System Design Architect 24-File Skill Bundle & Ecosystem Wiring | Accepted | 2026-12-26 |
 | [[0009-ecosystem-refactoring-and-context-optimization\|ADR-0009]] | Ecosystem Refactoring, Consolidation of `many/` Suite & Context-Budget Optimization | Accepted | 2026-12-26 |
+| [[0010-cybersecurity-skill-ecosystem\|ADR-0010]] | Modular Cybersecurity Skill Ecosystem and Deterministic Safety Controls | Accepted | 2026-12-26 |
 
 ---
 

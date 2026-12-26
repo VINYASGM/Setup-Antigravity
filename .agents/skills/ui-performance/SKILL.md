@@ -10,6 +10,11 @@ disable-slash-command: false
 ## Purpose
 Ensure interfaces load fast, respond crisply to taps/clicks, and stay visually stable on four-year-old 4 GB RAM budget smartphones and congested, high-latency mobile networks—not just developer workstations.
 
+## Non-Negotiable Checklist (Include in Output)
+- **4 GB RAM Mobile Baseline:** Explicitly evaluate against a 4 GB RAM budget Android profile (4× CPU slowdown, throttled 4G) alongside desktop.
+- **CWV & Asset Budgets:** Target LCP ≤ 2,500 ms, INP ≤ 200 ms, CLS ≤ 0.10 (aim 0.00), and compressed JS < 365 KB (< 150–200 KB first-party).
+- **Profile Before Blaming Backend:** Decompose LCP subparts and Long Tasks (> 50 ms) on production builds before attributing latency to backend/DB.
+
 ## Invocation
 - Autonomous when optimizing Core Web Vitals, bundle sizes, images, fonts, long tasks, or low-end device speed.
 - Explicit slash command: `/ui-performance [URL, build output, or route]`.
@@ -61,3 +66,6 @@ A UI Performance Audit & Optimization Report showing:
 - Production throttled mobile test achieves LCP ≤ 2.5 s, INP ≤ 200 ms, and CLS ≤ 0.10 (or documents exact server/third-party blockers outside repo control).
 - Zero images missing explicit `width`/`height`; LCP image has `fetchpriority="high"` and no `loading="lazy"`.
 - Compressed bundle inventory is explicitly reported alongside each dependency's justification.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Profiling backend/DB/CPU bottlenecks (`performance-debugging`) or visual styling (`ui-design`).

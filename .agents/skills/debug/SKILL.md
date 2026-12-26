@@ -1,7 +1,7 @@
 ---
 name: debug
 description: >-
-  Structured scientific debugging: reproduce, minimize trigger, isolate cause-effect chain, diagnose, and regression-test. Trigger on errors, stack traces, or regressions; for cross-boundary/build/perf faults, pair with specialist debugging skills.
+  Scientific debugging: reproduce, minimize, isolate cause-effect chain, diagnose, and regression-test. Trigger on bugs, errors, or regressions (pair with security-review for auth bugs); not for new features (feature-dev) or flaky tests (regression-and-failure-triage).
 ---
 
 # Debug & Root-Cause Analysis

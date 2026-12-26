@@ -1,7 +1,7 @@
 ---
 name: simplify
 description: >-
-  Post-implementation complexity reduction and behavior-preserving refactoring (clone triage, cognitive complexity, Tidy First? separation). Use after implementing changes or during review; use tech-debt to audit/prioritize debt first.
+  Post-implementation complexity reduction and behavior-preserving refactoring (clone triage, cognitive complexity, Tidy First? separation). Use for behavior-preserving refactors or post-change cleanup; not for debt audits (tech-debt).
 ---
 
 # Simplify & Behavior-Preserving Refactoring

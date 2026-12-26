@@ -50,3 +50,6 @@ Read `.agents/references/ui-principles.md` and `.agents/references/visual-qualit
 - Zero clipped focus rings, broken long-string layouts, or ASCII copy blemishes.
 - Both light and dark themes (if supported) verified visually in browser.
 - Typecheck, lint, and tests remain green.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Redesigning information architecture (`information-architecture`) or executing major structural refactors (`ui-refactor`).

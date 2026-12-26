@@ -50,3 +50,6 @@ Execute these five gated stages sequentially, invoking each specialized skill cl
 ## Validation & Completion Criteria
 - All five stages completed in order without skipping the design contract or live browser verification.
 - Zero console errors, zero horizontal overflow at 360 px and 1280 px, WCAG 2.2 AA baseline verified, and compressed bundle weight reported.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Auditing or refactoring an existing production UI (`ui-review` / `ui-refactor`).

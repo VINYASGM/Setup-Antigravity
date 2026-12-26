@@ -44,3 +44,6 @@ A Final UI Release Gate Walkthrough artifact containing:
 ## Validation & Completion Criteria
 - Every single pillar is backed by observed command output, browser metrics, or captured screenshots—never inferred from code reading alone.
 - All blockers are either resolved and re-verified or explicitly surfaced to block release.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Running a full-stack backend/infra Production Readiness Review (`deploy-checklist`).

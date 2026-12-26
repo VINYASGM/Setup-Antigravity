@@ -53,3 +53,6 @@ An Information Architecture Spec containing:
 - Every navigation label is 1–2 plain, user-centric words without system jargon.
 - Mobile and desktop navigation preserve full capability with zero dead ends.
 - Stateful URLs and browser Back behavior are explicitly specified.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Defining visual aesthetics (`ui-design`), conducting user discovery (`ui-research`), or implementing component code (`frontend-ui`).

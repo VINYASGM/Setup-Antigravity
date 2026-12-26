@@ -55,3 +55,6 @@ Read `.agents/references/ui-principles.md` and `.agents/references/design-tokens
 - All fluid `clamp()` font definitions use `rem` with `max <= 2.5 * min`.
 - Layout avoids repetitive section templates, arbitrary decorative shadows/gradients, and empty filler tiles.
 - Copy guidance uses specific active-voice CTAs and zero banned buzzwords.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Implementing token pipelines (`design-system`) or coding components (`frontend-ui`).

@@ -1,7 +1,7 @@
 ---
 name: error-handling-and-concurrency
 description: >-
-  Designs fail-closed error handling, structured concurrency, deadlines, cancellation cleanup, backpressure, and idempotent retries. Use for async, worker, or distributed resilience paths.
+  Designs fail-closed error handling, structured concurrency, deadlines, cancellation cleanup, backpressure, and idempotent retries. Use for async, worker, or distributed resilience paths; not for HTTP endpoint design (backend-and-api-development).
 ---
 
 # Error Handling & Structured Concurrency

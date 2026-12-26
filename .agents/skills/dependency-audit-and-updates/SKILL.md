@@ -1,7 +1,7 @@
 ---
 name: dependency-audit-and-updates
 description: >-
-  Audits direct/transitive dependencies (OSV/CVE reachability, licenses, Scorecard, slopsquatting, SBOM) and executes lockfile-verified upgrades with cooldown gates. Use for dependency updates or supply-chain audits.
+  Audits direct/transitive dependencies (OSV/CVE reachability, licenses, Scorecard, slopsquatting, SBOM) and executes lockfile-verified upgrades with cooldown gates. Use for dependency updates or supply-chain audits; not for ERESOLVE build fixes (build-and-dependency-debugging).
 ---
 
 # Dependency Auditing, Safe Updates & Compatibility Assessment

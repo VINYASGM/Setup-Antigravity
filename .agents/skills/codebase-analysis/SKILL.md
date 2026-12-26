@@ -1,7 +1,7 @@
 ---
 name: codebase-analysis
 description: >-
-  Performs evidence-based repository onboarding: stack, layout, entry points, build/test commands, conventions, and fragile areas using .antigravity/graph.json first. Use before scoping unfamiliar or non-trivial changes.
+  Evidence-based repository onboarding: stack, layout, entry points, build/test commands, conventions, and fragile areas using .antigravity/graph.json first. Use before scoping unfamiliar changes; skip for single-file edits when layout is known.
 ---
 
 # Complete Codebase Analysis & Repository Structure Understanding

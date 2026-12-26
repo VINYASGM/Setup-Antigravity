@@ -1,7 +1,7 @@
 ---
 name: regression-and-failure-triage
 description: >-
-  Triages failing/flaky tests (Luo et al. taxonomy), writes characterization tests before legacy refactors, and locks down deterministic regression tests. Use for flaky tests or legacy safety nets.
+  Triages failing/flaky tests (Luo et al. taxonomy), writes characterization tests before legacy refactors, and locks down regression tests. Use for flaky tests or legacy safety nets; not for coverage/mutation audits (coverage-and-validation) or refactoring (simplify).
 ---
 
 # Regression Testing, Characterization Tests & Test Failure Triage

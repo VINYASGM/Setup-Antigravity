@@ -1,7 +1,7 @@
 ---
 name: boundary-debugging
 description: >-
-  Debugs cross-boundary failures: HTTP/RPC/webhooks (W3C Trace Context), SQL EXPLAIN (ANALYZE, BUFFERS), and SSR/hydration/network issues. Use when faults cross service, DB, or browser boundaries.
+  Debugs cross-boundary failures: HTTP/RPC/webhooks (W3C Trace Context), SQL EXPLAIN (ANALYZE, BUFFERS), and SSR/hydration/network issues. Use when faults cross service, DB, or browser boundaries; not for local unit bugs (debug).
 ---
 
 # Boundary Debugging (API, Database & Frontend)

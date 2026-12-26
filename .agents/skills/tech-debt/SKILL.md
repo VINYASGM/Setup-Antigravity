@@ -1,7 +1,7 @@
 ---
 name: tech-debt
 description: >-
-  Audit, categorize, and prioritize technical debt, legacy churn×complexity hotspots, Feathers seams, build profiling bottlenecks, and CI/CD health. Trigger on "tech debt", "code health", or "what should we refactor"; not for executing refactors (use simplify).
+  Audit, categorize, and prioritize technical debt, legacy churn×complexity hotspots, Feathers seams, build profiling bottlenecks, and CI/CD health. Trigger on "tech debt", "code health", or "what should we refactor"; not for refactoring a single function (simplify).
 ---
 
 # Tech Debt, Legacy Forensics & Build Health

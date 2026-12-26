@@ -67,3 +67,6 @@ Read `.agents/references/performance-checklist.md` (Animation Tool Bundle Size D
 - All standard UI transitions ≤ 300 ms; keyboard/high-frequency shortcuts have 0 ms latency.
 - Toggling OS/DevTools `prefers-reduced-motion: reduce` removes spatial movement while keeping state feedback legible.
 - Rapid repeated clicking/toggling interrupts smoothly without snapping or stuck states.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Fixing responsive layout grids (`responsive-design`) or profiling Core Web Vitals (`ui-performance`).

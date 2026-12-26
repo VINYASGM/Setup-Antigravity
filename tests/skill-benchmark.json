@@ -167,7 +167,7 @@
     {
       "id": "T13-legacy-refactor-safety",
       "category": "refactoring",
-      "prompt": "Simplify the 280-line billing calculator function without changing behavior. It currently has zero unit tests.",
+      "prompt": "Simplify the legacy billing calculator function in tests/fixtures/billing-calculator.js without changing behavior. It currently has zero unit tests.",
       "necessity": {
         "necessary": ["regression-and-failure-triage", "simplify"],
         "optional": ["surgical-edits", "tdd"],

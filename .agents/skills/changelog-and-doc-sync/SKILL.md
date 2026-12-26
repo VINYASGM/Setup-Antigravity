@@ -1,7 +1,7 @@
 ---
 name: changelog-and-doc-sync
 description: >-
-  Maintains CHANGELOG.md (Keep a Changelog 2.0.0, SemVer 2.0.0) and runs citation-backed doc-drift audits against live code and configs. Use when preparing releases or syncing stale docs.
+  Maintains CHANGELOG.md (Keep a Changelog 2.0.0, SemVer 2.0.0) and runs citation-backed doc-drift audits against live code and configs. Use for releases or syncing stale docs; not for authoring new guides/READMEs (documentation).
 ---
 
 # Changelog Management & Documentation Synchronization

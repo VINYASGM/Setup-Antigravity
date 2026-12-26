@@ -77,5 +77,31 @@
         "timeout": 30
       }
     ]
+  },
+  "security-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ../.antigravity/scripts/security-guard-hook.js",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ../.antigravity/scripts/security-guard-hook.js --post",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
   }
 }

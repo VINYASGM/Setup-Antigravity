@@ -59,3 +59,6 @@ An Accessibility Audit & Remediation Report sorted by severity (Critical / Serio
 - Zero automated `axe-core` critical/serious violations on tested routes.
 - Full keyboard walkthrough succeeds from skip link through footer and every modal/menu/form with visible, non-obscured focus.
 - All six WCAG 2.2 AA delta criteria (2.4.11, 2.5.7, 2.5.8, 3.2.6, 3.3.7, 3.3.8) explicitly verified.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Setting visual brand styling (`ui-design`), tuning Core Web Vitals (`ui-performance`), or running a general visual QA pass (`ui-review`).

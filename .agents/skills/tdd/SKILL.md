@@ -1,7 +1,7 @@
 ---
 name: tdd
 description: >-
-  Enforces Red-Green-Refactor TDD: write a failing test first, verify failure, implement minimal fix, refactor. Use when writing unit/regression tests, features, or bug fixes; not for test plans (testing-strategy) or flaky tests (regression-and-failure-triage).
+  Enforces Red-Green-Refactor TDD: write failing test first, verify failure, minimal fix, refactor. Use when adding unit/regression tests to existing suites, features, or fixes; not for test plans (testing-strategy) or flaky tests (regression-and-failure-triage).
 ---
 
 # /tdd: Red-Green-Refactor Enforcement
@@ -10,6 +10,11 @@ This skill enforces strict Test-Driven Development (TDD). It guarantees that no 
 
 ## The Iron Law of TDD
 > **No production code may be authored unless it is directly preceded by a failing test that demonstrates the missing capability or reproducing bug.**
+
+## Non-Negotiable Checklist (Include in Output)
+- **RED Phase Isolation:** State the exact failing reason verified before implementing (e.g., `assert(reason.includes('Force-pushing'))`, distinct from syntax/setup errors or unrelated locks).
+- **Minimal Repo-Idiomatic Test:** Match the existing test harness and conventions with zero unrelated file edits.
+- **Exact Verification Command:** Name and run the exact verification command (e.g., `npm test` or `node ./tests/test-hooks.js`) and report its exit code.
 
 ---
 

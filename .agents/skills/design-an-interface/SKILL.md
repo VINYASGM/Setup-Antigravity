@@ -54,3 +54,6 @@ Before proceeding to TDD (`tdd`) or implementation:
 
 ### Step 4: Hand Off to TDD
 Once the interface is defined, pass the contract directly to the `tdd` skill to author tests mocking or calling the interface before writing production code.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Styling UI components (`ui-design`), authoring full multi-module architectures (`system-design-architect`), or implementing full features (`feature-dev`).

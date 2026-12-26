@@ -55,3 +55,6 @@ Read `.agents/references/responsive-design-guide.md` before choosing breakpoints
 - `scrollWidth <= clientWidth` verified live at 320 px, 360 px, 390 px, 768 px, and 1280 px.
 - Zero interactive controls below 24×24 px; primary mobile controls ≥ 44–48 px with ≥ 8 px separation.
 - Mobile navigation opens, closes, manages/restores focus cleanly, and clears OS safe-area insets.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Setting visual brand direction (`ui-design`) or tuning Core Web Vitals (`ui-performance`).

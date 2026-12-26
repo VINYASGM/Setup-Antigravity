@@ -119,3 +119,6 @@ Run `python .agents/skills/system-design-architect/scripts/validate_architecture
 
 ## Outputs & Completion Criteria
 - Produce the requested architecture artifacts matching the selected Entrypoint Path, all verified by `validate_architecture.py` (exit `0`) where applicable, with explicit Established Facts / Inferred Constraints / Open Assumptions and no unresolved Type 1 decisions.
+
+## Non-Use Conditions
+- **Do NOT Use When:** Writing a lightweight single ADR (`architecture`), routine feature coding (`feature-dev`), or UI styling (`ui-design`).

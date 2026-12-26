@@ -1,7 +1,7 @@
 ---
 name: configuration-and-environment
 description: >-
-  Audits and structures 12-Factor config, startup schema validation, .env.example contracts, secret separation, and leak response. Use when changing env vars or fixing config drift.
+  Audits and structures 12-Factor config, startup schema validation, .env.example contracts, secret separation, and leak response. Use for env vars or config drift; not for general AppSec reviews (security-review).
 ---
 
 # Configuration & Environment Management
