@@ -1,127 +1,66 @@
-# ToDo / Roadmap: Workspace Safety Guardrails, Memory Substrate & Behavioral Skills
+# ToDo / Roadmap: EduCRM
 
-## Phase 1: Planning & Documentation [COMPLETED]
-- [x] Create Product Requirements Document (`PRD.md`)
-- [x] Create Technical Requirements Document (`TRD.md`)
-- [x] Create System Architecture Document (`Architecture.md`)
-- [x] Create Roadmap / ToDo list (`ToDo.md`)
-- [x] Initialize Project State (`State.md`)
-- [x] Document Context & Runtime Metadata (`context.md`)
+## Prior Phases (Workspace Tooling — `setup-antigravity`) [COMPLETED]
+- [x] Phases 1–16: Lifecycle hooks (`branch-guard`, `shell-sandbox`, `lint-enforcer`, `knowledge-injector`, `goal-pr-creator`, `security-guard`), Graphify AST bridge, Obsidian ADR vault (`ADR-0001`–`0010`), 61 skills, Layer A/B skill-efficiency gates, and 99/99 tests passing.
 
-## Phase 2: Configuration & Directory Setup [COMPLETED]
-- [x] Create `.antigravity/` directory and `.antigravity/scripts/` directory
-- [x] Create `.antigravity/hooks.json` specifying `lint-enforcer`, `branch-guard`, and `shell-sandbox`
-- [x] Establish fallback / compatibility mirror in `.agents/hooks.json`
+---
 
-## Phase 3: Hook Handlers Implementation [COMPLETED]
-- [x] Implement `.antigravity/scripts/branch-guard.js`
-- [x] Implement `.antigravity/scripts/shell-sandbox.js`
-- [x] Implement `.antigravity/scripts/lint-enforcer.js`
+## EduCRM Phase 0: Governance Docs, ADRs & Design Contract [IN PROGRESS]
+- [x] Refresh knowledge graph (`.antigravity/graph.json`), run `audit:skills`, verify `npm test` (99/99).
+- [x] Capture & approve EduCRM implementation plan (`implementation_plan.md`).
+- [x] Update `PRD.md`, `TRD.md`, `Architecture.md`, `ToDo.md`, `State.md`, `context.md` with EduCRM spec.
+- [x] Record `docs/adr/ADR-0011-educrm-architecture.md` and index in `docs/adr/README.md`.
+- [x] Author `DESIGN.md` (WCAG 2.2 AA / IS 17802 tokens, tri-pane layout specs, security posture badges).
+- [ ] Confirm open decisions with user: runtime stack, mock vs. live channel providers, `tenant_id` scope.
 
-## Phase 4: Verification & Automated Testing [COMPLETED]
-- [x] Execute automated mock input tests for all hooks (`tests/test-hooks.js`)
-- [x] 19 / 19 unit tests passing
+## EduCRM Backend Option 1 (`backend_to_do.md`) [IN PROGRESS]
+- [x] Stages 0–2: Scaffold, pure security libs, bootable Fastify server + health checks.
+- [x] Stage 3 (code): Drizzle schema, RLS + anti-tamper trigger, `migrate.ts`, `idempotency.ts`, `plugins/rlsContext.ts` (TDD), `db/seed.ts` (TDD) — **113/113** unit tests pass.
+- [x] Stage 3 (Neon live DB): Migrations applied, double-seed idempotency verified (zero duplicates), `audit_log` append-only trigger verified (`42501`), `/health/live` & `/health/ready` return `200`.
+- [ ] Stage 3 (RLS hardening): Create a `NOBYPASSRLS` runtime role for `DATABASE_URL` (`neondb_owner` bypasses RLS) and rotate the chat-shared DB password.
+- [x] Stage 4 (TDD Auth, WebAuthn, CSRF, RBAC, Audit & UEBA): all routes & services complete incl. `auth/webauthn.ts` (`@simplewebauthn/server` v14.2.1 + migration `0003_lean_mockingbird.sql`) — **147/147** cumulative unit tests pass.
+- [x] Stage 5 (TDD Leads, Dedupe, Allocation, Export Block & Walk-In QR): all services & routes complete — **154/154** unit tests pass.
+- [x] Stage 6 (TDD 7-Channel Mocks, Messaging Guardrails & Media Proxy): all adapters, templates & messaging routes complete — **161** unit tests pass (23 files).
+- [x] Stage 7 (TDD DPDP Rule 8(3), Calendar, Analytics, SSE, Catch-Up Jobs & OpenAPI 3.1): all modules complete — **167** unit tests pass (24 files).
+- [x] Stage 8 (Full `app.ts` wiring + Security & Zero-PII Canary Suite): `api.integration.test.ts` & `piiLeak.test.ts` green — **177/177** tests pass (27 files).
+- [x] Stage 9 (Cloudflare Pages Proxy & Live Frontend Wiring): `_redirects`, `_headers` (CSP w/ `theme-init.js` + Google Fonts), `functions/api/[[path]].ts`, `apiClient.ts` (TDD), Vite proxy, waking banner — **72/72** frontend tests (11 files), `typecheck`, `build`, `lint:ui` pass.
+- [~] Stage 10 (Option 1 Cloud Deploy, Docs & Workspace Sync):
+  - [x] `docs/deploy-option1.md` (incl. `NOBYPASSRLS` `educrm_app` SQL & post-deploy checklist).
+  - [x] `docs/adr/0012-backend-stack-and-option1-deployment.md` indexed in `docs/adr/README.md` + tracking docs synced.
+  - [x] Workspace gates green (`npm test` 99/99, `npm run audit:skills` 0 errors/warnings, backend 177/177, frontend 33/33, `graphify` refreshed).
+  - [ ] Manual cloud steps: apply migration `0003_lean_mockingbird.sql` + `educrm_app` role + password rotation in Neon, Render Blueprint deploy (`render.yaml`), Cloudflare Pages deploy.
+  - [x] Backend WebAuthn passkey enrollment & login implemented (`backend/src/modules/auth/webauthn.ts`, 4 routes, `7/7` tests). Optional follow-up: wire `@simplewebauthn/browser` in `frontend/`.
 
-## Phase 5: Memory Substrate: Graphify + Obsidian [COMPLETED]
-- [x] Initialize `docs/adr/` directory with Obsidian vault configuration (`.obsidian/app.json`)
-- [x] Create ADR Index (`docs/adr/README.md`) and standard template
-- [x] Record `ADR-0001: Establish Memory Substrate with Graphify + Obsidian`
-- [x] Record `ADR-0002: Antigravity Lifecycle Safety & Quality Guardrails`
-- [x] Record `ADR-0003: Architecture Decision Records Standards & Invariants`
-- [x] Implement `scripts/graphify-cli.js` bridge and register `package.json` bin
-- [x] Execute `npx graphify --output .antigravity/graph.json --obsidian docs/architecture`
-- [x] Verify `.antigravity/graph.json` contains AST nodes and edges
-- [x] Verify `docs/architecture/` contains Obsidian markdown notes and `graph.canvas`
+## EduCRM Phase 1: Core Security & Containment Cluster [PENDING]
+- [ ] Hardware-bound WebAuthn passkey + multi-IP egress gate + 4h Emergency Failover Pass.
+- [ ] Shared-workstation session isolation + atomic "Offboard & Reassign" kill-switch.
+- [ ] Server-side contact masking + opaque lead tokens + "Blind Add Alternate Contact" + export/copy/print blocks.
+- [ ] Append-only 1-year view & action audit trail + dynamic session watermark.
+- [ ] Role-based scoping (Counsellor, Team Lead, Manager/Admin, DPO).
 
-## Phase 6: Antigravity Knowledge Injection & Anti-Hallucination Planning [COMPLETED]
-- [x] Create `.antigravity/settings.json` mounting `docs/` and `.antigravity/graph.json`
-- [x] Create `.agents/settings.json` mirror for standard discovery
-- [x] Implement `.agents/rules/knowledge-substrate.md` and root `GEMINI.md`
-- [x] Implement `.antigravity/scripts/knowledge-injector.js` PreInvocation hook
-- [x] Register `knowledge-injector` in `.antigravity/hooks.json` and `.agents/hooks.json`
-- [x] Mount Knowledge Item in `<appDataDir>\knowledge\start-codebase-topology\metadata.json`
-- [x] Record `ADR-0004: Antigravity Knowledge Injection & Anti-Hallucination Policy`
+## EduCRM Frontend 5-Part Build Plan [COMPLETED]
+- [x] Create `frontend/` directory skeleton and `frontend/README.md` folder map.
+- [x] **Part 1**: Foundation, W3C DTCG tokens, branded zero-exfiltration types, mock 7-channel adapters, UI primitives & role-adaptive app shell + `⌘ K`.
+- [x] **Part 2**: Tri-pane counsellor workspace (Focus Queue, Unified 7-Channel Timeline, Contextual Composer w/ WA 24h CSW & SMS GSM-7, Collapsible Inspector).
+- [x] **Part 3**: Persistent floating WebRTC softphone, 2-click post-call Disposition Drawer & mobile-first Walk-In Desk QR (`/walk-in`).
+- [x] **Part 4**: Dual-view Pipeline (Table default + Kanban toggle), Calendar/buddy-coverage, TL/Manager Analytics & Security/DPDP/Audit console.
+- [x] **Part 5**: Polish, unit tests (`9/9`), `ui-lint-hook.js` (`0` findings), workspace gates (`99/99` tests, `0` skill audit errors), and live `/browser` QA (`1440×900`, `1280×720`, `390×844`) with all spotted bugs fixed.
+- [x] **Part 6 (Liquid Glassmorphism Physics Overhaul)**: Implemented Snell/Fresnel/Cauchy optics (`liquidOptics.ts`), analytical harmonic springs (`springPhysics.ts`), shared SVG displacement caustic backdrop (`LiquidBackdrop.tsx`), pointer-specular hook (`useLiquidSurface.ts`), unified 4-tier optical CSS layer (`glass.css`), and harmonized all screens, modals, controls, and Light/Dark modes.
 
-## Phase 7: Comprehensive Behavioral Skills Suite [COMPLETED]
-- [x] Install `.agents/skills/to-prd/SKILL.md` (Requirements -> `prd.json`)
-- [x] Install `.agents/skills/design-an-interface/SKILL.md` (Contract-first interfaces)
-- [x] Install `.agents/skills/tdd/SKILL.md` (Red-Green-Refactor enforcement)
-- [x] Install `.agents/skills/git-guardrails/SKILL.md` (Conventional Commits & Ephemeral Branches)
-- [x] Install `.agents/skills/think-first/SKILL.md` (Rule 1: Think Before Coding)
-- [x] Install `.agents/skills/simplify/SKILL.md` (Rule 2: Simplicity First & De-bloating)
-- [x] Install `.agents/skills/surgical-edits/SKILL.md` (Rule 3: Surgical Changes & Zero Collateral Damage)
-- [x] Install `.agents/skills/goal-driven-dev/SKILL.md` (Rule 4 — later intentionally removed in Phase 11)
-- [x] Record `ADR-0005: Comprehensive Behavioral Skills Suite` in `docs/adr/`
+## EduCRM Phase 3: Lead Capture, Household Modeling & Pipeline [PENDING]
+- [ ] Multi-source webhook capture, deterministic deduplication, multi-touch attribution.
+- [ ] Hashed suppression blocklist (blocks "zombie lead" re-imports).
+- [ ] Household & multi-programme deal modeling + allocation rules + SLA auto-reassignment + 48h Stuck-Lead Radar.
+- [ ] Education-native pipeline (Table default + Kanban toggle) + temporary leave buddy-coverage.
 
-## Phase 8: CodeRabbit Integration & Automated Review Gates [COMPLETED]
-- [x] Initialize Git repository baseline on `main` branch with `.gitignore`
-- [x] Author `.coderabbit.yaml` auditing for cyclomatic complexity (> 10), security, and logic bugs
-- [x] Create `.github/workflows/coderabbit.yml` GitHub Actions automated audit workflow
-- [x] Implement `.antigravity/scripts/open-pr-on-goal.js` auto-PR creator on `Stop` event
-- [x] Implement `.antigravity/scripts/parse-coderabbit-review.js` review-to-`prd.json` parser
-- [x] Install `.agents/skills/coderabbit-remediate/SKILL.md` autonomous remediation runbook
-- [x] Register `goal-pr-creator` in `hooks.json` and configure `reviewGate` in `settings.json`
-- [x] Record `ADR-0006: CodeRabbit Review Gates, Automated PR Dispatch & Autonomous Remediation Pass`
-- [x] Expand automated test suite to 28 / 28 passing tests
-- [x] Refresh codebase topology via Graphify (144 AST nodes, 165 edges, 13 communities)
-- [x] Update all governance documents (`PRD.md`, `TRD.md`, `Architecture.md`, `State.md`, `context.md`, `walkthrough.md`)
+## EduCRM Phase 4: DPDP Compliance Ledger, Lite UEBA & Dashboards [PENDING]
+- [ ] Multilingual Rule 3 notices, granular purpose consents, cross-channel opt-out sync, employee recording notice.
+- [ ] 3-state Rule 8(3) lifecycle (`Active → Tombstoned/Quarantined → Purged` on Day 366).
+- [ ] Lite UEBA view-velocity scraping alerts + 1-click session freeze.
+- [ ] Exception-first Team Lead & Manager dashboards (Live Floor Pulse, CPA funnels, Security Radar).
 
-## Phase 9: Security, Logic & Complexity Remediation [COMPLETED]
-- [x] Harden `branch-guard.js` against global git flags (`-C`, `--no-pager`), force refspecs (`+main`), and quoted command splitting, and reduce cyclomatic complexity <= 10
-- [x] Harden `shell-sandbox.js` against ReDoS backtracking, attached/split deletion flags (`rmdir /s/q`, `rm -f -r /`), PowerShell `irm | iex`, and arbitrary `\temp\` path spoofing
-- [x] Eliminate shell command injection in `lint-enforcer.js` (`execFileSync`), prune deleted tracked files, and add `write_file`/`edit_file` support in `hooks.json`
-- [x] Fix `open-pr-on-goal.js` stdout JSON corruption (`console.error` on stderr), replace `execSync` interpolation with `execFileSync`, and enforce full protected-branch checks
-- [x] Fix `parse-coderabbit-review.js` shell injection (`execFileSync`), `REMEDIATION-XXX` ID collisions, `reviews` array parsing, and `[WARNING]`/`[SUGGESTION]` severity preservation
-- [x] Fix `scripts/graphify-cli.js` `--out <cwd>` extraction target and flag validation
-- [x] Expand test suite (`tests/test-hooks.js`) to 43 / 43 passing and refresh `.antigravity/graph.json` & `docs/architecture/`
-
-## Phase 10: Sensitive & Unwanted File Exclusion Guardrails [COMPLETED]
-- [x] Expand `.gitignore` to exclude `.env`/secrets, keys, local caches, scratch tests (`tests/temp/`, `tests/test-prd.json`, `*.local.test.*`), `prd.json`, temp artifacts, and Obsidian workspace state
-- [x] Update `branch-guard.js` and `open-pr-on-goal.js` to block staging (`git add`/`git add -f`), committing, and pushing sensitive or ignored files (with `git rm --cached` guidance)
-- [x] Update `.agents/skills/git-guardrails/SKILL.md` with sensitive-file and no-force-staging rules
-- [x] Expand automated test suite to 52 / 52 passing (including Linux/POSIX vs Windows path isolation) and refresh Graphify topology (174 nodes, 237 edges, 13 communities)
-
-## Phase 11: Skills Audit, Refactor & Plugin Cleanup [COMPLETED]
-- [x] Remove redundant Claude Code plugin directories (`serena/`, `pr-review-toolkit/`) and `feature-dev/` plugin boilerplate (`.plugin/`, `agents/`, `commands/`, `LICENSE`, `README.md`)
-- [x] Keep `goal-driven-dev` removed and sync `ADR-0005`, `.agents/skills.json`, and `tests/test-hooks.js`
-- [x] Refactor added skills (`architecture`, `system-design`, `code-review`, `debug`, `deploy-checklist`, `documentation`, `testing-strategy`, `feature-dev`) to Antigravity-native `SKILL.md` format without dead `CONNECTORS.md`/`~~`/`$ARGUMENTS`/`CLAUDE.md` placeholders
-- [x] Distill `pr-review-toolkit` lenses (confidence >= 80, silent failures, comment accuracy, test-gap 1-10, type-design 1-10) into `code-review/SKILL.md`
-- [x] Add automated skills structure, hygiene, registry sync, and consolidated-content tests in `tests/test-hooks.js` (59 / 59 passing)
-
-## Phase 12: UI/UX Engineering Toolkit Integration [COMPLETED]
-- [x] Add root `AGENTS.md` (17 UI/UX standards), `.agents/rules/ui-craft-standards.md` (`glob`), and `.agents/rules/design-decisions-protocol.md` (`model_decision`)
-- [x] Add 6 on-demand reference checklists in `.agents/references/` and 2 custom subagents in `.agents/agents/` (`ui-auditor.md`, `design-token-architect.md`)
-- [x] Add 14 UI/UX `SKILL.md` skills in `.agents/skills/` (31 total) and sync `.agents/skills.json`
-- [x] Port `ui-lint-hook.sh` to cross-platform Node.js `scripts/ui-lint-hook.js` and add disabled-by-default `mcp_config.json.example`
-- [x] Record `ADR-0007` in `docs/adr/`, expand `tests/test-hooks.js` (71 / 71 passing), and refresh Graphify topology (184 nodes, 250 edges, 14 communities)
-
-## Phase 13: Parallel Development Orchestrator Skill [COMPLETED]
-- [x] Add `.agents/skills/parallel-dev-orchestrator/SKILL.md` (with `CLAUDE.md` replaced by `GEMINI.md` and paste-corrupted shell pipes repaired)
-- [x] Register `parallel-dev-orchestrator` in `.agents/skills.json` (32 total skills)
-- [x] Update `tests/test-hooks.js` skill inventory and hygiene assertions (18 core/eng + 14 UI/UX)
-
-## Phase 14: System Design Architect 24-File Skill Bundle [COMPLETED]
-- [x] Install full 24-file bundle at `.agents/skills/system-design-architect/` (`SKILL.md`, `scripts/validate_architecture.py`, 11 `references/`, 8 `templates/`, 3 `examples/`)
-- [x] Add `.agents/agents/principal-architect.md` (omitting hardcoded `tools:` allowlist per ADR-0007) and `.agents/rules/architecture-governance.md` (`trigger: model_decision`)
-- [x] Fix `templates/database-design.md` Mermaid `erDiagram` line-break artifact and normalize `SKILL.md` frontmatter `description` to single-line YAML
-- [x] Register `system-design-architect` in `.agents/skills.json` (33 total skills) and record `ADR-0008` in `docs/adr/`
-- [x] Update `tests/test-hooks.js` (allow structured bundle for `system-design-architect`, run Python validator assertions) and governance docs
-
-## Phase 15: Ecosystem Refactoring, Consolidation of `many/` & Context Optimization [COMPLETED]
-- [x] Audit all 33 existing skills, 45 `.agents/skills/many/` files, ADRs (0001–0008), rules, references, hooks, and scripts
-- [x] Deduplicate always-on context: consolidate `GEMINI.md`, shift `knowledge-substrate.md` to `model_decision`, debounce `knowledge-injector.js` (`invocationNum === 0` + `systemMessage`)
-- [x] Harden `branch-guard.js` (quote-aware `tokenizeArgs`), `lint-enforcer.js` (quote-aware `git commit` check), and `open-pr-on-goal.js` (`@coderabbitai review`, unchecked checklist, dynamic `main`/`master` base branch)
-- [x] Promote 11 shared references into `.agents/references/` (17 total, deduplicating WCAG Sec 3) and 16 unique skills + 2 nested refs from `many/` (49 total active skills)
-- [x] Split `parallel-dev-orchestrator/SKILL.md` (769 lines / 61.4 KB) into `SKILL.md` + 2 `references/` files and resolve all branch/force-push/RFC-9457/concurrency conflicts
-- [x] Merge unique content from 6 direct overlaps + 5 partial overlaps into existing skills, fix `system-design-architect` refs/paths/`python`/Wave-0 branch rule, tighten all skill descriptions (`<= 280` chars), remove `.agents/skills/many/` (45/45 files preserved)
-- [x] Record `ADR-0009`, fix `ADR-0001` broken wikilink, fix `package.json`/`settings.json` project name and stale doc paths, update `tests/test-hooks.js`, verify 100% passing, and refresh Graphify topology
-
-## Phase 16: Skill-Routing Refinement & Two-Layer Evaluation Gates [COMPLETED]
-- [x] Tighten high-value trigger terms within `<= 280` chars: `tdd` (unit/regression tests), `security-review` (authentication, authorization, JWT/sessions + negative boundary), `migration-and-deprecation` (column renames/rollouts + negative boundary)
-- [x] Convert all 10 unconditional `codebase-analysis` prerequisites to explicitly conditional (`only when ... unknown`)
-- [x] Restrict `structured-output-schemas.md` JSON envelope to orchestrated multi-wave handoffs (updating 10 skill `Reporting Format` lines to default to concise Markdown)
-- [x] Fix 6 ambiguous bare `references/architecture-and-flow-discovery.md` paths -> `../codebase-analysis/references/architecture-and-flow-discovery.md` and remove 2 stale `development/*` placeholders
-- [x] Add Layer A static audit (`scripts/audit-skills.js`, `npm run audit:skills`, wired into `npm test`) validating frontmatter, desc length, broken/ambiguous refs, duplicate names, routing tokens, negative-boundary ratchet (`<= 13`), conditional prerequisites, and stale paths
-- [x] Add Layer B blind behavioral benchmark (`tests/skill-benchmark.json`, 20 tasks, `defaultRepeats: 3`, 3-tier `necessary`/`optional`/`unnecessary` rubric) + `scripts/score-skill-benchmark.js` (`npm run eval:skills`) + `tests/skill-benchmark-baseline.json` (`N=4` pilot)
-- [x] Inspect global `diagnose` dependencies across sibling Desktop projects (`Customer Knowledge Graph for B2B Sales`, `my first real project`, `Pragathi Fertiliser`, `start` — zero direct refs to global `diagnose`, **but none have a local `debug` skill**, so global `diagnose` retained pending replacement/archival confirmation)
-- [x] Verify `npm test` **93 / 93 passed**, `npm run eval:skills` pilot scorecard, refresh Graphify (`233` nodes, `342` edges, `15` communities), and sync governance docs
+## EduCRM Phase 5: Horizon 2 / Optional Modules [FUTURE]
+- [ ] Selective (`>90s`) Indic/Hinglish STT transcription, auto-notes & CCPA mis-selling phrase shield.
+- [ ] Under-18 Rule 10 verifiable parental consent (DigiLocker token).
+- [ ] Fact-grounded after-hours AI pre-qualification & ERP/SIS connectors.
+- [ ] Live call monitoring (listen/whisper/barge) & QA scorecards.

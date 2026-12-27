@@ -1,20 +1,17 @@
 ---
-source_file: ""
+source_file: ".antigravity/scripts/open-pr-on-goal.js"
 type: "code"
-community: "Community 4"
+community: "Community 1"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
-# Path
+# path
 
 ## Connections
-- [[cmd_adrs()]] - `calls` [EXTRACTED]
-- [[cmd_parity()]] - `calls` [EXTRACTED]
-- [[cmd_skill_bundle()]] - `calls` [EXTRACTED]
-- [[cmd_work_packages()]] - `calls` [EXTRACTED]
-- [[load_work_packages()]] - `references` [EXTRACTED]
+- [[open-pr-on-goal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_1

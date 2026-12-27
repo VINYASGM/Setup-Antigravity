@@ -1,17 +1,17 @@
 ---
-source_file: "tests/test-hooks.js"
+source_file: "scripts/ui-lint-hook.js"
 type: "code"
-community: "Community 3"
-location: "L8"
+community: "Community 53"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_53
 ---
 
 # fs
 
 ## Connections
-- [[test-hooks.js]] - `contains` [EXTRACTED]
+- [[ui-lint-hook.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_53

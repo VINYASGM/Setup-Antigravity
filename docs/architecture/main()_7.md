@@ -1,20 +1,18 @@
 ---
-source_file: ".antigravity/scripts/lint-enforcer.js"
+source_file: ".antigravity/scripts/shell-sandbox.js"
 type: "code"
-community: "Community 6"
-location: "L206"
+community: "Community 46"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_46
 ---
 
 # main()
 
 ## Connections
-- [[handlePostTool()]] - `calls` [EXTRACTED]
-- [[handlePreTool()]] - `calls` [EXTRACTED]
-- [[handleStop()]] - `calls` [EXTRACTED]
-- [[lint-enforcer.js]] - `contains` [EXTRACTED]
+- [[evaluateCommand()]] - `calls` [EXTRACTED]
+- [[shell-sandbox.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_46

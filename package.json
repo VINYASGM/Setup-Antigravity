@@ -18,5 +18,8 @@
     "guardrails"
   ],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "@simplewebauthn/server": "^14.2.1"
+  }
 }

@@ -1,19 +1,20 @@
 ---
-source_file: "scripts/ui-lint-hook.js"
+source_file: ".antigravity/scripts/lint-enforcer.js"
 type: "code"
-community: "Community 11"
-location: "L74"
+community: "Community 1"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_1
 ---
 
 # main()
 
 ## Connections
-- [[readHookTargetPath()]] - `calls` [EXTRACTED]
-- [[scanFile()]] - `calls` [EXTRACTED]
-- [[ui-lint-hook.js]] - `contains` [EXTRACTED]
+- [[handlePostTool()]] - `calls` [EXTRACTED]
+- [[handlePreTool()]] - `calls` [EXTRACTED]
+- [[handleStop()]] - `calls` [EXTRACTED]
+- [[lint-enforcer.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_1

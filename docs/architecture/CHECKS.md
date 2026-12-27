@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ui-lint-hook.js"
 type: "code"
-community: "Community 11"
+community: "Community 53"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_53
 ---
 
 # CHECKS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ui-lint-hook.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_53

@@ -1,0 +1,18 @@
+---
+source_file: "backend/src/adapters/mock/smsMock.ts"
+type: "code"
+community: "Community 2"
+location: "L4"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_2
+---
+
+# smsMockAdapter
+
+## Connections
+- [[registry.ts]] - `imports` [EXTRACTED]
+- [[smsMock.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_2

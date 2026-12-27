@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/open-pr-on-goal.js"
 type: "code"
-community: "Community 9"
+community: "Community 1"
 location: "L74"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_9
+  - community/Community_1
 ---
 
 # checkGhCli()
@@ -15,4 +15,4 @@ tags:
 - [[dispatchPr()]] - `calls` [EXTRACTED]
 - [[open-pr-on-goal.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_9
+#graphify/code #graphify/INFERRED #community/Community_1

@@ -1,100 +1,46 @@
 # Product Requirements Document (PRD)
 
-## Project: Antigravity Workspace Safety Guardrails, Memory Substrate, Behavioral Skills & CodeRabbit Review Gates
+## Project: EduCRM — Zero-Exfiltration, DPDP-Ready Omnichannel Admissions CRM
 
-### 1. Overview & Objective
-This project establishes automated lifecycle guardrails, persistent memory substrate, anti-hallucination knowledge injection, a unified **49-skill Antigravity-native skills suite** (with 17 shared 1-hop references), and automated CodeRabbit PR review gates for the agentic development environment within the workspace. By leveraging Antigravity lifecycle hooks (`hooks.json`), Graphify AST extraction, Obsidian Architecture Decision Records (ADRs), Antigravity 2.0 Project Settings, workspace skills (`.agents/skills/`), and CodeRabbit PR review automation, the system automatically enforces:
-1. **Automated Linting & Code Hygiene**: Guarantees that syntax errors and unformatted/invalid code are detected and resolved before completion or commits.
-2. **Branch Protection (Branch Locking)**: Prevents accidental direct commits, merges, checkouts, or destructive pushes to sensitive branches (e.g., `main`, `master`, `release/*`, `production`).
-3. **Shell Action Sandboxing**: Intercepts shell execution requests to protect the developer machine from destructive system commands, disk modifications, and out-of-boundary directory mutations.
-4. **Memory Substrate (Graphify + Obsidian ADRs)**: Prevents agents from ingesting tens of thousands of tokens of raw code by routing codebase context through structured graph topology files (`.antigravity/graph.json`) and linked architectural decision notes (`docs/adr/`, `docs/architecture/`).
-5. **Antigravity Knowledge Injection & Anti-Hallucination Planning**: Mounts `docs/` and `.antigravity/graph.json` as persistent knowledge sources in Antigravity 2.0 Project Settings and lifecycle hooks so that feature planning queries the ground-truth topological graph instead of hallucinating dependency chains.
-6. **Unified Antigravity Skills Suite (49 Skills + 17 Shared References)**:
-   - **Workflow, Orchestration & Delivery (6)**: `software-engineering-orchestrator`, `to-prd`, `design-an-interface`, `tdd`, `git-guardrails`, `feature-dev`.
-   - **Cognitive Discipline (3)**: `think-first`, `simplify`, `surgical-edits` (`goal-driven-dev` intentionally removed).
-   - **Review Gates & Remediation (3)**: `code-review`, `coderabbit-remediate`, `security-review`.
-   - **Engineering, Architecture & Debugging (15)**: `architecture`, `system-design`, `system-design-architect` (24-file bundle), `codebase-analysis` (+ `references/architecture-and-flow-discovery.md`), `backend-and-api-development`, `database-development`, `error-handling-and-concurrency`, `debug`, `build-and-dependency-debugging`, `boundary-debugging`, `performance-debugging` (+ `references/scalability-and-optimization.md`), `testing-strategy`, `regression-and-failure-triage`, `coverage-and-validation`, `parallel-dev-orchestrator` (split into `SKILL.md` + 2 `references/`).
-   - **Operations, Docs & Maintenance (8)**: `tech-debt`, `documentation`, `changelog-and-doc-sync`, `deploy-checklist`, `reference-verified-cleanup`, `configuration-and-environment`, `dependency-audit-and-updates`, `migration-and-deprecation`.
-   - **UI/UX Engineering Toolkit (14)**: `ui-research`, `information-architecture`, `ui-design`, `design-system`, `responsive-design`, `accessibility-audit`, `frontend-ui`, `ui-performance`, `interaction-design`, `ui-review`, `ui-refactor`, `ui-polish`, `ui-new-product`, `ui-release-gate`.
-7. **Automated Review Gates & CodeRabbit Remediation**:
-   - Automatically opens a Pull Request once the `/goal` task queue is exhausted on a feature branch (`open-pr-on-goal.js`).
-   - CodeRabbit automatically audits the PR for cyclomatic complexity (> 10), security vulnerabilities, and logic bugs, posting structured comments (`.coderabbit.yaml`).
-   - Ingests CodeRabbit review links, parses comments into atomic tasks in `prd.json`, and drives an autonomous remediation pass using TDD and surgical edits (`coderabbit-remediate`).
+### 1. Strategic Wedge & Vision
+EduCRM targets Indian higher education, online-degree agencies, EdTech inside-sales floors, study-abroad consultancies, and regional coaching centres with **Direction A: Zero-Exfiltration Fortress CRM**, anchored on three mutually reinforcing pillars:
+1. **Containment Without Friction** — raw student PII stays strictly server-side; counsellors authenticate rapidly on registered office devices within verified office networks, view masked identifiers (`+91 ••••••4821`), and execute every channel action in one click while every view and action writes to an immutable 1-year audit trail.
+2. **One Unified 7-Channel Gateway & Household Timeline** — merges Voice (WebRTC-to-PSTN), Official WhatsApp Cloud API, DLT SMS, Email, Web Chat, Browser Video, and QR Walk-Ins into one chronological student/household context governed natively by Indian DPDP, TRAI, Meta, and CCPA rules.
+3. **Pass-Through Unit-Economics Transparency** — separates lean software licensing from zero-markup direct telecom/Meta connectivity, paired with UX-embedded cost controls (WebRTC masked voice, WhatsApp reply coalescing, selective `>90s` Indic AI).
 
 ---
 
-### 2. User Personas & Problem Statement
-* **Developer / Workspace Owner**: Needs assurance that autonomous agent actions will not overwrite production branches, wipe system drives, execute unvetted destructive shell scripts, or leave syntax-broken code behind. Needs PRs automatically opened and reviewed by CodeRabbit, and needs review findings autonomously remediated without manual back-and-forth.
-* **Agent / Pair Programmer**: Needs fast, deterministic, non-cryptic feedback when an action violates repository policy so it can self-correct immediately. Needs ground-truth AST dependency information when planning features, and explicit runbooks to parse review comments into executable `prd.json` tasks.
+### 2. Core Personas
+- **Riya Sharma — Admissions Counsellor**: Primary daily user; 80–100 calls/day + ~40 WhatsApp threads; needs fast single-pane workflow, zero personal-phone shadow IT, and 2-click dispositions.
+- **Vikram Nair — Team Lead / Floor Supervisor**: Manages 12 counsellors; needs live SLA pulse, stuck-lead radar, listen/whisper/barge QA, and leave buddy-coverage.
+- **Meera Deshmukh — Head of Admissions / Ops Manager**: Owns seat-fill targets and ad spend; needs source-to-enrolment CPA dashboards, poaching prevention, and DPDP/TRAI readiness.
+- **Arjun Verma — IT / Security Admin & DPO**: Manages device/IP enrollment, ISP failover, DSR rights requests (90-day statutory SLA), and 6h CERT-In / 72h DPB breach packs.
+- **Aarav / Rajesh / Ananya — Prospective Students & Parents (Data Principals)**: Require transparent fees, verified UGC-DEB/NAAC legitimacy, zero spam resale, and instant cross-channel opt-out.
 
 ---
 
-### 3. Functional Requirements
-
-#### FR-1: Linting Enforcement
-* **FR-1.1**: Upon tool executions modifying code (`write_to_file`, `replace_file_content`, `multi_replace_file_content`), track affected files and verify syntax/validity.
-* **FR-1.2**: Intercept `git commit` commands in `PreToolUse`. If tracked files have syntax/lint failures, deny execution with actionable error diagnostics.
-* **FR-1.3**: Intercept agent loop termination (`Stop`). If syntax or lint violations remain unaddressed, instruct the agent loop to continue and fix the issues.
-
-#### FR-2: Sensitive Branch Locking & Sensitive-File Exclusion
-* **FR-2.1**: Intercept `run_command` invocations containing Git operations.
-* **FR-2.2**: Inspect target branch names against protected patterns: `main`, `master`, `prod*`, `production*`, `release*`.
-* **FR-2.3**: Deny direct destructive operations (push to protected branches, direct commit on protected branch, deletion or hard reset).
-* **FR-2.4**: Return explicit feedback detailing why the action was blocked and guiding the agent to use a feature branch instead.
-* **FR-2.5**: Exclude `.env`/secrets, local caches, scratch tests (`tests/temp/`, `tests/test-prd.json`, `*.local.test.*`), generated task artifacts (`prd.json`), and Obsidian workspace state via `.gitignore`, and block staging (`git add`), committing (`git commit`), or pushing (`git push` / `open-pr-on-goal.js`) sensitive or unwanted files with `git rm --cached` remediation guidance.
-
-#### FR-3: Shell Action Sandboxing
-* **FR-3.1**: Intercept all `run_command` calls before execution (`PreToolUse`).
-* **FR-3.2**: Enforce a strict blacklist of destructive commands (`format`, `rmdir /s /q`, system deletes, privilege escalation).
-* **FR-3.3**: Validate working directories (`Cwd`) against workspace containment.
-* **FR-3.4**: Require interactive confirmation (`decision: "ask"`) for system-wide package modifications.
-
-#### FR-4: Memory Substrate & Context Token Optimization
-* **FR-4.1**: Initialize `docs/adr/` configured as an Obsidian vault to record Architecture Decision Records (ADRs).
-* **FR-4.2**: Extract AST relationships using Graphify, serializing the machine-readable graph to `.antigravity/graph.json`.
-* **FR-4.3**: Export an interactive Obsidian architecture vault with `.canvas` visual maps in `docs/architecture/`.
-* **FR-4.4**: Provide seamless CLI execution through `npx graphify --output .antigravity/graph.json --obsidian docs/architecture`.
-
-#### FR-5: Antigravity Knowledge Injection & Anti-Hallucination Planning
-* **FR-5.1**: Mount `docs/` and `.antigravity/graph.json` as persistent knowledge sources in Antigravity 2.0 Project Settings (`.antigravity/settings.json` and `.agents/settings.json`).
-* **FR-5.2**: Enforce `planningPolicy.requireGraphTopologyQuery = true` and `disallowHallucinatedDependencies = true`.
-* **FR-5.3**: Implement a `PreInvocation` hook (`knowledge-injector.js`) injecting persistent knowledge awareness into agent execution.
-* **FR-5.4**: Establish always-on workspace rules (`.agents/rules/knowledge-substrate.md` and `GEMINI.md`) directing feature planning to ground-truth graph nodes.
-* **FR-5.5**: Mount Knowledge Item (KI) in `<appDataDir>\knowledge\start-codebase-topology` for cross-session IDE recognition.
-
-#### FR-6: Unified Skills Suite (33 Antigravity-Native Skills)
-* **FR-6.1**: Maintain Workflow & Delivery skills: `to-prd`, `design-an-interface`, `tdd`, `git-guardrails`, `feature-dev`.
-* **FR-6.2**: Maintain Cognitive Discipline skills: `think-first`, `simplify`, `surgical-edits` (`goal-driven-dev` intentionally removed).
-* **FR-6.3**: Maintain Engineering, Review & Operations skills: `code-review`, `coderabbit-remediate`, `architecture`, `system-design`, `system-design-architect`, `debug`, `testing-strategy`, `tech-debt`, `documentation`, `deploy-checklist`, `parallel-dev-orchestrator`.
-* **FR-6.4**: Maintain UI/UX Engineering Toolkit (14 skills) and enforce skill hygiene: all 32 single-file skill folders contain only `SKILL.md` (and structured bundle `system-design-architect` stays strictly one level deep under `SKILL.md`) with valid frontmatter and zero Claude-plugin boilerplate or dead placeholders.
-
-#### FR-7: CodeRabbit Automated Review Gates & Autonomous Remediation Loop
-* **FR-7.1**: Automatically push feature branches and dispatch Pull Requests upon `/goal` queue exhaustion via `open-pr-on-goal.js`.
-* **FR-7.2**: Configure `.coderabbit.yaml` to audit for cyclomatic complexity (> 10), security vulnerabilities, and logic bugs with structured comments (`[CRITICAL]`, `[WARNING]`, `[SUGGESTION]`).
-* **FR-7.3**: Ingest CodeRabbit review links via `parse-coderabbit-review.js`, translating review findings into atomic `REMEDIATION-XXX` tasks in `prd.json`.
-* **FR-7.4**: Execute autonomous remediation passes using `coderabbit-remediate` skill via TDD and surgical edits, committing and pushing fixes back to the PR.
+### 3. Mandatory (Must-Have) Requirements
+1. **Office-Network & Registered-Device Access Gate**: Dual verification requiring approved office network egress (multi-IP allowlist / router tunnel) AND cryptographically enrolled office device (non-synced hardware-bound WebAuthn passkey). Includes 4-hour dual-approved Emergency Failover Pass and shared-workstation session isolation.
+2. **Server-Enforced Contact Masking & Tokenized Actions**: Phones, alternate numbers, emails, and govt IDs (Aadhaar/PAN/APAAR) masked server-side prior to browser delivery. Actions execute via opaque lead tokens; includes "Blind Add Alternate Contact" and last-4 verification hints.
+3. **Bulk Export, Print & Copy-Exfiltration Block**: Zero CSV/Excel export for counsellors/TLs; pagination/query caps; disabled bulk copy/print on PII tables; role-gated, dual-approved, watermarked exports for Admins/DPOs only.
+4. **Immutable View-Level & Action Audit Log (1-Year Floor)**: Append-only, tamper-evident log capturing every view, timeline open, audio play, doc preview, search, edit, stage transition, login, and denied access for ≥1 year (India-resident).
+5. **Unified 7-Channel Gateway & Single Student Timeline**: Inbound/outbound Voice, WhatsApp Cloud API, DLT SMS, Email, Web Chat, Browser Video, and Walk-In QR unified into one chronological timeline.
+6. **Multi-Source Lead Capture & Deduplication Engine**: Automated capture from websites, Meta/Google Lead Ads, aggregators (Shiksha, Collegedunia, CollegeDekho), missed calls, inbound WA, web chat, and walk-in QR—with deterministic deduplication and hashed suppression blocklist.
+7. **Deterministic Lead Allocation & SLA Rebalancing**: Rules by programme, language, campus/state, source, shift/leave roster, capacity-capped weighted round-robin, and SLA auto-reassignment.
+8. **Counselling Pipeline & Next-Action Enforcement**: Education-native stages (`New → Contacted → Counselling Done → Shortlisted/Demo → Application Started → Docs Verified → Fee/Portal Applied → Enrolled / Lost-Reason`) with mandatory ≤2-click disposition and next follow-up date.
+9. **Role-Based Views & Least-Privilege Scoping**: Counsellor (assigned leads only), Team Lead (pod leads, SLA, QA), Manager/Admin (org ROI, security/audit console, device registry).
+10. **Foundational DPDP Notice, Consent & Erasure Ledger**: Versioned multilingual Rule 3 notices, granular purpose consents (Enquiry / Promo / Recording), under-18 minor flag, 1-click cross-channel opt-out sync, and 3-state Rule 8(3) lifecycle (`Active → Tombstoned/Quarantined → Purged` on Day 366).
 
 ---
 
-### 4. Non-Functional Requirements
-* **Performance**: Hook handlers must execute within < 200ms. Skills must use progressive disclosure to avoid token bloat.
-* **Zero External Dependencies**: Core hook handlers and skills run natively without requiring third-party `node_modules`.
-* **Cross-Platform Compatibility**: Tuned for Windows (`cmd /c`) and PowerShell while maintaining cross-platform standard schemas.
-* **Robust Fail-Safe**: Fail safely with explanatory diagnostics rather than silently permitting dangerous actions.
+### 4. High-Value (Should-Have) & Optional (Could-Have) Requirements
+- **Should-Have**: Cohesive physics-based Liquid Glassmorphism UI across all routes (Light/Dark parity with reduced-motion & reduced-transparency accessibility); Dynamic session watermarking & sandboxed doc viewer; WhatsApp 24h CSW countdown, `<2h` priority lane, 1-click template recovery & 15–30s reply coalescer; Lite UEBA view-velocity scraping alerts; TRAI DLT / 140-series / calling-hour / CNAP guardrails + 75-day template decay warnings; Household & multi-programme deal modeling; Walk-in desk QR check-in (with write-only offline fair mode); Live call listen/whisper/barge & QA scorecards; Approved Knowledge & UGC-DEB Brochure Vault; 48h Stuck-Lead Radar.
+- **Could-Have (Horizon 2)**: Selective (`>90s`) Indic/Hinglish call transcription, auto-notes & CCPA mis-selling phrase shield; Under-18 verifiable parental consent (Rule 10 / DigiLocker); Multi-campus/franchise tenant isolation; Fact-grounded after-hours AI pre-qualification; ERP/SIS connectors (Camu, Ken42, Tally); 72h DPB / 6h CERT-In breach-pack builder; Rule 4 Consent Manager adapter.
 
 ---
 
-### 5. Success Criteria & Verification
-* [x] Configuration file `.antigravity/hooks.json` conforms to Antigravity hook schema.
-* [x] `docs/adr/` initialized as an Obsidian vault containing ADR-0001 to ADR-0009.
-* [x] Codebase topology extracted into `.antigravity/graph.json` and `docs/architecture/`.
-* [x] Persistent knowledge sources mounted in `.antigravity/settings.json` and `.agents/settings.json`.
-* [x] 49 Antigravity-native skills maintained in `.agents/skills/` (35 core/engineering + 14 UI/UX, with 4 progressive-disclosure bundles) and registered in `.agents/skills.json`.
-* [x] 17 non-overlapping shared reference guides maintained in `.agents/references/`.
-* [x] `knowledge-injector.js` debounced to `invocationNum === 0` using `systemMessage` (zero per-tool-call context overload).
-* [x] `system-design-architect` ecosystem wiring (`.agents/agents/principal-architect.md`, `.agents/rules/architecture-governance.md`, `ADR-0008`) installed and verified with `scripts/validate_architecture.py`.
-* [x] UI/UX Engineering Toolkit (`AGENTS.md`, 2 scoped rules, 2 custom subagents, 6 UI references, `scripts/ui-lint-hook.js`, `mcp_config.json.example`, `ADR-0007`) installed and tested.
-* [x] Ecosystem refactoring, `.agents/skills/many/` consolidation (45/45 files preserved), conflict resolution, and context-budget optimization recorded in `ADR-0009`.
-* [x] CodeRabbit configured via `.coderabbit.yaml` and `.github/workflows/coderabbit.yml`.
-* [x] Automated PR dispatch on `/goal` exhaustion, review parser (`parse-coderabbit-review.js`), and skills hygiene checks verified via automated test suite (`npm test`).
-* [x] Two-layer skill-efficiency verification established: **Layer A** static regression gate (`scripts/audit-skills.js`, wired into `npm test` via `npm run audit:skills`) and **Layer B** blind 20-task behavioral benchmark with 3-tier Skill Activation Necessity (`necessary` / `optional` / `unnecessary`, `defaultRepeats: 3`) in `tests/skill-benchmark.json` + `scripts/score-skill-benchmark.js` (`npm run eval:skills`).
+### 5. Success Criteria & Explicit Workspace Assumptions
+- Zero raw PII emitted in counsellor API responses or client DOM payloads.
+- All view/search/audio/export events write to append-only audit storage with India residency defaults.
+- All 61 workspace skills (`npm run audit:skills`) and 99/99 hook/governance tests (`npm test`) remain green.
+- **Current Repo Substrate**: `setup-antigravity` lifecycle hooks (`.antigravity/hooks.json`), Graphify AST graph (`.antigravity/graph.json`), Obsidian ADRs (`docs/adr/ADR-0001`–`0012`), and 61 skills remain active.

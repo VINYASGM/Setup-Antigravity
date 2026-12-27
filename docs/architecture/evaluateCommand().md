@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/shell-sandbox.js"
 type: "code"
-community: "Community 10"
+community: "Community 46"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_46
 ---
 
 # evaluateCommand()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[isAuthorizedScratchDir()]] - `calls` [EXTRACTED]
 - [[isPathWithinWorkspace()]] - `calls` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
+- [[main()_7]] - `calls` [EXTRACTED]
 - [[shell-sandbox.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -1,18 +1,18 @@
 ---
 source_file: ".antigravity/scripts/parse-coderabbit-review.js"
 type: "code"
-community: "Community 8"
+community: "Community 39"
 location: "L158"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_8
+  - community/Community_39
 ---
 
 # fetchGithubPrComments()
 
 ## Connections
-- [[main()]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[parse-coderabbit-review.js]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_8
+#graphify/code #graphify/INFERRED #community/Community_39

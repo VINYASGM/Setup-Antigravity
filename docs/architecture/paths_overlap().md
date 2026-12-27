@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/skills/system-design-architect/scripts/validate_architecture.py"
 type: "code"
-community: "Community 4"
+community: "Community 34"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_34
 ---
 
 # paths_overlap()
@@ -17,4 +17,4 @@ tags:
 - [[normalize_path()]] - `calls` [EXTRACTED]
 - [[validate_architecture.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_34

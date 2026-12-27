@@ -1,22 +1,18 @@
 ---
-source_file: ".antigravity/scripts/open-pr-on-goal.js"
+source_file: "scripts/audit-skills.js"
 type: "code"
-community: "Community 9"
-location: "L130"
+community: "Community 47"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_47
 ---
 
 # main()
 
 ## Connections
-- [[dispatchPr()]] - `calls` [EXTRACTED]
-- [[findTrackedSensitiveFiles()]] - `calls` [EXTRACTED]
-- [[getGitBranch()]] - `calls` [EXTRACTED]
-- [[hasUnpushedCommits()]] - `calls` [EXTRACTED]
-- [[isProtectedBranch()]] - `calls` [EXTRACTED]
-- [[open-pr-on-goal.js]] - `contains` [EXTRACTED]
+- [[audit-skills.js]] - `contains` [EXTRACTED]
+- [[runStaticAudit()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_47

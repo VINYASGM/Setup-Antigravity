@@ -1,17 +1,20 @@
 ---
-source_file: ".antigravity/scripts/parse-coderabbit-review.js"
+source_file: ""
 type: "code"
-community: "Community 8"
-location: "L15"
+community: "Community 34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_34
 ---
 
-# path
+# Path
 
 ## Connections
-- [[parse-coderabbit-review.js]] - `contains` [EXTRACTED]
+- [[cmd_adrs()]] - `calls` [EXTRACTED]
+- [[cmd_parity()]] - `calls` [EXTRACTED]
+- [[cmd_skill_bundle()]] - `calls` [EXTRACTED]
+- [[cmd_work_packages()]] - `calls` [EXTRACTED]
+- [[load_work_packages()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_34

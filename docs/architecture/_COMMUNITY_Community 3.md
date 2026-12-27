@@ -1,39 +1,62 @@
 ---
 type: community
-cohesion: 0.11
-members: 24
+cohesion: 0.07
+members: 47
 ---
 
 # Community 3
 
-**Cohesion:** 0.11 - loosely connected
-**Members:** 24 nodes
+**Cohesion:** 0.07 - loosely connected
+**Members:** 47 nodes
 
 ## Members
-- [[ADR-0005]] - concept - tests/test-hooks.js
-- [[ADR-0006]] - concept - tests/test-hooks.js
-- [[ADR-0007]] - concept - tests/test-hooks.js
-- [[ADR-0008]] - concept - tests/test-hooks.js
-- [[SCRIPTS_DIR]] - code - tests/test-hooks.js
-- [[STALE_PATTERNS]] - code - scripts/audit-skills.js
-- [[WORKSPACE_DIR]] - code - tests/test-hooks.js
-- [[assert()]] - code - tests/test-hooks.js
-- [[audit-skills.js]] - code - scripts/audit-skills.js
-- [[estTokens()]] - code - scripts/audit-skills.js
-- [[extractDescription()]] - code - scripts/audit-skills.js
-- [[extractFrontmatter()]] - code - scripts/audit-skills.js
-- [[fs_5]] - code - scripts/audit-skills.js
-- [[fs_7]] - code - tests/test-hooks.js
-- [[main()_9]] - code - scripts/audit-skills.js
-- [[path_9]] - code - scripts/audit-skills.js
-- [[path_11]] - code - tests/test-hooks.js
-- [[resolveRef()]] - code - scripts/audit-skills.js
-- [[runHook()]] - code - tests/test-hooks.js
-- [[runStaticAudit()]] - code - scripts/audit-skills.js
-- [[test-hooks.js]] - code - tests/test-hooks.js
-- [[testTempDir]] - code - tests/test-hooks.js
-- [[validateRoutingMatrix()]] - code - scripts/audit-skills.js
-- [[{ spawnSync }_1]] - code - tests/test-hooks.js
+- [[ExecuteIdempotentOptions]] - code - backend/src/lib/idempotency.ts
+- [[FastifyInstance]] - code - backend/src/types/fastify.d.ts
+- [[FastifyRequest]] - code - backend/src/types/fastify.d.ts
+- [[IdempotencyPool]] - code - backend/src/lib/idempotency.ts
+- [[IdempotencyRow]] - code - backend/src/lib/idempotency.ts
+- [[IdempotentHandlerResponse]] - code - backend/src/lib/idempotency.ts
+- [[IdempotentResult]] - code - backend/src/lib/idempotency.ts
+- [[TEST_DATABASE_URL]] - code - backend/tests/db.integration.test.ts
+- [[TenantContext]] - code - backend/src/db/neonClient.ts
+- [[TenantTxPool]] - code - backend/src/db/neonClient.ts
+- [[canonicalizeJson()]] - code - backend/src/lib/idempotency.ts
+- [[computeRequestHash()]] - code - backend/src/lib/idempotency.ts
+- [[createPool()]] - code - backend/src/db/neonClient.ts
+- [[db.integration.test.ts]] - code - backend/tests/db.integration.test.ts
+- [[executeIdempotent()]] - code - backend/src/lib/idempotency.ts
+- [[expectAppendOnlyError()]] - code - backend/tests/db.integration.test.ts
+- [[fastify]] - code - backend/src/types/fastify.d.ts
+- [[fastify.d.ts]] - code - backend/src/types/fastify.d.ts
+- [[idempotency.ts]] - code - backend/src/lib/idempotency.ts
+- [[invalidJsonError()]] - code - backend/src/lib/idempotency.ts
+- [[isMainModule()]] - code - backend/src/db/migrate.ts
+- [[listColumns()]] - code - backend/tests/db.integration.test.ts
+- [[listPublicTables()]] - code - backend/tests/db.integration.test.ts
+- [[main()_12]] - code - backend/src/db/migrate.ts
+- [[migrate.ts]] - code - backend/src/db/migrate.ts
+- [[mockPool()]] - code - backend/tests/neonClient.test.ts
+- [[neonClient.test.ts]] - code - backend/tests/neonClient.test.ts
+- [[neonClient.ts]] - code - backend/src/db/neonClient.ts
+- [[parseTenantContext()]] - code - backend/src/db/neonClient.ts
+- [[pingDatabase()]] - code - backend/src/db/neonClient.ts
+- [[pool]] - code - backend/tests/db.integration.test.ts
+- [[requireNonEmptyString()]] - code - backend/src/lib/idempotency.ts
+- [[requireTestDatabaseUrl()]] - code - backend/tests/db.integration.test.ts
+- [[resetTestDatabase()]] - code - backend/tests/db.integration.test.ts
+- [[resolveMigrationUrl()]] - code - backend/src/db/migrate.ts
+- [[resolveMigrationsFolder()]] - code - backend/src/db/migrate.ts
+- [[resolveRlsFile()]] - code - backend/src/db/migrate.ts
+- [[resolveTtlMs()]] - code - backend/src/lib/idempotency.ts
+- [[runMigrations()]] - code - backend/src/db/migrate.ts
+- [[serializeCanonical()]] - code - backend/src/lib/idempotency.ts
+- [[serializeResponseBody()]] - code - backend/src/lib/idempotency.ts
+- [[setupBothTenants()]] - code - backend/tests/db.integration.test.ts
+- [[setupTenantA()]] - code - backend/tests/db.integration.test.ts
+- [[setupTenantGraph()]] - code - backend/tests/db.integration.test.ts
+- [[tenantContextSchema]] - code - backend/src/db/neonClient.ts
+- [[validateHandlerResponse()]] - code - backend/src/lib/idempotency.ts
+- [[withTenantTx()]] - code - backend/src/db/neonClient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,7 +66,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 7]]
+- 11 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[test-hooks.js]] - degree 16, connects to 1 community
+- [[idempotency.ts]] - degree 23, connects to 4 communities
+- [[neonClient.ts]] - degree 17, connects to 4 communities
+- [[withTenantTx()]] - degree 11, connects to 3 communities
+- [[canonicalizeJson()]] - degree 9, connects to 3 communities
+- [[migrate.ts]] - degree 10, connects to 2 communities

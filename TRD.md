@@ -1,104 +1,59 @@
 # Technical Requirements Document (TRD)
 
-## Project: Antigravity Workspace Safety Guardrails, Memory Substrate, Behavioral Skills & CodeRabbit Review Gates
+## Project: EduCRM — Zero-Exfiltration, DPDP-Ready Omnichannel Admissions CRM
 
-### 1. Architectural Interface & Hook Contract
-Antigravity executes hook handlers synchronously as subprocesses via `cmd /c` on Windows.
-* **Input**: JSON payload streamed via standard input (`process.stdin`).
-* **Output**: JSON payload emitted to standard output (`process.stdout`).
-* **Execution Working Directory**: Set by Antigravity runtime to the directory containing `hooks.json` (i.e., `.antigravity/`).
-
----
-
-### 2. Payload Schema Specifications
-
-#### 2.1 Common Input Payload (stdin)
-```json
-{
-  "conversationId": "string",
-  "workspacePaths": ["string"],
-  "transcriptPath": "string",
-  "artifactDirectoryPath": "string",
-  "modelName": "string",
-  "stepIdx": 10,
-  "toolCall": {
-    "name": "run_command",
-    "args": {
-      "CommandLine": "git push origin main",
-      "Cwd": "c:\\Users\\..."
-    }
-  }
-}
-```
-
-#### 2.2 Stop Hook Contracts
-* `lint-enforcer` Stop contract:
-  ```json
-  { "decision": "continue", "reason": "Unresolved syntax errors exist in modified files." }
-  ```
-* `open-pr-on-goal` Stop contract:
-  ```json
-  { "decision": "allow" }
-  ```
+### 1. Stack & Boundary Status
+- **Runtime / Framework (`ADR-0012`)**:
+  - **Backend (`backend/`)**: Node.js 22+, Fastify 5, TypeScript (NodeNext, strict), Drizzle ORM, PostgreSQL 16 (Neon `ap-southeast-1` synthetic demo / Docker local), `@simplewebauthn/server` v14.2.1, Zod, Pino, Vitest (**27/27 suites, 177/177 tests passing**).
+  - **Frontend (`frontend/`)**: React + TypeScript + Vite + Tailwind CSS v4, Cloudflare Pages same-origin `/api/*` proxy (`functions/api/[[path]].ts`), Vitest (**8/8 suites, 33/33 tests passing**).
+- **Gateway Integration Strategy**: Pluggable adapter interfaces for all 7 channels, defaulting to **mock/sandbox adapters** (`CHANNEL_MODE=mock`) with `ephemeralSandboxStorage` so local development and Option 1 cloud demo run at zero telecom cost.
+- **Multi-Tenancy**: `tenant_id` scoping enforced across all 22 PostgreSQL tables via `FORCE ROW LEVEL SECURITY` and transaction-local `set_config('app.tenant_id', ..., true)`. Runtime `DATABASE_URL` must use a `NOBYPASSRLS` role (`educrm_app`, SQL in `docs/deploy-option1.md`).
 
 ---
 
-### 3. Hook Execution Matrix
-
-| Hook Name | Event | Matcher | Handler Command | Timeout |
-| :--- | :--- | :--- | :--- | :--- |
-| `lint-enforcer` | `PostToolUse` | `write_to_file\|replace_file_content\|multi_replace_file_content\|write_file\|edit_file` | `node ./scripts/lint-enforcer.js post-tool` | 20s |
-| `lint-enforcer` | `PreToolUse` | `run_command` | `node ./scripts/lint-enforcer.js pre-tool` | 20s |
-| `lint-enforcer` | `Stop` | N/A (flat) | `node ./scripts/lint-enforcer.js stop` | 30s |
-| `branch-guard` | `PreToolUse` | `run_command` | `node ./scripts/branch-guard.js` | 15s |
-| `shell-sandbox` | `PreToolUse` | `run_command` | `node ./scripts/shell-sandbox.js` | 15s |
-| `knowledge-injector` | `PreInvocation` | N/A (flat) | `node ./scripts/knowledge-injector.js` | 10s |
-| `goal-pr-creator` | `Stop` | N/A (flat) | `node ./scripts/open-pr-on-goal.js` | 30s |
+### 2. Core Data Domains & Governance (India-Resident Default)
+| Domain | Sensitivity | Masking / Access | Retention Floor |
+| :--- | :--- | :--- | :--- |
+| **Data Principal Identity & Contact Vault** | High PII (elevated `<18` / govt ID) | Encrypted at rest/transit; server-side masked for Counsellor/TL; zero bulk export | Active cycle + 1-yr Rule 8(3) quarantine |
+| **Consent, Notice & Rights Ledger** | Statutory Evidence | Append-only; badges visible to Counsellor; full DPO inspection | ≥1 year post-processing |
+| **Admission Opportunity & Academic Context** | Moderate Personal Data | Assigned Counsellor, pod TL, Managers; anonymized BI aggregates | Cycle + Rule 8(3) floor |
+| **Omnichannel Interaction & Media Store** | High Contextual PII | Role-gated inline audio/video (no downloads); watermarked doc viewer | ≥1 year |
+| **Immutable Access & View Audit Trail** | Security Telemetry | Append-only / WORM (no Admin edit/delete); DPO/Security read-only | ≥1 year in India (harmonizes CERT-In 180d) |
+| **Institutional Knowledge & Attribution Master** | Operational (Non-PII) | Read-only to Counsellors; versioned Admin edits | Multi-year CPA history |
 
 ---
 
-### 4. CodeRabbit Review Parser Specification (`parse-coderabbit-review.js`)
-
-#### Input Contract:
-- GitHub PR URL (e.g. `https://github.com/owner/repo/pull/12`), PR number, or raw markdown/JSON review payload.
-
-#### Output Contract (`prd.json` format):
-```json
-{
-  "id": "REMEDIATION-001",
-  "title": "[CRITICAL] Fix Security Vulnerability in auth.js:42",
-  "description": "...",
-  "type": "implementation",
-  "acceptanceCriteria": [
-    "Resolve Security Vulnerability reported at auth.js:42.",
-    "Write test verifying edge case or security fix.",
-    "Automated test suite exits with code 0."
-  ],
-  "affectedComponents": ["auth.js"],
-  "status": "pending"
-}
-```
+### 3. Performance & Latency Targets
+- **Queue switch, stage/disposition click, search typing**: `<150–300 ms` perceived (optimistic UI + 10s Undo).
+- **Inbound call screen-pop**: `<500 ms–1.0 s` from ring arrival.
+- **WebRTC voice/video**: `<150 ms` one-way voice latency; audio-only fallback on weak broadband.
+- **WhatsApp & web chat timeline render**: `<1–2 s` near-real-time async.
+- **Lead capture → dedupe → allocation → auto-reply**: `<10–30 s` end-to-end.
+- **Audit log capture**: Guaranteed async write, queryable within `<5–15 s`; fail-closed read guard on high-security tiers.
+- **Indic STT / summary / CCPA scoring (Phase 5)**: `30–120 s` background async.
 
 ---
 
-### 5. Skills Matrix (`.agents/skills/` — 49 Antigravity-Native Skills)
-
-| Layer | Skills (Count) | Key Progressive-Disclosure Bundles / References |
-| :--- | :--- | :--- |
-| **Orchestration & Delivery** (6) | `software-engineering-orchestrator`, `to-prd`, `design-an-interface`, `tdd`, `git-guardrails`, `feature-dev` | `orchestration-routing.md`, `structured-output-schemas.md` |
-| **Cognitive Discipline** (3) | `think-first`, `simplify`, `surgical-edits` | `safe-file-ops-and-cleanup.md` |
-| **Review Gates & Security** (3) | `code-review`, `coderabbit-remediate`, `security-review` | `security-checklists.md` (OWASP 2025, ASVS 5.0, API 2023) |
-| **Architecture & Intelligence** (4) | `architecture`, `system-design`, `system-design-architect` (24-file bundle), `codebase-analysis` (+ `references/architecture-and-flow-discovery.md`) | `stack-detection-matrix.md`, `validate_architecture.py` |
-| **Backend, Data & Resilience** (3) | `backend-and-api-development`, `database-development`, `error-handling-and-concurrency` | RFC 9457, Expand-and-Contract, structured concurrency |
-| **Debugging & Perf** (4) | `debug`, `build-and-dependency-debugging`, `boundary-debugging`, `performance-debugging` (+ `references/scalability-and-optimization.md`) | `debugging-and-profiling-matrix.md` |
-| **Testing & Quality** (3) | `testing-strategy`, `regression-and-failure-triage`, `coverage-and-validation` | `testing-and-doubles-guide.md`, `verification-commands.md` |
-| **Ops, Docs, Maint. & Parallel** (9) | `tech-debt`, `documentation`, `changelog-and-doc-sync`, `deploy-checklist`, `reference-verified-cleanup`, `configuration-and-environment`, `dependency-audit-and-updates`, `migration-and-deprecation`, `parallel-dev-orchestrator` (`SKILL.md` + 2 `references/`) | `legacy-and-build-assessment.md`, `documentation-and-adr-templates.md`, `api-and-architecture-docs-guide.md` |
-| **UI/UX Engineering Toolkit** (14) | `ui-research`, `information-architecture`, `ui-design`, `design-system`, `responsive-design`, `accessibility-audit`, `frontend-ui`, `ui-performance`, `interaction-design`, `ui-review`, `ui-refactor`, `ui-polish`, `ui-new-product`, `ui-release-gate` | `ui-principles.md`, `accessibility-checklist.md`, `responsive-design-guide.md`, `performance-checklist.md`, `visual-quality-checklist.md`, `design-tokens-dtcg-guide.md` |
-
-All 49 skill descriptions obey a `<= 280` character context budget enforced by `scripts/audit-skills.js` and `tests/test-hooks.js`. `knowledge-injector.js` debounces on `invocationNum === 0` and emits `systemMessage` (replacing deprecated `ephemeralMessage`).
+### 4. Security & Regulatory Controls
+- **Authentication**: W3C WebAuthn non-synced hardware-bound passkeys + multi-IP egress verification + 4h dual-approved Emergency Failover Pass.
+- **Masking**: Server-side serialization only (`+91 ••••••4821`, `r•••@gmail.com`). Opaque lead tokens for all channel invocations.
+- **DPDP Lifecycle**: `Active` → `Tombstoned / Compliance-Quarantined` (hidden from counsellors, hashed into re-import suppression blocklist) → `Cryptographically Purged` on Day 366.
+- **TRAI / Meta Guardrails**: Calling window enforcement (9 AM–9 PM configurable), DND/NCPR checks, `#url#`/`#cbn#` validation, GSM-7 vs. Unicode SMS part counter, 75-day template inactivity alerts, WhatsApp 24h CSW timer & dual-WABA isolation.
+- **Accessibility**: IS 17802 / WCAG 2.1 Level AA floor (target WCAG 2.2 AA), keyboard operability, screen-reader support (incl. Indic scripts), reduced-motion and reduced-transparency support, plus solid-surface fallbacks when `backdrop-filter` is unsupported.
+- **Liquid Glass Optical Budget**: Zero added JS animation dependencies (`0 KB`); procedural `96×96` / `96×48` Snell+Cauchy displacement textures computed once (`<3 ms`), root CSS `linear(...)` spring easing curves, GPU-composited `transform`/`opacity` only, and `contain: strict` backdrop isolation.
 
 ---
 
-### 6. Two-Layer Skill-Efficiency Verification Specification
-- **Layer A — Static Audit (`scripts/audit-skills.js`, `npm run audit:skills`, executed inside `npm test`):** Validates YAML frontmatter, `<= 280`-char descriptions, broken and ambiguous cross-skill references, duplicate skill names, `orchestration-routing.md` tokens, negative-boundary ratchet (`<= 13` descriptions without negative boundaries), conditional `codebase-analysis` prerequisites, and stale paths (`development/*`, foreign placeholders).
-- **Layer B — Behavioral Benchmark (`tests/skill-benchmark.json` + `scripts/score-skill-benchmark.js`, `npm run eval:skills`):** 20 blind zero-hint tasks (`defaultRepeats: 3`) scoring Activation Precision (penalizing `unnecessary` only), Activation Recall (`necessary` only), Skill Activation Necessity, Context Overhead vs. task budget, Instruction Adherence, and Task Correctness. Pilot baseline (`N=4`, `1` repeat each) recorded in `tests/skill-benchmark-baseline.json`.
+### 5. Unit-Economics Benchmarks (Pre-GST, INR)
+- **Core SaaS + Security + Email + Self-Hosted Video COGS**: `₹221–₹286/seat/mo` (Lean to Peak Surge).
+- **Optimized Direct Rails (Plivo WebRTC-PSTN ₹0.63/min + Meta Direct Cloud API + DLT SMS ₹0.16/SMS)**:
+  - Lean (50 dials/day): `₹1,739/seat/mo` (vs `₹3,400` unoptimized)
+  - Standard (80 dials/day): `₹3,063/seat/mo` (vs `₹5,882` unoptimized)
+  - Peak Surge (120 dials/day): `₹4,438/seat/mo` (vs `₹8,260` unoptimized)
+- **Optional Selective Indic AI (`>90s` calls, ~25%)**: `+₹219–₹525/seat/mo`.
+
+---
+
+### 6. Existing Workspace Tooling Substrate (`setup-antigravity`)
+- **Lifecycle Hooks**: `.antigravity/hooks.json` (`branch-guard`, `shell-sandbox`, `lint-enforcer`, `knowledge-injector`, `goal-pr-creator`, `security-guard`).
+- **Verification Gates**: `npm test` (99/99 passing), `npm run audit:skills` (61 skills, 0 errors, 0 warnings), `npm run graphify -- --output .antigravity/graph.json --obsidian docs/architecture`.

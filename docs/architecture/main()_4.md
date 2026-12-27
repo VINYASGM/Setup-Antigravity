@@ -1,18 +1,22 @@
 ---
-source_file: ".agents/skills/system-design-architect/scripts/validate_architecture.py"
+source_file: ".antigravity/scripts/open-pr-on-goal.js"
 type: "code"
-community: "Community 4"
-location: "L498"
+community: "Community 1"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
 # main()
 
 ## Connections
-- [[build_parser()]] - `calls` [EXTRACTED]
-- [[validate_architecture.py]] - `contains` [EXTRACTED]
+- [[dispatchPr()]] - `calls` [EXTRACTED]
+- [[findTrackedSensitiveFiles()]] - `calls` [EXTRACTED]
+- [[getGitBranch()]] - `calls` [EXTRACTED]
+- [[hasUnpushedCommits()]] - `calls` [EXTRACTED]
+- [[isProtectedBranch()]] - `calls` [EXTRACTED]
+- [[open-pr-on-goal.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,0 +1,23 @@
+---
+source_file: "backend/src/modules/leads/leadService.ts"
+type: "code"
+community: "Community 12"
+location: "L164"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_12
+---
+
+# getLeadByToken()
+
+## Connections
+- [[assertLeadAccess()]] - `calls` [EXTRACTED]
+- [[leadRoutes()]] - `calls` [EXTRACTED]
+- [[leadService.test.ts]] - `imports` [EXTRACTED]
+- [[leadService.ts]] - `contains` [EXTRACTED]
+- [[leadsroutes.ts]] - `imports` [EXTRACTED]
+- [[loadLeadRow()]] - `calls` [EXTRACTED]
+- [[mapLeadSummary()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_12

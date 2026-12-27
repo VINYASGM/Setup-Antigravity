@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/graphify-cli.js"
+source_file: ".antigravity/scripts/lint-enforcer.js"
 type: "code"
-community: "Community 13"
-location: "L14"
+community: "Community 1"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_1
 ---
 
 # fs
 
 ## Connections
-- [[graphify-cli.js]] - `contains` [EXTRACTED]
+- [[lint-enforcer.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_1

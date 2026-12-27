@@ -1,21 +1,23 @@
 ---
-source_file: "package.json"
+source_file: "frontend/package.json"
 type: "code"
-community: "Community 5"
-location: "L8"
+community: "Community 6"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_6
 ---
 
 # scripts
 
 ## Connections
-- [[auditskills]] - `contains` [EXTRACTED]
-- [[evalskills]] - `contains` [EXTRACTED]
-- [[graphify_1]] - `contains` [EXTRACTED]
-- [[package.json]] - `contains` [EXTRACTED]
+- [[build]] - `contains` [EXTRACTED]
+- [[dev]] - `contains` [EXTRACTED]
+- [[frontendpackage.json]] - `contains` [EXTRACTED]
+- [[lintui]] - `contains` [EXTRACTED]
+- [[preview]] - `contains` [EXTRACTED]
 - [[test]] - `contains` [EXTRACTED]
+- [[typecheck]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_6

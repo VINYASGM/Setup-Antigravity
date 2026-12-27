@@ -1,18 +1,20 @@
 ---
-source_file: ".antigravity/scripts/branch-guard.js"
+source_file: ".antigravity/scripts/parse-coderabbit-review.js"
 type: "code"
-community: "Community 0"
-location: "L381"
+community: "Community 39"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_39
 ---
 
 # main()
 
 ## Connections
-- [[branch-guard.js]] - `contains` [EXTRACTED]
-- [[inspectCommand()]] - `calls` [EXTRACTED]
+- [[fetchGithubPrComments()]] - `calls` [EXTRACTED]
+- [[parse-coderabbit-review.js]] - `contains` [EXTRACTED]
+- [[parseReviewComments()]] - `calls` [EXTRACTED]
+- [[updatePrdWithRemediations()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_39

@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/lint-enforcer.js"
 type: "code"
-community: "Community 6"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_1
 ---
 
 # lint-enforcer.js
@@ -17,13 +17,13 @@ tags:
 - [[branch-guard.js]] - `imports_from` [EXTRACTED]
 - [[ensureCacheDir()]] - `contains` [EXTRACTED]
 - [[extractGitInvocation()]] - `imports` [EXTRACTED]
-- [[fs_4]] - `contains` [EXTRACTED]
+- [[fs_1]] - `contains` [EXTRACTED]
 - [[handlePostTool()]] - `contains` [EXTRACTED]
 - [[handlePreTool()]] - `contains` [EXTRACTED]
 - [[handleStop()]] - `contains` [EXTRACTED]
 - [[loadCache()]] - `contains` [EXTRACTED]
-- [[main()_7]] - `contains` [EXTRACTED]
-- [[path_7]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
+- [[path_3]] - `contains` [EXTRACTED]
 - [[runProjectLinter()]] - `contains` [EXTRACTED]
 - [[saveCache()]] - `contains` [EXTRACTED]
 - [[splitShellCommands()]] - `imports` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[{ execSync, execFileSync }_1]] - `contains` [EXTRACTED]
 - [[{ splitShellCommands, extractGitInvocation }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_1

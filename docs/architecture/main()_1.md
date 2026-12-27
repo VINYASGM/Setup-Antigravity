@@ -1,18 +1,18 @@
 ---
-source_file: ".antigravity/scripts/shell-sandbox.js"
+source_file: ".antigravity/scripts/branch-guard.js"
 type: "code"
-community: "Community 10"
-location: "L128"
+community: "Community 1"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_1
 ---
 
 # main()
 
 ## Connections
-- [[evaluateCommand()]] - `calls` [EXTRACTED]
-- [[shell-sandbox.js]] - `contains` [EXTRACTED]
+- [[branch-guard.js]] - `contains` [EXTRACTED]
+- [[inspectCommand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/parse-coderabbit-review.js"
 type: "code"
-community: "Community 8"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_39
 ---
 
 # parse-coderabbit-review.js
@@ -15,14 +15,15 @@ tags:
 - [[extractCategory()]] - `contains` [EXTRACTED]
 - [[extractSeverity()]] - `contains` [EXTRACTED]
 - [[fetchGithubPrComments()]] - `indirect_call` [INFERRED]
-- [[fs]] - `contains` [EXTRACTED]
+- [[fs_2]] - `contains` [EXTRACTED]
 - [[getNextRemediationIndex()]] - `contains` [EXTRACTED]
-- [[main()]] - `contains` [EXTRACTED]
+- [[main()_5]] - `contains` [EXTRACTED]
 - [[parseJsonComments()]] - `contains` [EXTRACTED]
 - [[parseMarkdownComments()]] - `contains` [EXTRACTED]
 - [[parseReviewComments()]] - `indirect_call` [INFERRED]
-- [[path]] - `contains` [EXTRACTED]
+- [[path_5]] - `contains` [EXTRACTED]
+- [[test-hooks.js]] - `imports_from` [EXTRACTED]
 - [[updatePrdWithRemediations()]] - `indirect_call` [INFERRED]
-- [[{ execFileSync }]] - `contains` [EXTRACTED]
+- [[{ execFileSync }_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_39

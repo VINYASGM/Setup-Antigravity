@@ -1,89 +1,69 @@
-# Architecture Document: Workspace Guardrails, Memory Substrate & Automated Review Gates
+# Architecture Document: EduCRM & Workspace Guardrails
 
-## 1. High-Level Architecture Overview
+## 1. EduCRM Target Architecture (Direction A — Zero-Exfiltration Fortress CRM)
 
-The workspace integrates a complete closed-loop engineering system:
-1. **Antigravity Lifecycle Hooks**: Real-time safety gating, branch locking, shell sandboxing, syntax checking, and goal-exhaustion PR dispatch.
-2. **Memory Substrate**: Graphify AST topology (`.antigravity/graph.json`) and Obsidian Architecture Decision Records (`docs/adr/`).
-3. **Project Settings & Knowledge Injection**: Persistent knowledge mounting in Antigravity 2.0 with anti-hallucination planning invariants.
-4. **Behavioral Skills Suite (49 Skills + 17 Shared References)**: Modular Antigravity-native skills across Orchestration & Delivery, Cognitive Discipline, Review Gates & Security, Architecture & Intelligence (including 24-file `system-design-architect`), Backend/Data/Resilience, Debugging & Performance, Testing & Quality, Ops/Docs/Maintenance (including split `parallel-dev-orchestrator`), and the UI/UX Engineering Toolkit (`AGENTS.md`, scoped UI rules, `ui-auditor`/`design-token-architect` subagents, `scripts/ui-lint-hook.js`). Progressive disclosure keeps always-on context minimal (`GEMINI.md` single invariant sheet, `knowledge-substrate.md` as `model_decision`, debounced `knowledge-injector.js`).
-5. **Automated Review Gates (CodeRabbit)**: Automated PR creation on goal completion, static & AI auditing, and closed-loop remediation via `prd.json`.
+EduCRM separates **untrusted browser endpoints** from **raw student PII and direct telecom rails** using a strict server-side containment boundary:
 
 ```mermaid
 flowchart TD
-    subgraph Antigravity Project Settings & Knowledge Mounting
-        Settings[".antigravity/settings.json"] -->|Mount Source 1| GJSON[".antigravity/graph.json"]
-        Settings -->|Mount Source 2| OADR["docs/adr/"]
-        Settings -->|Mount Source 3| OArch["docs/architecture/"]
-        Settings -->|Enforce Policy| PlanPol["requireGraphTopologyQuery = true"]
-        Settings -->|Configure Review Gate| RG["reviewGate + goalPolicy"]
+    subgraph Client ["Verified Office Browser (4-8 GB RAM Friendly)"]
+        UI["Tri-Pane Workspace<br/>(Focus Queue · Timeline · Context Rail)"]
+        Softphone["Floating WebRTC Softphone<br/>+ 2-Click Disposition"]
+        WM["Dynamic Session Watermark<br/>+ Sandboxed Doc Viewer"]
     end
 
-    subgraph Behavioral Skills Suite [.agents/skills/]
-        W1["to-prd"] --> W2["design-an-interface"]
-        W2 --> W3["tdd"]
-        W3 --> W4["git-guardrails"]
-        
-        Remed["coderabbit-remediate"] --> W1
+    subgraph Gate ["Zero-Trust Access Gate"]
+        WebAuthn["Hardware-Bound Passkey<br/>(W3C WebAuthn)"]
+        IPGate["Multi-IP Allowlist<br/>+ 4h Emergency Failover Pass"]
+        RBAC["Role & Tenant Scoping<br/>(Counsellor / TL / Mgr / DPO)"]
     end
 
-    subgraph Memory & Context Substrate
-        Codebase[Source Code & Files] -->|AST Analysis| GExt[Graphify Engine]
-        GExt -->|JSON Graph| GJSON
-        GExt -->|Vault Notes & Canvas| OArch
-        
-        Dev[Architects / Developers] -->|Author & Maintain| OADR
-        OADR -.->|Wikilinks| OArch
+    subgraph Core ["EduCRM Server Core (India-Resident)"]
+        Masker["Server-Side PII Masker<br/>& Opaque Lead Token Resolver"]
+        Audit["Append-Only 1-Year Audit Log<br/>+ Lite UEBA Velocity Detector"]
+        DPDP["DPDP Consent Ledger &<br/>3-State Rule 8(3) Quarantine"]
+        LeadEngine["Lead Capture · Dedupe ·<br/>Hashed Suppression · Allocation"]
     end
 
-    subgraph Execution Loop & Automated Review Gates
-        Model[Agent LLM Model] --> W1
-        PreInv[PreInvocation: knowledge-injector.js] -->|Inject Knowledge & Policy| Model
-        
-        W4 --> ToolDecision[Tool Step: git / run_command]
-        ToolDecision --> HookDispatch{Lifecycle Guard}
-        
-        HookDispatch -- PreToolUse --> BG[branch-guard.js]
-        HookDispatch -- PreToolUse --> SS[shell-sandbox.js]
-        HookDispatch -- PreToolUse (Commit) --> LE1[lint-enforcer.js]
-        
-        BG -->|Allow / Deny| Exec[Execute Tool]
-        SS -->|Allow / Deny / Ask| Exec
-        LE1 -->|Allow / Deny| Exec
-        
-        Exec --> PostCheck[PostToolUse: lint-enforcer.js]
-        PostCheck --> Model
-        
-        Model -- /goal Queue Exhausted --> StopHook{Stop Hooks}
-        StopHook --> LE2[lint-enforcer.js (stop)]
-        StopHook --> PRDisp["open-pr-on-goal.js<br/>(Push Feature Branch & Open PR)"]
-        
-        PRDisp --> GHPR["GitHub Pull Request"]
-        GHPR --> CR["CodeRabbit AI Review<br/>(.coderabbit.yaml)"]
-        CR -->|Review Comments: Complexity, Security, Bugs| CRLink["Review URL / Comments"]
-        CRLink --> Remed
+    subgraph Channels ["Pluggable 7-Channel Gateway Adapters"]
+        Voice["WebRTC-to-PSTN Voice"]
+        WA["Meta WhatsApp Cloud API<br/>(24h CSW + Burst Coalescer)"]
+        SMS["TRAI DLT SMS<br/>(GSM-7/Unicode + Fallback)"]
+        Email["Transactional/1:1 Email"]
+        Chat["Web Chat & Browser Video"]
+        QR["Walk-In Desk QR"]
     end
+
+    UI --> WebAuthn
+    UI --> IPGate
+    WebAuthn --> RBAC
+    IPGate --> RBAC
+    RBAC --> Masker
+    Masker --> Audit
+    Masker --> LeadEngine
+    Masker --> DPDP
+    Masker --> Channels
 ```
 
 ---
 
-## 2. Review Gate & Remediation Subsystem
-
-1. **Auto-PR Dispatch (`open-pr-on-goal.js`)**:
-   - Executes during the `Stop` event when `fullyIdle: true`.
-   - Confirms active branch is a feature branch and verifies commit history.
-   - Pushes branch and invokes `gh pr create` with `@coderabbitai review` tag.
-2. **CodeRabbit Audit Engine (`.coderabbit.yaml`)**:
-   - Audits cyclomatic complexity (> 10 threshold).
-   - Scans for security vulnerabilities and injection flaws.
-   - Flags logic bugs and unhandled exceptions with structured comments (`[CRITICAL]`, `[WARNING]`, `[SUGGESTION]`).
-3. **Review Parser & Remediation Pass (`parse-coderabbit-review.js` & `coderabbit-remediate`)**:
-   - Translates line-level findings into atomic `REMEDIATION-XXX` tasks in `prd.json`.
-   - Executes autonomous TDD remediation pass and pushes fixes back to the PR.
+## 2. Core Interdependency Clusters
+1. **Containment-Usability Cluster**: Server-side masking + export block **must** ship alongside 100% in-app channel execution + in-app manager drill-down dashboards.
+2. **Office-Lock Resilience Cluster**: Device + IP gate **must** ship alongside dual-ISP failover / 4h Emergency Pass + shared-workstation session isolation + atomic offboarding kill-switch.
+3. **WhatsApp Continuity Cluster**: Cloud API **must** ship alongside 24h CSW timer + 1-click template recovery + reply coalescer + DLT SMS fallback.
+4. **DPDP Lifecycle Cluster**: Erasure/withdrawal **must** ship alongside Rule 8(3) 1-year quarantine vault + hashed re-import suppression blocklist.
 
 ---
 
-## 3. Two-Layer Skill-Efficiency Gate
+## 3. Frontend Optical Rendering & Physics Layer (`frontend/src/`)
+- **Pure Physics Libraries** (`0 KB` added deps): `src/lib/liquidOptics.ts` (Snell refraction, Schlick Fresnel, BK7 Cauchy dispersion, superellipse meniscus SDF displacement field) and `src/lib/springPhysics.ts` (exact damped harmonic oscillator, CSS `linear(...)` timing synthesis, incompressible press scale).
+- **Shared Stage & Filter Bank**: `src/components/ui/LiquidBackdrop.tsx` mounts once inside `AppProvider` (and `AppErrorBoundary`), rendering the fixed Lissajous caustic light field and procedural SVG `<feDisplacementMap>` chromatic lens filters with progressive `@supports` enhancement and solid fallbacks.
+- **Interactive Specular Layer**: `src/hooks/useLiquidSurface.ts` + `src/styles/glass.css` drive 4-tier optical thickness (`.glass-recessed`, `.glass-pane`/`.glass-card`, `.glass-lens`/`.glass-lens-refract`, `.glass-inverse`/`.glass-note`) uniformly across every route in Light and Dark themes.
 
-1. **Layer A (Deterministic CI Gate)**: `scripts/audit-skills.js` runs on every `npm test`, blocking frontmatter drift, `> 280`-char descriptions, broken/ambiguous cross-skill refs, duplicate names, invalid routing tokens, unconditional `codebase-analysis` prerequisites, stale paths, and regressions above the negative-boundary ratchet.
-2. **Layer B (Empirical Evaluation Harness)**: `tests/skill-benchmark.json` + `scripts/score-skill-benchmark.js` (`npm run eval:skills`) tracks Activation Precision, Recall on `necessary` skills, 3-tier Skill Activation Necessity (`necessary` / `optional` / `unnecessary`), Context Overhead, Instruction Adherence, and Task Correctness across 20 blind tasks (`defaultRepeats: 3`). `structured-output-schemas.md` JSON envelopes are restricted to orchestrated multi-wave handoffs to prevent wasted output/context tokens on single-skill replies.
+## 4. Workspace Governance Substrate (`setup-antigravity`)
+The repository continues to enforce automated hooks (`.antigravity/hooks.json`), AST topology (`.antigravity/graph.json`), Obsidian ADRs (`docs/adr/ADR-0001`–`0012`), and 61 Antigravity-native skills validated by `npm run audit:skills` and `npm test`.
+
+## 5. Option 1 Backend & Edge Proxy Topology (`ADR-0012`)
+- **Edge / Frontend**: Cloudflare Pages (`frontend/dist`) serves static assets with `_redirects` SPA fallback and `_headers` CSP, while `functions/api/[[path]].ts` proxies `/api/*`, cookies, and SSE streams unbuffered to `BACKEND_ORIGIN`.
+- **API Core (`backend/`)**: Fastify 5 (`src/app.ts`) mounts security headers, RFC 9457 error handler, `rlsContextPlugin`, `authContextPlugin`, `csrfPlugin`, health probes (`/health/live`, `/health/ready`), and all domain modules (`auth`, `audit`, `leads`, `walkin`, `templates`, `messaging`, `dpdp`, `calendar`, `analytics`, `stream`, `jobs`).
+- **Persistence**: Neon PostgreSQL 16 (`ap-southeast-1` synthetic demo only) with 22 RLS-protected tables, anti-tamper `audit_log` triggers (`42501`), and `educrm_app` (`NOBYPASSRLS`) runtime role documented in [deploy-option1.md](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/educmr/docs/deploy-option1.md).

@@ -1,18 +1,19 @@
 ---
-source_file: "scripts/audit-skills.js"
+source_file: "scripts/graphify-cli.js"
 type: "code"
-community: "Community 3"
-location: "L265"
+community: "Community 62"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_62
 ---
 
 # main()
 
 ## Connections
-- [[audit-skills.js]] - `contains` [EXTRACTED]
-- [[runStaticAudit()]] - `calls` [EXTRACTED]
+- [[graphify-cli.js]] - `contains` [EXTRACTED]
+- [[parseArgs()]] - `calls` [EXTRACTED]
+- [[runPython()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_62
