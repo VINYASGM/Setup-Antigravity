@@ -1,0 +1,14 @@
+{
+  "name": "educrm",
+  "compatibility_date": "2026-12-27",
+  "main": "./frontend/worker/index.ts",
+  "vars": {
+    "BACKEND_ORIGIN": "https://educrm-api-ckca.onrender.com"
+  },
+  "assets": {
+    "directory": "./frontend/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  }
+}
